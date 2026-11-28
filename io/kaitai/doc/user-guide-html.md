@@ -61,25 +61,27 @@ course, Kaitai Struct offers that as well.
 #### 2.2.1. Installation ####
 
 Please refer to the [official website](//kaitai.io/#download) for
-installation instructions. After installation, you will have:
-
-* `ksc` (or `kaitai-struct-compiler`) — command-line Kaitai Struct
-  compiler, a program that translates `.ksy` into parsing libraries in
-  a chosen target language.
-
-* `ksv` (or `kaitai-struct-visualizer`, optional) — console visualizer
+installation instructions. After installation, you will have the
+command-line Kaitai Struct compiler, `kaitai-struct-compiler`. It’s a
+program that translates `.ksy` into parsing libraries in a chosen target
+language.
 
 Note
 
-`ksc` or `ksv` shorthand might be not available if your system doesn’t
-support symbolic links — just use the full name in that case.
+ Only the Linux .deb package also creates a `ksc` symlink to the
+compiler. With other installation methods, use the full name`kaitai-struct-compiler`.
 
-If you’re going to invoke `ksc` frequently, you’d probably want to add
+If you’re going to invoke the compiler frequently, you’d probably want to add
 it to your executable searching `PATH`, so you don’t have to type the full
 path to it every time. You’d get that automatically on .deb package
 and Windows .msi install (provided you don’t disable that option) -
 but it might take some extra manual setup if you use a generic .zip
 package.
+
+The console visualizer `ksv` is optional and isn’t installed with the
+compiler. It parses a binary file according to a `.ksy` specification
+and shows the result as a tree next to a hex dump. It runs`kaitai-struct-compiler`, so the compiler must be in your `PATH`. The
+visualizer is a Ruby gem. The[kaitai\_struct\_visualizer README](https://github.com/kaitai-io/kaitai_struct_visualizer#downloading-and-installing)describes how to install it.
 
 #### 2.2.2. Invocation ####
 
@@ -126,7 +128,52 @@ The main idea of Kaitai Struct is that you create a description of a binary data
 structure format using a formal language, save it as a `.ksy` file, and
 then compile it with the Kaitai Struct compiler into a target programming language.
 
-TODO
+A typical workflow looks like this:
+
+1. Check the [format gallery](//formats.kaitai.io/) first. The format
+   you need may already be described there. If it is, skip to step 4.
+
+   The format’s page in the gallery also offers code generated for many
+   target languages. With that code, you can go straight to step 5. The
+   specifications in the gallery are maintained in the[kaitai\_struct\_formats](https://github.com/kaitai-io/kaitai_struct_formats)repository on GitHub.
+
+2. Write a `.ksy` specification of the format. The rest of this guide
+   describes how to write it.
+
+3. Load the spec together with a sample file into the [Web IDE](#web-ide). It
+   shows the parsed object tree next to a hex dump of the file, so you
+   can check each field and fix the spec until the sample parses as
+   expected. The console visualizer `ksv` (see[how to install it](#ksc-install)) does the same in a terminal.
+
+4. Compile the spec into the target language you need with`kaitai-struct-compiler` (or `ksc`, if you installed the .deb
+   package; see [Invocation](#invocation)). The Web IDE can generate the code too:
+   right-click the spec in the Web IDE’s file tree and choose "Generate
+   parser".
+
+5. Add the generated code to your project, together with the Kaitai
+   Struct runtime library for that language. The generated code needs the
+   runtime library to read the binary data.
+
+   For some languages, e.g. [Python](lang_python.html#install-runtime)and [Java](lang_java.html), the language-specific notes describe how
+   to install the runtime library. The runtime libraries of all languages
+   are linked under "Licensing" at the end of the[download section](//kaitai.io/#download) of the homepage.
+
+   Use a runtime library version that matches the version of the compiler
+   that generated the code.
+
+6. Use the generated classes in your application code. For example, if
+   you compile the GIF specification from the[Quick start](//kaitai.io/#quick-start) to Python, you can read the
+   image width like this:
+
+   ```
+   from gif import Gif
+
+   g = Gif.from_file("path/to/some.gif")
+   print(g.logical_screen.image_width)
+   ```
+
+   The [Quick start](//kaitai.io/#quick-start) also shows the
+   equivalent code in other languages.
 
 4. Kaitai Struct language
 ----------
