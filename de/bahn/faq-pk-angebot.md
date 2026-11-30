@@ -5073,7 +5073,7 @@ Nach der Einrichtung erhalten Mitarbeitende die Informationen zur digitalen Best
  Was ändert sich zum 1. Januar 2027 beim Deutschland-Ticket?
 ----------
 
-Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro pro Monat. Zudem führt die DB Regio AG für die in ihrem Namen verkauften Deutschland-Tickets ergänzende Tarifbedingungen ein. Damit müssen sie künftig nicht mehr, den Preisänderungen zustimmen. Wir werden Sie auch weiterhin bei Änderungen des Deutschland-Tickets informieren. Ihr reguläres Kündigungsrecht bleibt davon unberührt.
+Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro pro Monat. Zudem führt die DB Regio AG für die in ihrem Namen verkauften Deutschland-Tickets ergänzende Tarifbedingungen ein. Damit müssen Sie künftig nicht mehr den Preisänderungen zustimmen. Wir werden Sie auch weiterhin bei Änderungen des Deutschland-Tickets informieren. Ihr reguläres Kündigungsrecht bleibt davon unberührt.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/dt-tarifaenderungen-uebersicht)
 
@@ -10802,6 +10802,12 @@ Ein Ticket für die einfache Fahrt kostet je nach Verfügbarkeit **ab 33,99 Euro
 
 Ein Ticket für die einfache Fahrt kostet je nach Verfügbarkeit **ab 24,99 Euro in der 2. Klasse** und **ab 34,99 Euro in der 1. Klasse.**
 
+Weitere Relationen und Preise:
+Saarbrücken und Kaiserslautern – Paris: **ab 36,99 Euro**
+Frankfurt, Stuttgart, Mannheim, Karlsruhe – Paris: **ab 46,99 Euro**
+München, Erfurt, Halle – Paris: **ab 56,99 Euro**
+Berlin – Paris: **ab 68,99 Euro**
+
 [Weitere Informationen zum Sparpreis Europa Frankreich](https://www.bahn.de/angebot/sparpreis-flexpreis/sparpreis-europa-frankreich)
 
 [Günstigen Preis finden](https://www.bahn.de/buchung/intern/start#?BP=true)
@@ -11155,7 +11161,13 @@ Ein Ticket für die einfache Fahrt kostet je nach Verfügbarkeit **ab 28,99 Euro
  Was kostet ein Super Sparpreis Europa Frankreich-Ticket?
 ----------
 
-Ein Ticket für die einfache Fahrt kostet je nach Verfügbarkeit **ab 19,99 Euro in der 2. Klasse** und **ab 29,99 Euro in der 1. Klasse.**
+Ein Ticket für die einfache Fahrt kostet je nach Verfügbarkeit **ab 19,99 Euro in der 2. Klasse** und **ab 29,99 Euro in der 1. Klasse** (für die Relation Karlsruhe – Straßburg).
+
+Weitere Relationen und Preise:
+Saarbrücken und Kaiserslautern – Paris: **ab 29,99 Euro**
+Frankfurt, Stuttgart, Mannheim, Karlsruhe – Paris: **ab 39,99 Euro**
+München, Erfurt, Halle – Paris: **ab 49,99 Euro**
+Berlin – Paris: **ab 59,99 Euro**
 
 [Weitere Informationen zum Super Sparpreis Europa Frankreich](https://www.bahn.de/angebot/sparpreis-flexpreis/super-sparpreis-europa-frankreich)
 

@@ -15,6 +15,105 @@ info
 
 Not all Shelly devices receive the same firmware updates. See [Firmware Update Policy](/gen2/General/FirmwareUpdatePolicy) for details.
 
+Unreleased
+----------
+
+**Available as `2.2.2-beta1`**
+
+### Added ###
+
+* [Cury](/gen2/Devices/PoweredByShelly/ShellyCury): Enable safe mode
+* [D Dimmer Gen3](/gen2/Devices/Gen3/ShellyDDimmerG3): Add support for addressable light
+* [Duo Bulb Gen3](/gen2/Devices/Gen3/ShellyDuoBulbG3), [RGBCCT Bulb Gen3](/gen2/Devices/Gen3/ShellyRGBCCTBulbG3): Clear the custom default config with 6 quick power cycles
+* [Flood](/gen2/Devices/Gen4/ShellyFlood), [Flood S](/gen2/Devices/Gen4/ShellyFloodS): Report low battery to the [Zigbee](/gen2/ComponentsAndServices/Zigbee) coordinator
+* Plugs, [PowerStrip Gen4](/gen2/Devices/Gen4/ShellyPowerStripG4), [Cury](/gen2/Devices/PoweredByShelly/ShellyCury): Clear the custom default config with a 30s button hold
+* [PlusUni](/gen2/Devices/Gen2/ShellyPlusUni): Add switch operational counters
+* [Pro Sensor Add-On](/gen2/Addons/ShellyProSensorAddon): Add on-time and switch-on counters to the digital output
+* [Pro4PM](/gen2/Devices/Gen2/ShellyPro4PM), [ProDualCoverPM](/gen2/Devices/Gen2/ShellyProDualCoverPM): Add network reset, factory reset and default config clearing by holding the OK button
+* [Scripting](/gen2/ComponentsAndServices/Script): Report the total script memory (`mem_total`) in `Script.GetStatus` and `Service.GetStatus`
+
+### Changed ###
+
+* [BTHome](/gen2/DynamicComponents/BTHome/): Add or remove a device's components in one step, with fewer notifications and config saves
+* [BTHome](/gen2/DynamicComponents/BTHome/): Cache device GATT info (firmware version, RPC handles, DFU address) when adding a device
+* [BTHome](/gen2/DynamicComponents/BTHome/): Store sensor values in a separate file, excluded from backups, to reduce flash wear and watchdog resets
+* Co-processor protocol (STES): Report a version mismatch at once, harden parsing
+* [Dimmer 0/1-10V PM Gen4](/gen2/Devices/Gen4/ShellyDimmer0110VPMG4): Enable dimmer BLE control
+* dns-sd: Answer discovery queries in full and skip answers the asker already has
+* dns-sd: Browse over IPv4 first to avoid extra queries per scan
+* dns-sd: Skip parsing messages not meant for the device, reducing load on busy networks
+* dns-sd: Throttle discovery when memory is low
+* [Dynamic Components](/gen2/DynamicComponents/): Save many changes at once, reducing flash wear and watchdog resets
+* Harden config files against user-planted overrides
+* [Input](/gen2/ComponentsAndServices/Input): Detect button events by interrupt on all models with GPIO inputs
+* [Modbus](/gen2/ComponentsAndServices/Modbus): Apply TCP enable/disable without a restart
+* [Modbus](/gen2/ComponentsAndServices/Modbus): Disable the TCP server by default, keep it on after update only if it is in use ([details](#modbus-tcp-off-by-default))
+* [Modbus](/gen2/ComponentsAndServices/Modbus): Replace nanoMODBUS with a shos-native stack
+* RPC over UART: Disable by default, configurable via `Sys.SetConfig`; fix stalls caused by software flow control
+* [Scripting](/gen2/ComponentsAndServices/Script): Change callbacks of components and [virtual components](/gen2/DynamicComponents/Virtual/) get the actual change, not the latest status; `setValue()` applies at once
+* [Sys](/gen2/ComponentsAndServices/Sys#sysstartdiscovery): Forward discovery events to the cloud
+* [The Pill by Shelly](/gen2/Devices/Gen3/ThePill): Allow larger script `@meta` blocks (4KB)
+* [Virtual Components](/gen2/DynamicComponents/Virtual/): Count only user-created components against the limit
+* [XT1](/gen2/Devices/ShellyX/XT1/), XC: Use the product token id in the app name, trim `jwt` in device info; XT1 accepts only v1 tokens
+
+### Fixed ###
+
+* [Add-ons](/gen2/Addons/): Fix crash after changing the add-on type and lost [LoRa](/gen2/Addons/ShellyLoRaAddon) sends on detach
+* BL0973: Fix power factor sign, always report apparent power as a positive value
+* [BLU Gateway Gen3](/gen2/Devices/Gen3/ShellyBluGwG3): Fix memory allocation failures caused by BLE debug logging
+* [BTHome](/gen2/DynamicComponents/BTHome/): Fix devices staying disconnected until reboot after a failed connection
+* [Cury](/gen2/Devices/PoweredByShelly/ShellyCury): Fix the error message for an invalid `ui.mode` in `Cury.SetConfig`
+* [Cury](/gen2/Devices/PoweredByShelly/ShellyCury): Keep the saved slot state when a vial is lost or detected in away mode
+* dns-sd: Fix false name conflicts after an IPv6 prefix change
+* dns-sd: Fix large (fragmented) messages being dropped
+* [Dynamic Components](/gen2/DynamicComponents/): Report an error when storage is full instead of losing the change
+* [EM1Data](/gen2/ComponentsAndServices/EM1Data): Fix reactive energy staying at 0 in the `monophase` profile on [Pro3EM](/gen2/Devices/Gen2/ShellyPro3EM), [3EM Gen3](/gen2/Devices/Gen3/Shelly3EMG3)
+* [EMData](/gen2/ComponentsAndServices/EMData), [EM1Data](/gen2/ComponentsAndServices/EM1Data): Fix truncated CSV exports, recover from storage errors without a reboot
+* [EMData](/gen2/ComponentsAndServices/EMData), [EM1Data](/gen2/ComponentsAndServices/EM1Data): Reading a corrupted data file no longer deletes it, fix possible heap corruption when closing a file fails
+* [Flood](/gen2/Devices/Gen4/ShellyFlood), [Flood S](/gen2/Devices/Gen4/ShellyFloodS): Reduce false water alarms
+* [HT Gen3](/gen2/Devices/Gen3/ShellyHTG3): Fix display corruption and freezes
+* [HTTP](/gen2/ComponentsAndServices/HTTP): Don't redirect local loopback connections to HTTPS when [`enhanced_security`](/gen2/ComponentsAndServices/Sys#enhanced-security) is enabled
+* [HTTP](/gen2/ComponentsAndServices/HTTP): Reject cross-origin (CSRF) requests on the `/rpc` endpoint
+* [HTTP](/gen2/ComponentsAndServices/HTTP): Unescape header names and values in `HTTP.Request`
+* JSON: Limit nesting depth to prevent a crash from a crafted request
+* [LNM](/gen2/DynamicComponents/LNM/): Fix crash when a network interface goes down repeatedly
+* [Modbus](/gen2/ComponentsAndServices/Modbus): Reject register areas that run past address 0xFFFF
+* [MQTT](/gen2/ComponentsAndServices/Mqtt): Detect a stuck connection setup or an unresponsive broker and reconnect, raise the connection timeout to 20s
+* [MQTT](/gen2/ComponentsAndServices/Mqtt): Don't disconnect on late acks after a broker stall
+* [MQTT](/gen2/ComponentsAndServices/Mqtt): Fix the in-flight publish limit
+* Notifications: Fix freeze when a script listener writes to the component it listens to
+* Notifications: Report the `cfg_rev` of the change in component and config change events, not a later one
+* Notifications: Stop dropping notifications sent in bursts
+* Plugs, [PowerStrip Gen4](/gen2/Devices/Gen4/ShellyPowerStripG4), [PlusPlugUK](/gen2/Devices/Gen2/ShellyPlusPlugUK), [Cury](/gen2/Devices/PoweredByShelly/ShellyCury): Reject invalid `rgb` arrays in LED `SetConfig`
+* Power meter: Retry chip detection at boot on [PowerStrip Gen4](/gen2/Devices/Gen4/ShellyPowerStripG4), [2PM Gen3](/gen2/Devices/Gen3/Shelly2PMG3), [2PM Gen4](/gen2/Devices/Gen4/Shelly2PMG4) and [Plug M Gen3](/gen2/Devices/Gen3/ShellyPlugMG3)
+* [PowerStrip Gen4](/gen2/Devices/Gen4/ShellyPowerStripG4): Fix total current protection
+* [Pro3EM](/gen2/Devices/Gen2/ShellyPro3EM), [ProEM](/gen2/Devices/Gen2/ShellyProEM), [EM Gen3](/gen2/Devices/Gen3/ShellyEMG3), [EM Gen4](/gen2/Devices/Gen4/ShellyEMG4): Set protection limits from the installed CT rating
+* [Scripting](/gen2/ComponentsAndServices/Script): Disable the script or service that crashed the device more reliably, don't start services in safe mode
+* [Scripting](/gen2/ComponentsAndServices/Script): Fix `on` being ignored in Switch/Light/CCT/RGB(W) `set()`
+* [Scripting](/gen2/ComponentsAndServices/Script): Fix crashes in `Service.PutFile` with null data and in `JsTest.pass()`/`fail()`
+* [Scripting](/gen2/ComponentsAndServices/Script): Fix crashes with many queued `Shelly.call` requests, self-clearing timers and low memory
+* [Scripting](/gen2/ComponentsAndServices/Script): Limit `Service.GetFile` and `Script.GetCode` response chunk size to avoid out-of-memory crashes
+* [Sys](/gen2/ComponentsAndServices/Sys): Keep the stored default config when a new one does not fit, report the maximum size in `Sys.GetStatus`
+* [Virtual Components](/gen2/DynamicComponents/Virtual/): Fix crash for components without a component owner
+* [Zigbee](/gen2/ComponentsAndServices/Zigbee): Fix Gen4 routers ignoring commands after a few hours
+
+### Removed ###
+
+* [Sys](/gen2/ComponentsAndServices/Sys): Remove backup and default config from sleeping battery devices
+* [Sys](/gen2/ComponentsAndServices/Sys): Remove custom default config from devices without a firmware-controlled reset button
+
+Modbus: Disable the TCP server by default
+
+#### Modbus TCP off by default ####
+
+The Modbus TCP server has no authentication, so from 2.2.2-beta1 it is disabled by default. The RTU server is not affected.
+
+* New and factory-reset devices start with Modbus TCP disabled.
+* Devices where Modbus TCP was explicitly enabled keep it enabled.
+* On other devices, Modbus TCP stays on for 90 minutes after the update. If a Modbus TCP request arrives in that time, the server stays enabled. Otherwise it is disabled. Connecting without sending a request does not count.
+
+To enable or disable the server, use [`Modbus.SetConfig`](/gen2/ComponentsAndServices/Modbus#modbussetconfig) with `enable`. The change applies without a restart.
+
 [2.2.1] 2026-11-13
 ----------
 

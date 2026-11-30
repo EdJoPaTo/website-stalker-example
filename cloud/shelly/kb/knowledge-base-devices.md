@@ -93,6 +93,7 @@ Learn everything you need about Shelly devices – features, applications and sp
 * [Shelly Dimmer 0/1-10V PM Gen4](https://kb.shelly.cloud/knowledge-base/shelly-dimmer-0-1-10v-pm-gen4)
 * [Shelly EM Gen4](https://kb.shelly.cloud/knowledge-base/shelly-em-gen4)
 * [Shelly Presence Gen4](https://kb.shelly.cloud/knowledge-base/shelly-presence-gen4)
+* [Shelly IR Controller Gen4](https://kb.shelly.cloud/knowledge-base/shelly-ir-controller-gen4)
 * [Shelly Mini Gen4 devices](https://kb.shelly.cloud/knowledge-base/shelly-mini-gen4-devices)
 
 [Shelly Pro devices](https://kb.shelly.cloud/knowledge-base/shelly-pro-devices)

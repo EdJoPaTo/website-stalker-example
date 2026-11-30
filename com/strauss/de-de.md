@@ -86,21 +86,6 @@ Deals
 
  innerhalb der EU bis zum 31.01.2027
 
- Neuheiten
----
-
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
  Neuzugänge
 ---
 
@@ -140,21 +125,6 @@ für kalte Tage
  (m. MwSt.)
 ---
 
- Neuheiten
----
-
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
  Neuzugänge
 ---
 
@@ -185,21 +155,6 @@ für kalte Tage
 
 [](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-parka-e-s-work-travel-3135610-78259-1939.html)
 
- Neuheiten
----
-
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
  Neuzugänge
 ---
 
@@ -220,11 +175,6 @@ für kalte Tage
 [](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-jacke-e-s-work-travel-3135620-78269-1939.html)
 
 [](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-parka-e-s-work-travel-3135610-78259-1939.html)
-
- Verlängertes Umtauschrecht
----
-
- innerhalb der EU bis zum 31.01.2027
 
 Alles für den Job:
 Profi-Arbeitskleidung vom Experten
