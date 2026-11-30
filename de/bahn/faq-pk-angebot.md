@@ -4823,7 +4823,7 @@ Ein automatischer Umtausch in ein ermäßigtes Jobticket ist leider nicht mögli
  Wie hoch ist der Arbeitgeberzuschuss für das Deutschland-Ticket Jobticket?
 ----------
 
-Der Arbeitgeberzuschuss beträgt mindestens 25 Prozent des Ticketpreises. Dadurch wird das Deutschland-Ticket als Jobticket (63 Euro + 5 Prozent Rabatt) für Mitarbeitende besonders attraktiv.
+Der Arbeitgeberzuschuss beträgt mindestens 25 Prozent des Ticketpreises. Dadurch wird das Deutschland-Ticket als Jobticket (ab 1. Januar 2027: 66,80 Euro + 5 Prozent Rabatt) für Mitarbeitende besonders attraktiv.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/dt-jobticket-arbeitgeberzuschuss)
 

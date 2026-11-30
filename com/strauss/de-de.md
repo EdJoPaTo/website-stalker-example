@@ -59,22 +59,6 @@ für kalte Tage
 
 [](https://www.strauss.com/de/de/black-deals/softshelljacke-e-s-ambition-3135970-17911-1498.html)
 
- Softshelljacke e.s.ambition, Damen
-
- \-49%
----
-
-59,38 €
-
- 29,74 €
----
-
- (m. MwSt.)
-
-49,90 € **24,99 €** (o. MwSt.)
-
-[](https://www.strauss.com/de/de/black-deals/softshelljacke-e-s-ambition-damen-3140870-17907-1498.html)
-
  %
 ---
 

@@ -8,7 +8,7 @@ US English ANSI
 
 Quantity
 
-Est. total
+ Est. total
 
  €119.00
 
@@ -82,16 +82,16 @@ FAQs
 
  Close
 
- Batch 14 - Ships Q2
+ Batch 15 - Ships Q2
 
  Batch timelines
 ----------
 
- Batch 1  Ships Q1 - Sold Out  Batch 2  Ships Q1 - Sold Out  Batch 3  Ships Q1 - Sold Out  Batch 4  Ships Q1 - Sold Out  Batch 5  Ships Q1 - Sold Out  Batch 6  Ships Q1 - Sold Out  Batch 7  Ships Q1 - Sold Out  Batch 8  Ships Q1 - Sold Out  Batch 9  Ships Q1 - Sold Out  Batch 10  Ships Q1 - Sold Out  Batch 11  Ships Q2 - Sold Out  Batch 12  Ships Q2 - Sold Out  Batch 13  Ships Q2 - Sold Out  Batch 14  Ships Q2  Batch 15  Ships Q2
+ Batch 1  Ships Q1 - Sold Out  Batch 2  Ships Q1 - Sold Out  Batch 3  Ships Q1 - Sold Out  Batch 4  Ships Q1 - Sold Out  Batch 5  Ships Q1 - Sold Out  Batch 6  Ships Q1 - Sold Out  Batch 7  Ships Q1 - Sold Out  Batch 8  Ships Q1 - Sold Out  Batch 9  Ships Q1 - Sold Out  Batch 10  Ships Q1 - Sold Out  Batch 11  Ships Q2 - Sold Out  Batch 12  Ships Q2 - Sold Out  Batch 13  Ships Q2 - Sold Out  Batch 14  Ships Q2 - Sold Out  Batch 15  Ships Q2  Batch 16  Ships Q2
 
  Close
 
- Batch 14 - Ships Q2
+ Batch 15 - Ships Q2
 
  Add to bag
 
@@ -109,19 +109,19 @@ Out of stock
 
 Quantity
 
-Est. total
+ Est. total
 
 €119 €119.00
 
 VAT Included
 
-Deposit
+ Deposit
 
 €50.00
 
  Secure your pre-order with a deposit. Cancel any time before shipment for a full refund.
 
-Batch 14 Ships Q2
+ Batch 15  Ships Q2
 
  Add pre-order to bag
 
@@ -219,7 +219,7 @@ US English ANSI
 
 Quantity
 
-Est. total
+ Est. total
 
  €119.00
 
@@ -293,16 +293,16 @@ FAQs
 
  Close
 
- Batch 14 - Ships Q2
+ Batch 15 - Ships Q2
 
  Batch timelines
 ----------
 
- Batch 1  Ships Q1 - Sold Out  Batch 2  Ships Q1 - Sold Out  Batch 3  Ships Q1 - Sold Out  Batch 4  Ships Q1 - Sold Out  Batch 5  Ships Q1 - Sold Out  Batch 6  Ships Q1 - Sold Out  Batch 7  Ships Q1 - Sold Out  Batch 8  Ships Q1 - Sold Out  Batch 9  Ships Q1 - Sold Out  Batch 10  Ships Q1 - Sold Out  Batch 11  Ships Q2 - Sold Out  Batch 12  Ships Q2 - Sold Out  Batch 13  Ships Q2 - Sold Out  Batch 14  Ships Q2  Batch 15  Ships Q2
+ Batch 1  Ships Q1 - Sold Out  Batch 2  Ships Q1 - Sold Out  Batch 3  Ships Q1 - Sold Out  Batch 4  Ships Q1 - Sold Out  Batch 5  Ships Q1 - Sold Out  Batch 6  Ships Q1 - Sold Out  Batch 7  Ships Q1 - Sold Out  Batch 8  Ships Q1 - Sold Out  Batch 9  Ships Q1 - Sold Out  Batch 10  Ships Q1 - Sold Out  Batch 11  Ships Q2 - Sold Out  Batch 12  Ships Q2 - Sold Out  Batch 13  Ships Q2 - Sold Out  Batch 14  Ships Q2 - Sold Out  Batch 15  Ships Q2  Batch 16  Ships Q2
 
  Close
 
- Batch 14 - Ships Q2
+ Batch 15 - Ships Q2
 
  Add to bag
 
@@ -318,18 +318,18 @@ Battery life may vary depending on your usage modes and operating conditions.
 
 Quantity
 
-Est. total
+ Est. total
 
 €119 €119.00
 
 VAT Included
 
-Deposit
+ Deposit
 
 €50.00
 
  Secure your pre-order with a deposit. Cancel any time before shipment for a full refund.
 
-Batch 14 Ships Q2
+ Batch 15  Ships Q2
 
  Add pre-order to bag
