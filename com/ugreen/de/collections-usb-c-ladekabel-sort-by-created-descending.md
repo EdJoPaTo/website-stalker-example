@@ -14,6 +14,8 @@ NEU
 
 [UGREEN USB-C Kabel (240W, Digital Display, E-Marker Chip)](https://de.ugreen.com/products/usb-c-kabel-240w-digital-display-e-marker-chip)
 
+ 72 h Blitzangebot
+
 [UGREEN USB-C Ladekabel (240W PD3.1, 480Mbps, E-Marker)](https://de.ugreen.com/products/usb-c-ladekabel-240w-pd3-1-480mbps-e-marker)
 
 [UGREEN Nexode ausziehbares USB-C-Kabel (100W)](https://de.ugreen.com/products/nexode-100w-ausziehbares-usb-c-kabel)
