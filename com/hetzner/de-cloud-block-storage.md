@@ -48,23 +48,23 @@ Volumes (Block Storage) und Object Storage unterscheiden sich vor allem im Daten
 Häufig gestellte Fragen
 ----------
 
-* **Was sind Hetzner Cloud-Volumes und wofür eignen sie sich?**
+* Was sind Hetzner Cloud-Volumes und wofür eignen sie sich?
 
    Hetzner Cloud-Volumes sind SSD-basierter, netzwerkgebundener Block Storage, den Sie flexibel an Ihre Cloud Server anhängen können, um deren Speicherplatz zu erweitern. Sie verhalten sich wie eine zusätzliche Festplatte und eignen sich besonders für datenintensive Anwendungen, Datenbanken oder Logs.
 
-* **Welche Größen sind möglich und kann ich ein Volume später ändern?**
+* Welche Größen sind möglich und kann ich ein Volume später ändern?
 
    Ein Volume kann zwischen 10 GB und 10 TB groß sein. Sie können die Größe jederzeit nach oben anpassen, ein Verkleinern ist jedoch nicht möglich; nach der Vergrößerung muss das Dateisystem im Betriebssystem manuell erweitert werden.
 
-* **Wie sorgt Hetzner bei Volumes für Ausfallsicherheit meiner Daten?**
+* Wie sorgt Hetzner bei Volumes für Ausfallsicherheit meiner Daten?
 
   Jeder Datenblock eines Volumes wird in den Hetzner Rechenzentren auf drei unterschiedlichen physischen Servern gespeichert (dreifache Replikation). Dadurch bleiben Ihre Daten auch dann verfügbar, wenn einzelne Hardware-Komponenten ausfallen.
 
-* **Wie viele Volumes kann ich pro Cloud Server nutzen und kann ein Volume mehrere Server gleichzeitig bedienen?**
+* Wie viele Volumes kann ich pro Cloud Server nutzen und kann ein Volume mehrere Server gleichzeitig bedienen?
 
   Sie können bis zu 16 Volumes an einem einzelnen Hetzner Cloud Server nutzen. Ein Volume kann allerdings immer nur an genau einen Server gleichzeitig angehängt werden und ist nicht parallel von mehreren Servern beschreibbar.
 
-* **In welchen Umgebungen kann ich Volumes verwenden?**
+* In welchen Umgebungen kann ich Volumes verwenden?
 
   Volumes sind speziell für die Hetzner Cloud konzipiert und lassen sich nur an Cloud Servern einsetzen. Eine direkte Nutzung an Dedicated Servern ist nicht möglich.
 

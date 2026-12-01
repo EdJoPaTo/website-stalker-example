@@ -124,19 +124,19 @@ Unsere Storage Share wird auf Servern in Falkenstein gehostet. Ein DSGVO-konform
 Häufig gestellte Fragen
 ----------
 
-* **Wie wird die Datensicherheit beim Storage Share gewährleistet?**
+* Wie wird die Datensicherheit beim Storage Share gewährleistet?
 
   Das Filesystem toleriert mehrere gleichzeitige Festplattenausfälle und sobald minimalste Unregelmäßigkeiten entstehen, werden diese sofort ausgetauscht, wodurch die Ausfallwahrscheinlichkeit sehr gering ist. Zusätzlich wird ein Filesystem eingesetzt, welches per Checksummen die Konsistenz der Daten prüft und Fehler automatisch behebt. Die Datenbanken der Instanzen werden in einem Clusterverbund genutzt, wodurch auch hier ein Komplettausfall dieser sehr unwahrscheinlich ist. Mehrere Male am Tag werden zudem Backups erstellt. Wenn die Daten dann auch noch zusätzlich über eine Clientsoftware mit dem lokalen Rechner synchronisiert werden, liegt zusätzlich eine Kopie auch auf Ihrem Rechner.
 
-* **Wie kann ich Backups erstellen?**
+* Wie kann ich Backups erstellen?
 
   Backups werden automatisch mehrere Male am Tag erstellt. Die Backups liegen auf anderen Host-Systemen als Ihr Storage Share. Sie können ein Backup über konsoleH wiederherstellen, sobald es fertig gestellt wurde.
 
-* **Wie ist die Kontingent Option „unbegrenzt“ gemeint?**
+* Wie ist die Kontingent Option „unbegrenzt“ gemeint?
 
   Bei der Speicherkontingenteinstellung eines Nutzers kann die Auswahl „unbegrenzt“ benutzt werden. Dabei handelt es sich nicht um einen Fehler, sondern man besitzt als Nutzer nur ein unbegrenztes Kontingent bis zum Limit seiner kompletten NX.
 
-* **Kann ich mein Handy verbinden?**
+* Kann ich mein Handy verbinden?
 
   Ja, es gibt eine Nextcloud App für iOS und Android, die auch für Storage Share kompatibel ist. Die Apps können Sie unter folgenden Links downloaden.
 
@@ -145,15 +145,15 @@ Häufig gestellte Fragen
 
   Nach dem Starten der App, müssen Sie die Serveradresse eingeben und sich mit den Benutzerdaten einloggen.
 
-* **Kann ich meine Daten mit einem anderen Benutzer auf einem anderen Server teilen?**
+* Kann ich meine Daten mit einem anderen Benutzer auf einem anderen Server teilen?
 
   Ja, das Teilen von Daten zwischen unterschiedlichen Servern ist mithilfe der Federated-Cloud-ID möglich. Die Cloud-ID können Sie unter dem Profilbild, auf dem Link „Einstellungen“ und der Option „Teilen“ finden. Danach öffnen Sie das Teilen-Menü des gewünschten Elements. In der Zeile „Name, Federated-Cloud-ID oder E-Mail-Adresse...“ kann die Cloud-ID eingetragen werden. Eine ausgeschriebene Adresse könnte zum Beispiel so aussehen „Admin@nx\*\*\*\*.your-storageshare.de“.
 
-* **Können andere Domains als „nx\*.your-storageshare.de“ genutzt werden?**
+* Können andere Domains als „nx\*.your-storageshare.de“ genutzt werden?
 
   Eine Aufschaltung einer Subdomain ist über die konsoleH möglich. Legen Sie am besten 24h vorher einen CNAME Eintrag für die entsprechende Subdomain in Ihrer DNS-Verwaltung an. Wählen Sie anschließend in konsoleH die entsprechende Storage Share Instanz und klicken Sie links auf den Punkt "Einstellungen; Konfiguration; Subdomains". Geben Sie dort die vollständige Subdomain (z. B. cloud.example.com), um diese hinzuzufügen. Eine detaillierte Anleitung finden Sie in [Hetzner Docs](https://docs.hetzner.com/de/storage/storage-share/configuration/subdomain).
 
-* **Kann das Feature „xyz“ hinzugefügt werden?**
+* Kann das Feature „xyz“ hinzugefügt werden?
 
   Das ist leider nicht möglich, da der Storage Share nicht von uns entwickelt wird. Storage Share basiert auf der Open-Source-Software von Nextcloud. Sie können allerdings über das offizielle Github Repository ein Feature Request erstellen: <https://github.com/nextcloud/server/>
 

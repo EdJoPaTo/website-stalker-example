@@ -446,27 +446,27 @@ Und das alles ganz simpel: von der Einrichtung bis hin zur Nutzung. Bei Fragen h
 Häufig gestellte Fragen
 ----------
 
-* **Wie werden die Cloud Server abgerechnet?**
+* Wie werden die Cloud Server abgerechnet?
 
   Alle Cloud Server haben sowohl eine monatliche Preisobergrenze als auch einen Preis pro Stunde. Die Rechnung deines Cloud Servers wird niemals die monatliche Preisobergrenze überschreiten. Wenn du den Cloud Server vor Ablauf eines Monats löschst, wird dir nur der Stundensatz in Rechnung gestellt. Bis zur Löschung wird dir jeder Cloud Server berechnet, unabhängig davon ob er aktiv genutzt wird.
 
-* **Werden abgeschaltete Cloud Server berechnet?**
+* Werden abgeschaltete Cloud Server berechnet?
 
   Ja. Alle Cloud Server, die erfolgreich angelegt wurden, werden bis zur Löschung in Rechnung gestellt, unabhängig von ihrem Status. Das liegt daran, dass wir intern den Servern volle Ressourcen zuweisen, unabhängig von ihrem Energiezustand. Ebenso ermöglicht es dir schnelle Start- und Bootzeiten.
 
-* **Was sind die Hetzner Cloud Volumes?**
+* Was sind die Hetzner Cloud Volumes?
 
   Es ist eine Funktion für schnellen, flexiblen und kostengünstigen (SSD-basierten) Block Storage, den du an deinen Hetzner Cloud Server anschließen kannst.
 
-* **Wie speichert Hetzner Online die Daten in den Volumes?**
+* Wie speichert Hetzner Online die Daten in den Volumes?
 
   Jeder Datenblock wird auf drei verschiedenen physischen Servern gespeichert (Triple Replication).
 
-* **Wie viele Server kann ich erstellen?**
+* Wie viele Server kann ich erstellen?
 
   Standardmäßig hat jeder Kunde ein Limit für die gleichzeitig verwendbaren Ressourcen, welche wir anbieten. Du kannst eine Anfrage zur Limiterhöhung über den entsprechenden Menüpunkt in der Hetzner Console an uns senden. Nach einer kurzen Überprüfung der vertraglichen Voraussetzungen sollte es uns möglich sein, die Limits zu erhöhen.
 
-* **Wann wird Feature X kommen?**
+* Wann wird Feature X kommen?
 
   Wir wollen uns Produkte immer weiter verbessern und durch neue Funktionen und Dienste ergänzen. Dazu sind wir auf dein Feedback angewiesen. Es gibt mehrere Möglichkeiten, wie du uns Produkt-Feedback oder Funktionswünsche mitteilen kannst:
 
@@ -475,7 +475,7 @@ Häufig gestellte Fragen
 
   Leider können wir dir keine genaue Roadmap der Funktionen und Dienste, an denen wir arbeiten, zur Verfügung stellen. Du kannst uns aber auf unseren Social-Media-Kanälen folgen und so auf dem Laufenden bleiben.
 
-* **Wird die Cloud an weiteren Standorten in verschiedenen geografischen Regionen angeboten werden?**
+* Wird die Cloud an weiteren Standorten in verschiedenen geografischen Regionen angeboten werden?
 
   Wir haben unsere Cloud-Standorte in den vergangenen Jahren kontinuierlich erweitert. Mittlerweile haben wir neben Deutschland und Finnland auch internationale Locations in Ashburn, Virginia; Hillsboro, Oregon (USA) sowie Singapur. Wir prüfen weiterhin mögliche Optionen. Wenn Sie die Eröffnung eines neuen Standorts nicht verpassen wollen, abonnieren Sie unseren [Newsletter](https://www.hetzner.com/de/newsroom/newsletter/) oder folgen Sie uns auf unseren Social-Media-Kanälen.
 

@@ -13,79 +13,6 @@ Neuheiten
 
 [](https://www.strauss.com/de/de/sale/)
 
- Black Deals
----
-
- bis zum 30.11.2026
----
-
- Heiße Deals
-für kalte Tage
-----------
-
----
-
- Nur solange der Vorrat reicht!
----
-
- Black Deals
----
-
- bis zum 30.11.2026
----
-
- Heiße Deals
-für kalte Tage
-----------
-
----
-
- Nur solange der Vorrat reicht!
----
-
- Softshelljacke e.s.ambition, Herren
-
- \-49%
----
-
-59,38 €
-
- 29,74 €
----
-
- (m. MwSt.)
-
-49,90 € **24,99 €** (o. MwSt.)
-
-[](https://www.strauss.com/de/de/black-deals/softshelljacke-e-s-ambition-3135970-17911-1498.html)
-
- %
----
-
- Black
-Deals
----
-
-[jetzt sparen](https://www.strauss.com/de/de/black-deals/)
-
-[jetzt sparen](https://www.strauss.com/de/de/black-deals/)
-
-[](https://www.strauss.com/de/de/black-deals/)
-
- Weihnachts-Deals
----
-
-[sparen im Set](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
-
-[sparen im Set](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
-
-[](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
-
- Verlängertes Umtauschrecht
----
-
- innerhalb der EU bis zum 31.01.2027
-
  Neuzugänge
 ---
 
@@ -125,6 +52,21 @@ für kalte Tage
  (m. MwSt.)
 ---
 
+ Neuheiten
+---
+
+[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+
+ Geschenkideen
+---
+
+[](https://www.strauss.com/de/de/geschenkideen/)
+
+ % Sale
+---
+
+[](https://www.strauss.com/de/de/sale/)
+
  Neuzugänge
 ---
 
@@ -155,6 +97,21 @@ für kalte Tage
 
 [](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-parka-e-s-work-travel-3135610-78259-1939.html)
 
+ Neuheiten
+---
+
+[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+
+ Geschenkideen
+---
+
+[](https://www.strauss.com/de/de/geschenkideen/)
+
+ % Sale
+---
+
+[](https://www.strauss.com/de/de/sale/)
+
  Neuzugänge
 ---
 
@@ -175,6 +132,11 @@ für kalte Tage
 [](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-jacke-e-s-work-travel-3135620-78269-1939.html)
 
 [](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-parka-e-s-work-travel-3135610-78259-1939.html)
+
+ Verlängertes Umtauschrecht
+---
+
+ innerhalb der EU bis zum 31.01.2027
 
 Alles für den Job:
 Profi-Arbeitskleidung vom Experten
@@ -425,7 +387,7 @@ gleichzeitig betreiben.
  Regenschutz + ultraleichte Wärme
 ---
 
- 3 Tagevarianten
+ 3 Tragevarianten
 ---
 
  3-in-1 Funktionsjacke

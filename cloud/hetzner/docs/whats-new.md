@@ -3,6 +3,32 @@ What's New
 
 This page tracks major releases and incremental improvements for the Hetzner platform.
 
+### Hetzner Inference API now available ###
+
+The new Hetzner Inference API allows you to integrate various AI models into your own applications and projects with high flexibility.
+
+* **Versatile possibilities**
+
+  Access to different open-weight models for tasks such as programming, data analysis, and semantic search.
+
+* **Features**
+
+  Prompt caching: Recurring prompts are not reprocessed. This reduces costs and response times.
+
+  Zero Data Retention (ZDR): Data provided to a model is not permanently stored and is not used for training purposes.
+
+  Hosted in Europe: All models are hosted in our European data centers.
+
+* **Predictable costs**
+
+  Usage-based billing: We charge only for the tokens that the models actually process for your requests.
+
+  Custom consumption caps: You can set a consumption cap that defines the maximum amount an Inference Token can cost per calendar month. When the Inference Token reaches its cap, the API rejects further requests of this Inference Token.
+
+* **OpenAI- and Anthropic-compatible API**
+
+  Support for common API formats makes the integration into existing applications easy. An Inference Token is required to access the API. See [Getting started with the API](https://docs.hetzner.com/ai/inference-api/api-usage/text-generation).
+
 ### Assistant: Now available across the Console ###
 
 Our Assistant is now available on every page of the Hetzner Console. Whether it's a question about features, product choices, or your own infrastructure — it provides explanations, recommendations, and potential solutions, and can resolve many issues directly.

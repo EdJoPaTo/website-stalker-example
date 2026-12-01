@@ -56,17 +56,30 @@ Sie können Ihre Fahrradkarten nicht online buchen. Kontaktieren Sie unsere DB V
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/02wo-kann-ich-die-fahrradmitnahme-fuer-reisen-innerhalb-deutschlands-buchen)
 
- Wo kann ich die Fahrradmitnahme für internationale Reisen buchen?
+ Wie kann ich mein Fahrrad auf internationalen Reisen mitnehmen und buchen?
 ----------
 
-Sie können die Stellplatzreservierung für ihr Fahrrad zusammen mit der Fahrradkarte online und in der App buchen. Das geht oft auch für internationale Züge.
+Auf vielen internationalen Verbindungen können Sie Ihr Fahrrad mitnehmen. Ob die Fahrradmitnahme möglich ist und ob noch Stellplätze verfügbar sind, können Sie direkt bei der Verbindungssuche auf bahn.de und in der App DB Navigator prüfen oder wenden Sie sich an ein DB Reisezentrum, eine DB Agentur oder an die Service-Rufnummer [030 2970](tel:+49302970).
 
-Fügen Sie in der Buchungsanfrage auch ein Fahrrad hinzu, um Verbindungen mit Fahrradmitnahme angezeigt zu bekommen.
-Das Fahrradsymbol zeigt Ihnen, ob noch Stellplätze im ICE, IC- oder EC-Zug frei sind (rotes Fahrradsymbol = Fahrradstellplätze nicht mehr verfügbar). Sie können auch die Umsteigezeit verlängern, wenn Sie etwas mehr Zeit für den Umstieg mit Ihrem Fahrrad haben möchten.
+Da die Anzahl der Fahrradstellplätze begrenzt ist, empfehlen wir eine frühzeitige Buchung. Im Allgemeinen ist die Buchung bis 6 Monate im Voraus möglich, maximal bis Mitte Dezember eines Jahres.
 
-Bei manchen internationalen Zügen ist das Fahrradsymbol grau. Das heißt, dass die Fahrradmitnahme nicht sicher möglich ist. Wenden Sie sich in diesem Fall an die DB Reisezentren, DB Agenturen oder an die Service-Rufnummer [030 2970](tel:+49302970).
+**So finden und buchen Sie eine Verbindung mit Fahrradmitnahme:**
 
-Hinweis: Es gibt eine Kennzeichnungspflicht für Reisen nach Italien (via Österreich/Brenner). Siehe hierzu auch "[Muss ich mein Fahrrad für die Mitnahme in Fernverkehrszügen kennzeichnen?](https://www.bahn.de/faq/19muss-ich-mein-fahrrad-fuer-die-mitnahme-in-fernverkehrszuegen-kennzeichnen)").
+Fügen Sie bei der Verbindungssuche unter "Reisende, Fahrräder und BahnCards" ein Fahrrad hinzu. Ihnen werden anschließend passende Verbindungen angezeigt. Sie können auch die Umsteigezeit verlängern, wenn Sie etwas mehr Zeit für den Umstieg mit Ihrem Fahrrad haben möchten.
+
+Das Fahrradsymbol zeigt Ihnen, ob eine Fahrradmitnahme möglich ist und ob noch Stellplätze verfügbar sind:
+
+* Grünes Fahrradsymbol: Für die ausgewählte Verbindung sind noch Fahrradstellplätze verfügbar. Sie können die Fahrradmitnahme im angezeigten Zug online buchen.
+* Rotes Fahrradsymbol: Es sind keine Fahrradstellplätze mehr verfügbar.
+* Graues Fahrradsymbol: Bei internationalen Verbindungen kann die Buchbarkeit der Fahrradmitnahme in einzelnen Fällen nicht direkt ermittelt werden. Bitte versuchen Sie die Buchung gegebenenfalls zu einem späteren Zeitpunkt erneut. Ist eine Online-Buchung weiterhin nicht möglich, können Sie sich zur Prüfung möglicher Buchungsalternativen an ein DB Reisezentrum wenden.
+
+**Das sollten Sie bei internationalen Reisen mit Fahrrad beachten:**
+
+* Für die Fahrradmitnahme im internationalen Fernverkehr benötigen Sie neben einer Fahrkarte für sich selbst eine Fahrradkarte und eine Stellplatzreservierung.
+* Im grenzüberschreitenden Verkehr von/nach/durch Deutschland sind nur handelsübliche Fahrräder mit 2 Rädern, 1 Sattel, 1 Paar Pedale zugelassen. Dies kann auch als E-Bike mit einer Unterstützungsleistung des Hilfsmotors bis 25 km/h sein.
+* Das Rad muss in der vorgesehenen Halterung sicher untergebracht werden und darf die Flucht- und Rettungswege nicht verstellen oder einschränken.
+* Planen Sie bei Umsteigeverbindungen ausreichend Zeit für den Umstieg mit Ihrem Fahrrad ein.
+* Für die Nutzung von Zügen innerhalb einzelner Länder können zusätzliche Regelungen gelten. Informieren Sie sich daher vor der Reise über die jeweiligen Bedingungen vor Ort.
 
 [Weitere Informationen zur Fahrradkarte im Fernverkehr](https://www.bahn.de/angebot/zusatzticket/fahrrad/fahrradkarte-fernverkehr)
 

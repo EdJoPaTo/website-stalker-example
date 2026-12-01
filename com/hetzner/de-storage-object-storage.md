@@ -125,7 +125,7 @@ Made in Germany Hosted DSGVO konform
 Frequently asked questions
 ----------
 
-* **In welchen Anwendungsfällen ist Object Storage besonders gut geeignet?**
+* In welchen Anwendungsfällen ist Object Storage besonders gut geeignet?
 
   Unser Object Storage-Dienst ist eine hochskalierbare und kostengünstige Lösung für die Speicherung großer Datenmengen. Die S3-kompatible Schnittstelle gewährleistet eine umfassende Kompatibilität mit modernen Anwendungen und Tools.
 
@@ -133,27 +133,27 @@ Frequently asked questions
 
   Weitere Informationen darüber findest Du in [unserer Dokumentation](https://docs.hetzner.com/de/storage/object-storage/faq/general/#in-welchen-anwendungsfallen-und-fur-welche-workloads-ist-object-storage-besonders-gut-geeignet).
 
-* **An welchen Standorten ist Object Storage verfügbar?**
+* An welchen Standorten ist Object Storage verfügbar?
 
   Derzeit ist Object Storage an den folgenden Standorten verfügbar: Falkenstein, DE (FSN1), Helsinki, FI (HEL1) und Nürnberg, DE (NBG1).
 
-* **Wie viel Speicherplatz kann ich maximal erhalten?**
+* Wie viel Speicherplatz kann ich maximal erhalten?
 
   Du kannst bis zu 100 Buckets erstellen. Jeder Bucket kann bis zu 100 TB an Daten und bis zu 50 Millionen Objekte speichern.
 
-* **Wie ist die Preisstruktur für Object Storage?**
+* Wie ist die Preisstruktur für Object Storage?
 
   Wir berechnen für die Nutzung von Object Storage einen Grundpreis von 7,72 € pro Monat, inkl. 19 % MwSt. pro Monat. Dieser Grundpreis beinhaltet 1 TB Speicherplatz (bis zu 744 TB-Stunden) und 1 TB Egress-Traffic. Speicherplatz und Datenverkehr, die über das im Grundpreis enthaltene Kontingent hinausgehen, werden auf Pay-as-you-go-Basis berechnet.
 
-* **Was bedeutet „Pay-as-you-go“ in diesem Abrechnungsmodell?**
+* Was bedeutet „Pay-as-you-go“ in diesem Abrechnungsmodell?
 
   Das Pay-as-you-go-Abrechnungsmodell bedeutet, nur für das zu bezahlen, was auch tatsächlich genutzt wird. Du zahlst einen Grundpreis pro Stunde für die Nutzung von Object Storage. Jede Stunde, in der mindestens ein Bucket aktiv ist, wird in Rechnung gestellt, auch wenn dieser leer ist. Die Nutzung wird stundenweise berechnet, sowohl in Bezug auf den Speicher als auch auf den Datenverkehr. Wenn die Nutzung das im Grundpreis enthaltene Kontingent übersteigt, wird der Überschuss in Rechnung gestellt.
 
-* **Wie wird der Grundpreis in Rechnung gestellt?**
+* Wie wird der Grundpreis in Rechnung gestellt?
 
   Der Grundpreis wird stündlich mit 0,0124 € pro Stunde, inkl. 19 % MwSt. pro Stunde (maximal 7,72 € pro Monat, inkl. 19 % MwSt. pro Monat) in Rechnung gestellt. Jede Stunde, in der mindestens ein Bucket aktiv ist, wird in Rechnung gestellt, auch wenn dieser leer ist.
 
-* **Welcher Datenverkehr ist kostenlos?**
+* Welcher Datenverkehr ist kostenlos?
 
   Die folgenden Arten von Datenverkehr sind kostenlos:
 
@@ -161,11 +161,11 @@ Frequently asked questions
   * Interner Datenverkehr innerhalb der EU-Zentralnetzes.
   * S3-API-Aufrufe wie PUT-, GET- oder DELETE-Anfragen.
 
-* **Kann ich ungenutztes im Grundpreis enthaltenes Kontingent auf den nächsten Monat übertragen?**
+* Kann ich ungenutztes im Grundpreis enthaltenes Kontingent auf den nächsten Monat übertragen?
 
   Nein, ungenutztes freies Kontingent verfällt am Ende des Monats und kann nicht übertragen werden.
 
-* **Was passiert, wenn ich das im Grundpreis enthaltene Kontingent überschreite?**
+* Was passiert, wenn ich das im Grundpreis enthaltene Kontingent überschreite?
 
   Wenn der Speicher- oder Ausgangsdatenverkehr das inbegriffene Kontingent überschreitet, fallen zusätzliche Gebühren an (alle Preise verstehen sich zuzüglich Mehrwertsteuer):
 
@@ -173,15 +173,15 @@ Frequently asked questions
   * Ausgehender Datenverkehr: 1,1900 € pro Stunde, inkl. 19 % MwSt. pro TB.
   * Speicherplatz und Datenverkehr werden mit einer Genauigkeit von vier Nachkommastellen abgerechnet (z.B. 1,2345 TB)
 
-* **Ist das enthaltene Speicher- und Verkehrskontingent pro Bucket?**
+* Ist das enthaltene Speicher- und Verkehrskontingent pro Bucket?
 
   Nein, das inbegriffene Kontingent gilt für den gesamten Speicherplatz und Datenverkehr in allen Buckets deines Kontos.
 
-* **Wie wird der Speicherverbrauch gemessen?**
+* Wie wird der Speicherverbrauch gemessen?
 
   Der Speicherplatz wird in TB-Stunden (TB-h) gemessen, die sowohl die Menge der gespeicherten Daten als auch die Dauer ihrer Speicherung widerspiegeln. Ein Beispiel: Die Speicherung von 1 TB für 1 Stunde entspricht 1 TB-h. Die Speicherung von 10 TB für 5 Stunden entspricht 50 TB-h. Die Speicherung von 1 TB in der ersten Stunde und 4 TB in der zweiten Stunde entspricht 5 TB-h. Deine gesamten TB-Stunden für den Monat werden mit deinem kumulierten inbegriffenem Kontingent verglichen.
 
-* **Wie hoch sind die Kosten für die Speicherung sehr kleiner Objekte (weniger als 64 KB)?**
+* Wie hoch sind die Kosten für die Speicherung sehr kleiner Objekte (weniger als 64 KB)?
 
   Wenn du Object Storage zum Speichern von Objekten verwendest, die kleiner als 64 Kilobytes (KB) sind, solltest du wissen, dass unsere Mindestobjektgröße für die Abrechnung 64 KB beträgt. Du kannst Objekte, die kleiner als 64 KB sind, im Objektspeicher speichern, aber wenn du (zum Beispiel) ein 10 KB großes Objekt speicherst, wird es dir in Rechnung gestellt, als wäre es ein 64 KB großes Objekt.
 

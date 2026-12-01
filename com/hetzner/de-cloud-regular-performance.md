@@ -82,7 +82,7 @@ Für Cloud-Server an EU-Standorten sind mind. 20 TB Inklusivtraffic enthalten. F
 
  /Monat 6,53 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- ap-southeast SIN1
+ ap-southeast SIN
 
  Traffic inklusive
 
@@ -140,7 +140,7 @@ Für Cloud-Server an EU-Standorten sind mind. 20 TB Inklusivtraffic enthalten. F
 
  /Monat 11,89 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- ap-southeast SIN1
+ ap-southeast SIN
 
  Traffic inklusive
 
@@ -198,7 +198,7 @@ Für Cloud-Server an EU-Standorten sind mind. 20 TB Inklusivtraffic enthalten. F
 
  /Monat 20,22 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- ap-southeast SIN1
+ ap-southeast SIN
 
  Traffic inklusive
 
@@ -256,7 +256,7 @@ Für Cloud-Server an EU-Standorten sind mind. 20 TB Inklusivtraffic enthalten. F
 
  /Monat 36,28 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- ap-southeast SIN1
+ ap-southeast SIN
 
  Traffic inklusive
 
@@ -314,7 +314,7 @@ Für Cloud-Server an EU-Standorten sind mind. 20 TB Inklusivtraffic enthalten. F
 
  /Monat 70,79 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- ap-southeast SIN1
+ ap-southeast SIN
 
  Traffic inklusive
 
@@ -372,7 +372,7 @@ Für Cloud-Server an EU-Standorten sind mind. 20 TB Inklusivtraffic enthalten. F
 
  /Monat 101,73 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- ap-southeast SIN1
+ ap-southeast SIN
 
  Traffic inklusive
 
@@ -430,7 +430,7 @@ Für Cloud-Server an EU-Standorten sind mind. 20 TB Inklusivtraffic enthalten. F
 
  /Monat 132,08 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- ap-southeast SIN1
+ ap-southeast SIN
 
  Traffic inklusive
 
@@ -464,7 +464,7 @@ Für Cloud-Server an AP-Standorten sind mind. 0,5 TB Inklusivtraffic enthalten. 
 
 Details
 
- us-west HIL1
+ us-west HIL
 
  Traffic inklusive
 
@@ -476,7 +476,7 @@ Für Cloud-Server an US-Standorten sind mind. 1 TB Inklusivtraffic enthalten. F�
 
  /Monat 21,41 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- us-east ASH1
+ us-east ASH
 
  Traffic inklusive
 
@@ -510,7 +510,7 @@ Für Cloud-Server an US-Standorten sind mind. 1 TB Inklusivtraffic enthalten. F�
 
 Details
 
- us-west HIL1
+ us-west HIL
 
  Traffic inklusive
 
@@ -522,7 +522,7 @@ Für Cloud-Server an US-Standorten sind mind. 1 TB Inklusivtraffic enthalten. F�
 
  /Monat 38,66 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- us-east ASH1
+ us-east ASH
 
  Traffic inklusive
 
@@ -556,7 +556,7 @@ Für Cloud-Server an US-Standorten sind mind. 1 TB Inklusivtraffic enthalten. F�
 
 Details
 
- us-west HIL1
+ us-west HIL
 
  Traffic inklusive
 
@@ -568,7 +568,7 @@ Für Cloud-Server an US-Standorten sind mind. 1 TB Inklusivtraffic enthalten. F�
 
  /Monat 74,96 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- us-east ASH1
+ us-east ASH
 
  Traffic inklusive
 
@@ -602,7 +602,7 @@ Für Cloud-Server an US-Standorten sind mind. 1 TB Inklusivtraffic enthalten. F�
 
 Details
 
- us-west HIL1
+ us-west HIL
 
  Traffic inklusive
 
@@ -614,7 +614,7 @@ Für Cloud-Server an US-Standorten sind mind. 1 TB Inklusivtraffic enthalten. F�
 
  /Monat 143,98 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- us-east ASH1
+ us-east ASH
 
  Traffic inklusive
 
@@ -648,7 +648,7 @@ Für Cloud-Server an US-Standorten sind mind. 1 TB Inklusivtraffic enthalten. F�
 
 Details
 
- us-west HIL1
+ us-west HIL
 
  Traffic inklusive
 
@@ -660,7 +660,7 @@ Für Cloud-Server an US-Standorten sind mind. 1 TB Inklusivtraffic enthalten. F�
 
  /Monat 283,80 € pro Monat, inkl. 19 % MwSt.  /Monat
 
- us-east ASH1
+ us-east ASH
 
  Traffic inklusive
 
@@ -799,23 +799,23 @@ Und das alles ganz simpel: von der Einrichtung bis hin zur Nutzung. Bei Fragen h
 Häufig gestellte Fragen
 ----------
 
-* **Wie werden die Cloud Server abgerechnet?**
+* Wie werden die Cloud Server abgerechnet?
 
   Alle Cloud Server haben sowohl eine monatliche Preisobergrenze als auch einen Preis pro Stunde. Die Rechnung deines Cloud Servers wird niemals die monatliche Preisobergrenze überschreiten. Wenn du den Cloud Server vor Ablauf eines Monats löschst, wird dir nur der Stundensatz in Rechnung gestellt. Bis zur Löschung wird dir jeder Cloud Server berechnet, unabhängig davon ob er aktiv genutzt wird.
 
-* **Wie hoch ist die Bandbreite Ihrer Cloud-Server?**
+* Wie hoch ist die Bandbreite Ihrer Cloud-Server?
 
   Die Host-Systeme für unsere Cloud-Instanzen verfügen alle über eine redundante 10-Gbit-Verbindung. Diese Verbindung wird von allen Instanzen auf dem Host gemeinsam genutzt. Wir bieten keine Bandbreitengarantien für unsere Cloud-Server, aber du kannst mit etwa 300 bis 500 Mbit rechnen.
 
-* **Gibt es eine Bibliothek, um von meiner Programmiersprache aus auf Hetzner Cloud zuzugreifen?**
+* Gibt es eine Bibliothek, um von meiner Programmiersprache aus auf Hetzner Cloud zuzugreifen?
 
   Wir unterhalten derzeit offizielle Open-Source-Bibliotheken für [Go](https://github.com/hetznercloud/hcloud-go) und [Python](https://github.com/hetznercloud/hcloud-python). Bibliotheken für andere Sprachen, die von der Community erstellt wurden, findest du in unserer [Awesome Hetzner Cloud List](https://github.com/hetznercloud/awesome-hcloud#libraries). Du kannst auch gerne selbst etwas entwickeln! Wirf einen Blick auf unsere API-Dokumentation unter [docs.hetzner.cloud](https://docs.hetzner.cloud/).
 
-* **Wird die Cloud an weiteren Standorten in verschiedenen geografischen Regionen angeboten werden?**
+* Wird die Cloud an weiteren Standorten in verschiedenen geografischen Regionen angeboten werden?
 
   Wir haben unsere Cloud-Standorte in den vergangenen Jahren kontinuierlich erweitert. Mittlerweile haben wir neben Deutschland und Finnland auch internationale Locations in Ashburn, Virginia; Hillsboro, Oregon (USA) sowie Singapur. Wir prüfen weiterhin mögliche Optionen. Wenn Sie die Eröffnung eines neuen Standorts nicht verpassen wollen, abonnieren Sie unseren [Newsletter](https://www.hetzner.com/de/newsroom/newsletter/) oder folgen Sie uns auf unseren Social-Media-Kanälen.
 
-* **Wann wird Feature X kommen?**
+* Wann wird Feature X kommen?
 
   Wir wollen uns Produkte immer weiter verbessern und durch neue Funktionen und Dienste ergänzen. Dazu sind wir auf dein Feedback angewiesen. Es gibt mehrere Möglichkeiten, wie du uns Produkt-Feedback oder Funktionswünsche mitteilen kannst:
 
@@ -824,11 +824,11 @@ Häufig gestellte Fragen
 
   Leider können wir dir keine genaue Roadmap der Funktionen und Dienste, an denen wir arbeiten, zur Verfügung stellen. Du kannst uns aber auf unseren Social-Media-Kanälen folgen und so auf dem Laufenden bleiben.
 
-* **Kann ich Windows installieren?**
+* Kann ich Windows installieren?
 
   Derzeit konzentrieren wir uns auf die Unterstützung von Linux als Betriebssystem. Wenn du möchtest, kannst du Windows selbst installieren. Wir haben bereits erfolgreiche Installationen gesehen. Allerdings bieten wir keinen Support für Windows an.
 
-* **Welche Linux-Distributionen werden unterstützt?**
+* Welche Linux-Distributionen werden unterstützt?
 
   Hetzner unterstützt eine Reihe gängiger Linux-Distributionen: Ubuntu, Fedora, Debian, CentOS, Rocky Linux und AlmaLinux. Du kannst diese bei der Erstellung von Cloud-Servern auswählen oder auf dedizierten Servern vorinstallieren lassen. Außerdem kann jedes andere Betriebssystem manuell über KVM/ISO installiert werden.
 

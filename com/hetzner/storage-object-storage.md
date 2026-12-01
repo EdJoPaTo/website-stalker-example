@@ -127,7 +127,7 @@ Made in Germany Hosted GDPR compliant
 Frequently asked questions
 ----------
 
-* **Which use cases are a good fit for Object Storage?**
+* Which use cases are a good fit for Object Storage?
 
   Our Object Storage service is a highly scalable and cost-effective solution for storing large amounts of data. The S3-compatible interface ensures broad compatibility with modern applications and tools.
 
@@ -135,27 +135,27 @@ Frequently asked questions
 
   For more information please see [our documentation](https://docs.hetzner.com/storage/object-storage/faq/general/#object-storage-is-best-suited-for).
 
-* **What locations will Object Storage be available?**
+* What locations will Object Storage be available?
 
   Currently, Object Storage is available in the following locations: Falkenstein, DE (FSN1), Helsinki, FI (HEL1), and Nuremberg, DE (NBG1).
 
-* **How much storage do I get?**
+* How much storage do I get?
 
   You can create up to 100 Buckets. Each Bucket can store up to 100 TB of data and up to 50 million objects.
 
-* **What is the pricing structure for Object Storage?**
+* What is the pricing structure for Object Storage?
 
   We charge a base price of € 6.49 per month, excl. VAT per month for using Object Storage. This base price includes 1 TB of storage (up to 744 TB-hours) and 1 TB of egress traffic. Storage and traffic that exceed the included quota are charged on a pay-as-you-go basis.
 
-* **What does “pay-as-you-go” mean in this billing model?**
+* What does “pay-as-you-go” mean in this billing model?
 
   The pay-as-you-go billing model means you only pay for what you use. You are charged a base price per hour for using Object Storage. You are billed for each hour that you have at least one active Bucket, even if it’s empty. Your usage is calculated by the hour in terms of both storage and traffic. If your usage exceeds the included quota, you are billed for the excess.
 
-* **How is the base price billed?**
+* How is the base price billed?
 
   The base price is billed hourly at € 0.0104 per hour, excl. VAT (capped at € 6.49 per month, excl. VAT per month). You are billed for each hour that you have at least one active Bucket, even if it’s empty.
 
-* **What traffic is free of charge?**
+* What traffic is free of charge?
 
   The following types of traffic are free of charge:
 
@@ -165,11 +165,11 @@ Frequently asked questions
 
   * S3 API calls such as PUT, GET, or DELETE requests.
 
-* **Can I carry over unused included quota to the next month?**
+* Can I carry over unused included quota to the next month?
 
   No, any unused included quota expires at the end of the month and cannot be carried over.
 
-* **What happens if I exceed the included quota?**
+* What happens if I exceed the included quota?
 
   If your storage or egress traffic exceeds the included quota, additional charges will apply (All prices are exclusive of VAT):
 
@@ -178,15 +178,15 @@ Frequently asked questions
   * Egress traffic: € 1.0000 per hour, excl. VAT per TB.
   * Storage and traffic are billed with an accuracy of four decimal places (e.g. 1.2345 TB)
 
-* **Is the included storage and traffic quota per Bucket?**
+* Is the included storage and traffic quota per Bucket?
 
   No, the included quota applies to the total storage and traffic across all Buckets in your account.
 
-* **How is storage consumption measured?**
+* How is storage consumption measured?
 
   Storage is measured in TB-hours (TB-h), which reflects both the amount of data stored and the duration it is stored for. For example: Storing 1 TB for 1 hour equals 1 TB-h. Storing 10 TB for 5 hours equals 50 TB-h. Storing 1 TB in the first hour and 4 TB in the second hour equals 5 TB-h. Your total TB-hours for the month are compared to your accumulated quota.
 
-* **What is the cost of storing very small objects (less than 64 KB)?**
+* What is the cost of storing very small objects (less than 64 KB)?
 
   If you are using Object Storage to store objects smaller than 64 kilobytes (KB), you should be aware that our minimum object size for billing purposes is 64 KB. You can store objects smaller than 64 KB in Object Storage, but if you store (for example) a 10 KB object, you will be charged as if it were a 64 KB object.
 

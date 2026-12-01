@@ -237,6 +237,10 @@ DB Lounge München
 
 * [DB Lounge München Lounge (PDF, 77 KB)](https://assets.static-bahn.de/dam/jcr:8dfa80ef-633a-4bc0-93be-4d37df49d6e2/05-Muenchen-Hbf.2022-04-22-10-08-47.pdf)
 
+#### Information ####
+
+**Information:** Vom 8. bis 13. Dezember 2026 ist der Aufzug zur DB Lounge München aufgrund von Renovierungsarbeiten außer Betrieb.
+
 DB Lounge Nürnberg
 ----------
 
