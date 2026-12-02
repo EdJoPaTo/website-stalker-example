@@ -237,7 +237,7 @@ Framework Laptop 13 Pro is available pre-built with Windows or Ubuntu pre-instal
 
  Great for Linux & Windows
 
-#### DIY Edition ####
+### DIY Edition ###
 
 Bring your own memory, storage, and operating system, including Linux, and build it yourself.
 
@@ -247,7 +247,7 @@ Bring your own memory, storage, and operating system, including Linux, and build
 
  With Ubuntu or Windows
 
-###### Pre-built ######
+### Pre-built ###
 
 Ready to go out of the box with Ubuntu or Windows 11. Easy to upgrade or switch.
 

@@ -43,6 +43,7 @@ For a summary of all entries with associated metadata, see [File Format Cross-Re
 [gzip](gzip/)
 [lzh](lzh/)
 [mozilla\_mar](mozilla_mar/)
+[nix\_nar](nix_nar/)
 [phar\_without\_stub](phar_without_stub/)
 [rar](rar/)
 [respack](respack/)

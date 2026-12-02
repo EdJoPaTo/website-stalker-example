@@ -60,21 +60,22 @@ Expansion Cards
 
 External adapters are a thing of the past. The Framework Expansion Card system lets you choose exactly the ports you want and where you want them.
 
- Designed for productivity.
+Designed for productivity.
+----------
 
- Battery
+### Battery ###
 
 61Wh for all-day battery life, maintaining 80% capacity after 1,000 cycles.
 
- Screen
+### Screen ###
 
 A 13.5” screen in a taller 3:2 aspect ratio for more efficient browsing, coding, writing, and more — now available in 2.2K (2256x1504, matte surface) and 2.8K (2880x1920, matte surface) offerings for improved visibility.
 
- Webcam
+### Webcam ###
 
 An 80°+ field of view degree field of view makes you look great at any angle, and 1080p image and video keep you sharp.
 
- Keyboard
+### Keyboard ###
 
 Comfortable and responsive with 1.5mm key travel, an adjustable backlight, and a wide range of language and layout options.
 
@@ -124,7 +125,7 @@ Available in multiple configurations: pre-built with Windows 11 or as a DIY Edit
 
  Great for Windows
 
-###### Pre-built ######
+### Pre-built ###
 
 Ready to go out of the box with Windows 11 and easy to upgrade if you ever need more in the future.
 
@@ -134,7 +135,7 @@ Ready to go out of the box with Windows 11 and easy to upgrade if you ever need 
 
  Great for Linux
 
-#### DIY Edition ####
+### DIY Edition ###
 
 Bring your own memory, storage, and operating system, including Linux, and build it yourself.
 

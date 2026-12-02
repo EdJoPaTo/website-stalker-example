@@ -160,7 +160,7 @@ The Framework Desktop is available pre-built with Fedora pre-installed, or as a 
 
  Great for Windows & Linux
 
-###### DIY Edition ######
+### DIY Edition ###
 
 Bring your own memory, storage, and operating system, including Linux or Windows, and build it yourself.
 
@@ -170,7 +170,7 @@ Bring your own memory, storage, and operating system, including Linux or Windows
 
  With Fedora
 
-###### Pre-built ######
+### Pre-built ###
 
 Ready to go out of the box with Fedora. Easy to upgrade whenever you need to.
 

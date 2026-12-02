@@ -147,7 +147,7 @@ Profi-Arbeitskleidung vom Experten
 
 [Trustpilot](https://de.trustpilot.com/review/strauss.com/de)
 
- Engelbird Nikolaussocke
+ Engelbird X-MAS-Socke
 ---
 
  Da steckt
@@ -162,11 +162,11 @@ Freude drin
  exklusiv & limitiert
 ---
 
-[zur Nikolaussocke](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-nikolaussocke-7903960-5576222-0.html)
+[zur X-MAS-Socke](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
 
-[zur Nikolaussocke](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-nikolaussocke-7903960-5576222-0.html)
+[zur X-MAS-Socke](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
 
-[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-nikolaussocke-7903960-5576222-0.html)
+[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
 
  NEU
 ---

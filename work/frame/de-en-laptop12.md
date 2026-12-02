@@ -182,7 +182,7 @@ Available pre-built with Fedora or Windows 11 or assemble it yourself with DIY E
 
  Great for Linux and Windows
 
-###### DIY Edition ######
+### DIY Edition ###
 
 Bring your own memory, storage, and operating system, including Linux, and build it yourself.
 
@@ -192,7 +192,7 @@ Bring your own memory, storage, and operating system, including Linux, and build
 
  With Fedora or Windows
 
-###### Pre-built ######
+### Pre-built ###
 
 Ready to go out of the box with Fedora or Windows 11. Easy to upgrade if your needs change in the future.
 

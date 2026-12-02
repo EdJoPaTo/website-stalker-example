@@ -4352,7 +4352,7 @@ Eine Übersicht aller enthaltenen Strecken finden Sie im PDF ab Seite 15.
  Kann ich ein Deutschland-Ticket für eine andere Person kaufen oder verschenken?
 ----------
 
-Ja. Sie können das Deutschland-Ticket über die Reiseauskunft oder über den Direkteinstieg für eine andere Person buchen. Im Bestellprozess geben Sie unter "Reisende Person" die entsprechenden Daten ein.
+Ja. Sie können das Deutschland-Ticket für eine andere Person buchen. Im Bestellprozess geben Sie unter "Reisende Person" die entsprechenden Daten ein. Wichtig ist, dass diese mit den Daten des Ausweises der anderen reisenden Person übereinstimmen.
 
 Bitte beachten Sie, dass Sie als bestellende Person die monatlichen Beträge bis zur Kündigung des Abos bezahlen und für die Verwaltung, Zahlung und Kündigung des Abos verantwortlich sind.
 
@@ -21019,6 +21019,17 @@ Nein, das Deutschland-Ticket ist bei Wochen- und Monatskarten nicht inklusive.
 [Strecke auswählen](https://www.bahn.de/buchung/intern/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wochenkarten-monatskarte-deutschland-ticket)
+
+ An wen kann ich mich wenden, wenn ich Fragen zur Wochen- und Monatskarte habe?
+----------
+
+Sie können sich an die zentrale Servicenummer der Deutschen Bahn wenden [030 2970](tel: 030 2970).
+
+[Weitere Informationen zu Wochen- und Monatskarten](https://www.bahn.de/angebot/pendler/wochen-monatskarten)
+
+[Strecke auswählen](https://www.bahn.de/buchung/intern/start)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wochenkarten-monatskarte-kontakt-bei-fragen)
 
  Wofür brauche ich die BahnCard Services?
 ----------
