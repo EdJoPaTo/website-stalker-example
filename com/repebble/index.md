@@ -1,12 +1,12 @@
 Pebble smartwatches — Pebble Time 2, Pebble Round 2, and the Pebble Index 01 smart ring
 ==========
 
-[### Pebble 2 DuoOn Sale ### A do-over of our black & white watch $124 ~~$149~~](https://repebble.com/products/pebble-2-duo)
-[### Pebble Time 2On Sale ### With a larger color e-paper display! $200 ~~$225~~](https://repebble.com/watch)
-[### Pebble Time 2On Sale ### With a larger color e-paper display! $200 ~~$225~~](https://repebble.com/watch#pt2)
+[### Pebble 2 Duo ### A do-over of our black & white watch](https://repebble.com/products/pebble-2-duo)
+[### Pebble Time 2 ### With a larger color e-paper display!](https://repebble.com/watch)
+[### Pebble Time 2 ### With a larger color e-paper display!](https://repebble.com/watch#pt2)
 [### Pebble Round 2 ### The most stylish Pebble watch ever](https://repebble.com/watch)
 [### Pebble Index 01 ### External memory for your brain](https://repebble.com/index)
-[### AccessoriesOn Sale ### Straps, shirts, chargers, and sizing kits](https://repebble.com/accessories)
+[### Accessories ### Straps, shirts, chargers, and sizing kits](https://repebble.com/accessories)
 
 **Pebble is back!**
 

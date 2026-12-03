@@ -1798,15 +1798,6 @@ Ja. Eine bereits vorhandene BahnCard 1. Klasse ist bei der Buchung eines Upgrad
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bahncard-bundeswehr-dienstantrittsreisen)
 
- Does the BahnCard 100 include the City-Ticket?
-----------
-
-BahnCard 100 holders receive a free digital Deutschlandticket for their plastic BahnCard 100, which enables them to use local public transport throughout Germany. Therefore, an additional City-Ticket is not necessary.
-
-* [Overview of all participating cities (in German)](https://www.bahn.de/faq/pk/angebot/an-und-weiterreise/cityticket)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bahncard-city-ticket-en)
-
  Erhalte ich in meinem Verbund Ermäßigung, wenn ich eine BahnCard habe?
 ----------
 
@@ -3297,15 +3288,6 @@ Beachten Sie, dass die Anzeige am Automaten bis zum 1. Geltungstag des Deutschla
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chipkarte-wechsel-deutschland-ticket-chipkarte)
 
- Does my BahnCard discount also apply to the City-Ticket?
-----------
-
-No, the BahnCard discount is only granted on the price of the long-distance journey when booking a saver or super saver fare. The additional City-Ticket for the saver and super saver fare is not discounted, as it is not part of the fare. Instead, the price of the respective transport association is applied, so that this fee is ultimately paid to the association.
-
-The City-Ticket is included free of charge in the flexible fare. DB bears the costs for this.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/city-ticket-bahncard-rabatt-en)
-
  Gilt mein BahnCard Rabatt auch für das City-Ticket?
 ----------
 
@@ -3370,20 +3352,6 @@ Wenn hingegen laut Buchungsanfrage ausschließlich Züge des Fernverkehrs (ICE, 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/city-ticket-hinzubuchen-abwaehlen)
 
- Can I add or cancel a City-Ticket myself?
-----------
-
-No, the flexible fare always includes the City-Ticket free of charge if the start and/or destination stop is in a City-Ticket area.
-
-When booking a saver or super saver fare, the City-Ticket is issued for a fee at the time of booking depending on the specific departure or destination stop:
-
-* The departure or destination stop is in one of the approximately 140 City-Ticket towns and cities
-* Your booking includes a journey to or from the long-distance service within the City-Ticket area using local transport
-
-If you indicate in your booking enquiry that you only need DB long-distance trains (ICE, IC, EC, e.g. from Cologne Main Station to Frankfurt Central) and do not require a transfer within the City-Ticket area using local transport, the ticket will be issued without a City-Ticket.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/city-ticket-hinzubuchen-en)
-
  Gilt das City-Ticket auch für meine Kinder?
 ----------
 
@@ -3396,15 +3364,6 @@ Beim Flexpreis gibt es das City-Ticket auch für mitreisende und Alleinreisende 
 [Jetzt buchen](https://www.bahn.de/buchung/intern/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/city-ticket-kinder)
-
- Can my children also travel with the City-Ticket?
-----------
-
-When travelling to and from the destination on public transport with the City-Ticket, children aged 6-14 pay the standard children's fare for a single journey in the respective transport association.
-
-If you have booked a flexible fare, the City-Ticket is also available free of charge for accompanying children and children travelling alone.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/city-ticket-kindermitnahme-en)
 
  Ist das City-Ticket für eine Kurzstreckenfahrt erhältlich?
 ----------
@@ -5261,29 +5220,6 @@ Bei einigen Verbünden gibt es spezifische Produkte für BahnCard-Kunden.
 Zum Beispiel im RMV die RMV- Einzelfahrkarte BahnCard. Am besten, Sie informieren sich auf der Website Ihres Verbundes.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/erhalte-ich-ermaessigung-bei-verbundtickets-wenn-ich-eine-bahncard-habe)
-
- How is the City-Ticket issued for flexible fare bookings?
-----------
-
-The City-Ticket is included free of charge for flexible fare bookings, even from the very first kilometre (previously only for journeys of over 100 km).
-
-* [City-Ticket](https://www.bahn.de/faq/pk/angebot/an-und-weiterreise/cityticket)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/erklaerung-city-ticket-flexpreis-en)
-
- How is the City-Ticket issued for saver fare and super saver fare bookings?
-----------
-
-Passengers who purchase a saver fare or super saver fare can also use the City-Ticket. It is now issued as an add-on to the saver fare or super saver fare, depending on your connection.
-
-When booking a saver fare or super saver fare, the City-Ticket will be available separately for a fee depending on the specific departure or destination stop. This is subject to the following conditions:
-
-* The departure or destination stop is in one of the approximately 140 City-Ticket towns and cities
-* Your booking includes a journey to or from the long-distance service within the City-Ticket area using local transport
-
-If you indicate in your booking enquiry that you only need DB long-distance trains (e.g. from Cologne Main Station to Berlin Central) and do not require a transfer within the City-Ticket area using local transport, the ticket will be issued without a City-Ticket.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/erklaerung-city-ticket-sspsp-en)
 
  Wie erreiche ich die jeweiligen Sharing-Anbieter, die in der App DB Navigator verfügbar sind?
 ----------
@@ -17789,13 +17725,6 @@ Ob Ihr Start- oder Zielbahnhof dazugehört, erkennen Sie am Vermerk "+City" auf 
 [Jetzt buchen](https://www.bahn.de/buchung/intern/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-erkenne-ich-ob-das-city-ticket-bei-meiner-fahrkarte-mit-dabei-ist)
-
- How do I know if the City-Ticket is included with my ticket?
-----------
-
-The "+City" on your ticket indicates that the City-Ticket option covers your start and destination stations.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-erkenne-ich-ob-das-city-ticket-bei-meiner-fahrkarte-mit-dabei-ist-en)
 
  Wie kann ich die Fahrradmitnahme mit einer BahnCard 100 buchen?
 ----------

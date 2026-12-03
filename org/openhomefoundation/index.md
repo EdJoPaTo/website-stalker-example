@@ -26,7 +26,7 @@ And reduce your environmental impact. To ensure sustainability, devices must be 
 Our work
 ----------
 
-The Open Home Foundation owns and governs over **250 open source projects, standards, drivers, and libraries** like *Home Assistant*, *ESPHome*, *Music Assistant*, *HACS*, *Piper*, and more.
+The Open Home Foundation owns and governs over **250 open source projects, standards, drivers, and libraries** like *Home Assistant*, *ESPHome*, *Music Assistant*, *Sendspin*, *Piper*, and more.
 
 We also advocate for better privacy, choice, and sustainability across the smart home industry.
 
@@ -36,7 +36,7 @@ We also advocate for better privacy, choice, and sustainability across the smart
 
 [ESP Web Tools](https://esphome.github.io/esp-web-tools/)
 [Improv Wi-Fi](https://www.improv-wifi.com/)
-[HACS](https://github.com/hacs/integration)
+[Sendspin](https://www.sendspin-audio.com/)
 [Zigpy](https://github.com/zigpy/zigpy)
 [Matter.js](https://github.com/matter-js/matter.js)
 [Z-Wave JS](https://github.com/zwave-js/zwave-js)
@@ -44,7 +44,7 @@ We also advocate for better privacy, choice, and sustainability across the smart
 [Piper](https://github.com/OHF-Voice/piper1-gpl)
 [ESP Web Tools](https://esphome.github.io/esp-web-tools/)
 [Improv Wi-Fi](https://www.improv-wifi.com/)
-[HACS](https://github.com/hacs/integration)
+[Sendspin](https://www.sendspin-audio.com/)
 [Zigpy](https://github.com/zigpy/zigpy)
 [Matter.js](https://github.com/matter-js/matter.js)
 [Z-Wave JS](https://github.com/zwave-js/zwave-js)
@@ -63,7 +63,7 @@ Thanks to support from our commercial partners, Apollo Automation and Nabu Casa,
 Support us
 ----------
 
-Our work is primarily supported through subscriptions to Home Assistant Cloud, and by your contributions to open source projects aligned with our principles.
+Our work is primarily supported through subscriptions to Home Assistant Link, and by your contributions to open source projects aligned with our principles.
 
 [Join the fight](https://www.openhomefoundation.org/structure/#support-our-work)
 

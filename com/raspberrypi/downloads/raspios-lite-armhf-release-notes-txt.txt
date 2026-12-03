@@ -1,3 +1,12 @@
+2026-12-03:
+  * rpi-connect-lite updated to version 2.16.0
+  * rpi-eeprom updated to version 28.41
+  * Raspberry Pi firmware 6f0881cba8bea8ec24956a5718714730e9936ec5
+  * Linux kernel 6.18.65 - 5eafcb4f0fe5b158f2c91895d337cbe93bc55cdb
+2026-12-02:
+  * rpi-eeprom updated to version 28.40
+  * Raspberry Pi firmware 6f0881cba8bea8ec24956a5718714730e9936ec5
+  * Linux kernel 6.18.65 - 5eafcb4f0fe5b158f2c91895d337cbe93bc55cdb
 2026-12-01:
   * Raspberry Pi firmware 6f0881cba8bea8ec24956a5718714730e9936ec5
   * Linux kernel 6.18.60 - 0b41724521c9adf5399409d02aece6c1df0a4432

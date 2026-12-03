@@ -30,6 +30,19 @@ für kalte Tage
 
 [weitere Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
 
+ Daunen Parka
+---
+
+ ab 104,60 €
+---
+
+ (m. MwSt.)
+---
+
+[](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-parka-e-s-work-travel-3135610-78259-1939.html)
+
+[](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-jacke-e-s-work-travel-3135620-78269-1939.html)
+
  Daunen Jacke
 ---
 
@@ -39,9 +52,37 @@ für kalte Tage
  (m. MwSt.)
 ---
 
-[](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-jacke-e-s-work-travel-3135620-78269-1939.html)
+ Neuheiten
+---
 
-[](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-parka-e-s-work-travel-3135610-78259-1939.html)
+[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+
+ Geschenkideen
+---
+
+[](https://www.strauss.com/de/de/geschenkideen/)
+
+ % Sale
+---
+
+[](https://www.strauss.com/de/de/sale/)
+
+ Neuzugänge
+---
+
+ natürliche Wärmeisolation
+---
+
+ Daunen Jacke und Parka
+---
+
+ Bequeme Wärme
+für kalte Tage
+----------
+
+---
+
+[weitere Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
 
  Daunen Parka
 ---
@@ -52,50 +93,9 @@ für kalte Tage
  (m. MwSt.)
 ---
 
- Neuheiten
----
-
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
- Neuzugänge
----
-
- natürliche Wärmeisolation
----
-
- Daunen Jacke und Parka
----
-
- Bequeme Wärme
-für kalte Tage
-----------
-
----
-
-[weitere Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Daunen Jacke
----
-
- ab 95,08 €
----
-
- (m. MwSt.)
----
+[](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-parka-e-s-work-travel-3135610-78259-1939.html)
 
 [](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-jacke-e-s-work-travel-3135620-78269-1939.html)
-
-[](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-parka-e-s-work-travel-3135610-78259-1939.html)
 
  Neuheiten
 ---
@@ -129,9 +129,9 @@ für kalte Tage
 
 [weitere Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
 
-[](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-jacke-e-s-work-travel-3135620-78269-1939.html)
-
 [](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-parka-e-s-work-travel-3135610-78259-1939.html)
+
+[](https://www.strauss.com/de/de/winter-arbeitsjacken/daunen-jacke-e-s-work-travel-3135620-78269-1939.html)
 
  Verlängertes Umtauschrecht
 ---

@@ -51,7 +51,7 @@ The Open Home Foundation owns and governs over 250 open standards, drivers, and 
 
 [### Improv Wi-Fi ### Open standard for connecting devices to Wi-Fi using Bluetooth LE or Serial. Open standardWi-Fi](https://www.improv-wifi.com/)
 
-[### HACS ### A custom integration designed to help the Home Assistant community discover and share projects. Home Assistant Integration](https://github.com/hacs/integration)
+[### Sendspin ### An open standard for whole-home audio that plays in sync across every speaker. Open standardAudio](https://www.sendspin-audio.com/)
 
 [### Zigpy ### Hardware independent Zigbee integration that implements Zigbee as a Python library. DriverZigbee](https://github.com/zigpy/zigpy)
 

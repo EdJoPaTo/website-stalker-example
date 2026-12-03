@@ -568,26 +568,6 @@ Bei Reisen ausschließlich im Nahverkehr gilt in der Regel eine kostenfreie Mitn
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/angabe-fahrkarte-kinder-6-14-jahre)
 
- Do children aged 6-14 have to be indicated on the ticket?
-----------
-
-Children aged 6 to 14 travel free of charge when accompanied by passengers aged 15 and over, but must be indicated when booking. Up to four children can travel on each ticket. It is not possible to add children on the adult's ticket once the journey has started.
-
-If you are only using local transport, it is generally possible to take up to three children with you free of charge. Regional and transport association tariffs may deviate from this rule.
-
-[Further information about travelling by rail with children](https://int.bahn.de/en/offers/additional-services/travelling-with-children)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/angabe-kinder-ticket-bis-14-en)
-
- Do children up to 5 years of age have to be indicated on the ticket?
-----------
-
-Children up to 5 years of age travel free of charge on Deutsche Bahn long-distance trains and do not need to be indicated on the ticket. We recommend that you indicate children regardless of age, however, as this allows you to reserve a seat in the family compartment or toddler area. Accompanying children are only listed on the ticket from the age of 6.
-
-[Further information about travelling by rail with children](https://int.bahn.de/en/offers/additional-services/travelling-with-children)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/angabe-ticket-bis-5-en)
-
  Warum wird DB Junior Express nur auf wenigen Strecken angeboten?
 ----------
 
@@ -808,13 +788,6 @@ Wenn Sie eingeloggt sind: Suchen Sie unter "Meine Reisen" nach Ihrem Auftrag.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/auftragssuche)
 
- Where is the ICE Portal available?
-----------
-
-The ICE Portal is available on all ICE trains.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/availability-ice-portal)
-
  Was ist BahnBonus?
 ----------
 
@@ -910,13 +883,6 @@ Nutzen Sie Ihr bestehendes bahn.de-Login nach der Zusammenführung Ihres BahnID-
 Nutzen Sie bitte den großen viereckigen Barcode oben rechts auf Ihrem Online-Ticket, um bei geschlossener Bahnsteigsperre den Bahnhof zu verlassen oder zu betreten. Einfach den viereckigen Barcode an die beleuchtete Fläche vor der Sperre halten und schon öffnet sich der Durchgang. Falls Sie Ihr Online-Ticket auf einem mobilen Endgerät vorzeigen und in diesem Endgerät Ihre Kreditkarte hinterlegt haben, empfehlen wir, NFC zu deaktivieren, um eine unbeabsichtigte Abbuchung zu vermeiden.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bahnsteigsperren-sparpreis-europa-niederlande)
-
- Where can I find the shopping basket in the ICE Portal?
-----------
-
-When the ordering service is activated, a shopping basket symbol appears directly next to each item which you can use to place the products in the shopping basket. The shopping basket is then displayed at the top of the screen under the travel information. Click on it to navigate to the shopping basket and complete your order.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/basket-ice-portal)
 
  Sie sind aufgrund einer Beeinträchtigung im barrierefreien Reiseverlauf verspätet an Ihrem Reiseziel angekommen? Oder Sie mussten aufgrund einer Beeinträchtigung Ihre Reise abbrechen bzw. konnten Sie diese nicht antreten?
 ----------
@@ -1513,44 +1479,6 @@ Der Login ist erforderlich, damit Sie den Nutzungsbedingungen und Datenschutzhin
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-login)
 
- Are there different age rules for children?
-----------
-
-In Germany, children up to the age of 14 always travel free of charge. Children aged 6-14 must be specified during booking.
-Different conditions for children apply to the following offers:
-
-* Flexible fare
-* Saver fare Europe **London**, Saver fare Europe **France**, Saver fare Europe **Sweden** and Saver fare Europe **Czech Republic**
-
-[Further information about travelling by rail with children](https://int.bahn.de/en/offers/additional-services/travelling-with-children)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/children-age-rules)
-
- Do children travel free of charge?
-----------
-
-Children up to 5 years of age always travel free of charge and do not need to be specified when booking. Children aged 6-14 travel free when accompanied by someone aged 15 or over. However, they must be specified at the time of booking. The ticket holder can bring up to 4 children per ticket.
-
-[Further information about travelling by rail with children](https://int.bahn.de/en/offers/additional-services/travelling-with-children)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/children-free-travel)
-
- Can I take a pushchair with me?
-----------
-
-Yes. Please note that the space available on the train is limited. We recommend slings or pushchairs that can be easily folded and stowed away.
-
-[Further information about travelling by rail with children](https://int.bahn.de/en/offers/additional-services/travelling-with-children)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/children-pushchair)
-
- Can I choose specific seats close to areas where I can easily stow my larger luggage?
-----------
-
-Yes. If you reserve a seat online, you can select a seat near a baggage rack in the second booking step using the graphical overview ("Reserve requested seat" and then "Select seat"). Alternatively, you can look for rows of seats in the graphical overview with the seat backs facing in opposite directions, i.e. back to back. This is because there is a space between the rows of seats in which you can store your luggage at floor level. Please put any wheeled suitcases down so that they do not roll away during the journey and endanger other passengers.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/choose-specific-seats-close-to-areas-my-larger-luggage)
-
  Darf ich dienstlich gesammelte BahnBonus Punkte privat nutzen?
 ----------
 
@@ -1634,13 +1562,6 @@ Nein, der Sitzplatzbereich steht exklusiv nur unseren Statuskund:innen zur Verf�
 * Dort sehen Sie, ob Sie noch eingeloggt sind oder sich erneut einloggen müssen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/das-ice-portal-laedt-nicht-oder-bleibt-haengen-was-kann-ich-tun)
-
- Will my data allowance be used when I view content on the ICE Portal?
-----------
-
-You can only use the ICE Portal if you are connected to the wifi on ICE trains. The ICE Portal content is retrieved from a hard disk on the train, so your data allowance will not be affected.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/data-volume-ice-portal)
 
  Woher weiß das Zugpersonal, dass ich eingecheckt bin und welche Kundendaten werden angezeigt?
 ----------
@@ -1846,13 +1767,6 @@ Nein, eine gleichzeitige Filterung nach Deutschland-Ticket-Verbindungen und best
 * Wenn Sie gezielt bestimmte Verkehrsmittel anzeigen möchten, deaktivieren Sie bitte zuvor den D-Ticket-Filter.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-filter-verkehrsmittel-suche)
-
- How many different devices can I connect to the wifi at the same time?
-----------
-
-You can use the internet on the train with as many devices as you like, such as your smartphone, tablet and laptop, simultaneously.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/different-devices)
 
  Welche digitalen Angebote gibt es für Kinder im ICE?
 ----------
@@ -2533,15 +2447,6 @@ Ja, Sie finden Ihren Statuslevel auch im DB Navigator. Als Statusnachweis dient 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/finde-ich-mein-statuslevel-in-der-db-navigator-app)
 
- For which products can I redeem a DB gift voucher?
-----------
-
-DB gift vouchers can be redeemed for DB products (e.g. BahnCards), but cannot be used to purchase other DB gift vouchers and season tickets such as the Deutschland-Ticket. If the value of the DB gift voucher is higher than the purchase price of the product for which you redeem it, you will receive the remaining value in the form of a voucher.
-
-[Further information](https://int.bahn.de/en/booking-information/vouchers)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/for-which-products-can-i-redeem-db-gift-vouchers)
-
  Was hat sich an den Freifahrtprämien Flex geändert?
 ----------
 
@@ -2991,72 +2896,6 @@ Wenn Sie bereits ein Ticket haben und nur noch einen Rollstuhlplatz benötigen, 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/hilfsmittel-mitnehmen)
 
- How big can my luggage items be?
-----------
-
-The following standard dimensions were assumed when dimensioning the luggage racks and almost always fit: 700 x 500 x 300 mm (height x width x depth).
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/how-big-can-my-luggage-items-be)
-
- How can I purchase a DB gift voucher?
-----------
-
-To buy a DB gift voucher **online**, you need to log in to your customer account. DB gift vouchers are available with a value of EUR 10, 20, 50 or 100. You can also personalise your gift voucher during the ordering process. After you have completed the purchase, you will receive the DB gift voucher as a PDF sent to your e-mail address.
-
-Alternatively, you can also buy DB gift vouchers **at DB Travel Centres or DB agencies**.
-
-It is **not possible to pay** for DB gift vouchers v**ia direct debit or using another voucher**.
-
-[View all gift vouchers](https://int.bahn.de/en/booking-information/vouchers/gift-vouchers)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/how-can-i-buy-a-db-gift-voucher)
-
- How do I stow my luggage on the train?
-----------
-
-**Luggage under your own seat**
-Please ensure that you can stow your luggage independently in the luggage rack or underneath the seat.
-
-**Luggage racks in the open saloon section**
-Many of our trains offer luggage racks for large suitcases in the open saloon section. These are located either near the doors or in the middle of the carriage. If you wish to keep your bag with you, place it in one of the luggage racks above your seat or, if possible, under the seat.
-
-**Luggage racks in the compartment**
-Compartments only have luggage racks above the seats. The Intercity 2 is an exception, as the small shelves above the seats are not suitable for suitcases. Additional luggage racks are provided here.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/how-do-i-stow-my-luggage-on-the-train)
-
- How long are DB gift vouchers valid?
-----------
-
-DB gift vouchers are valid for five years from the date of purchase.
-
-[View all gift vouchers](https://int.bahn.de/en/booking-information/vouchers/gift-vouchers)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/how-long-is-db-gift-voucher-valid)
-
- How much luggage can I take on the train?
-----------
-
-In addition to your hand luggage, you are allowed to carry one additional larger piece of luggage or item free of charge, provided this load can be carried by one person alone. Due to its size, it may need to be stored outside your seating area, e.g. in the nearest luggage rack. Each passenger is responsible for supervising their own luggage.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/how-much-luggage-can-i-take-on-the-train)
-
- How will I be refunded if I cancel a ticket purchased with a voucher?
-----------
-
-Refunds will be made to the respective means of payment used. If you paid by credit card, the refund amount will be credited back to your credit card. In the case of a bank transfer, the refund will be credited back to your bank account. If you paid with a voucher, the refund will also be made in the form of a voucher.
-
-If you paid using multiple combined means of payment, the partial amounts will be refunded to the respective means of payment.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/how-to-receive-refund-when-i-have-paid-for-a-ticket-with-voucher)
-
- What do I have to pay particular attention to with Android devices in the ICE Portal?
-----------
-
-If you are using a smartphone with the Android operating system, you will not be automatically redirected to the ICE Portal after connecting to the train wifi due to the operating system. Therefore, you must enter **"ICEportal.de**" in your browser after connecting to the wifi.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/ice-portal-android)
-
  Ich befinde mich in der 1. Klasse aber mir werden die Tageszeitungen im ICE Portal nicht als kostenlos angezeigt, was kann ich tun?
 ----------
 
@@ -3322,13 +3161,6 @@ Die Verordnung (EU) 2021/782 sieht vor, dass Beschwerden innerhalb von **12 Mona
 Bitte beachten Sie, dass einige internationale Eisenbahnverkehrsunternehmen abweichende Fristen anwenden (z.B. 3 Monate). Hier kann es dann unter Umständen zu Fristüberschreitungen und Ablehnungen kommen, wenn ein Antrag dort zu spät eingereicht wird.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/innerhalb-welcher-frist-kann-ich-meine-fahrgastrechtsansprueche-geltend-machen)
-
- Why is the wifi on the Intercity called WIFIonICE and not, for example, WIFIonIC?
-----------
-
-The wifi in the Intercity fleet is called WIFIonICE, just as it is in the ICE fleet, so you don't have to remember two different names and access variants.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/intercity-called-wifi-on-ice)
 
  Ist der Flexpreis auch für internationale Fahrten buchbar?
 ----------
@@ -4022,26 +3854,6 @@ Ein **Verwandtschaftsverhältnis ist nicht notwendig**.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kinder-kostenfrei-im-fernverkehr)
 
- Can children travel free of charge to neighbouring countries?
-----------
-
-Adults with a ticket for cross-border travel to Switzerland or Austria can take a child or grandchild up to the age of 5 free of charge (i.e. the child must accompany the parent or grandparent). It is not possible to add children on the adult's ticket once the journey has started.
-
-When travelling to Switzerland or Austria, children aged 6 to 14 travel free of charge. Children must be included on the adult's ticket.
-
-[Further information about travelling by rail with children](https://int.bahn.de/en/offers/additional-services/travelling-with-children)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kinder-mitnahme-ausland-en)
-
- What are the rules for travelling with children when using the City Ticket?
-----------
-
-If you are travelling with children using a City-Ticket issued with a saver or super saver fare, children pay the child fare for a single journey in the respective transport association.
-
-[Further information about travelling by rail with children](https://int.bahn.de/en/offers/additional-services/travelling-with-children)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kinder-mitnahme-city-ticket-en)
-
  Ist es möglich, Zubehör für Reisen mit Kind zu mieten?
 ----------
 
@@ -4269,28 +4081,12 @@ Für diese Länder können Sie das Angebot buchen: Belgien, Dänemark, Frankreic
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/laender-super-sparpreis-europa-gruppe)
 
- How can I log into the ICE Portal?
-----------
-
-1. Connect your device to "**WIFIonICE**" on ICE train.
-2. On most devices, a login page will then open automatically. On this page, click to accept the General Terms and Conditions (GTC) and confirm by clicking on "Browse now for free". If you are not automatically directed to the login page, please enter "Login.WIFIonICE.de" in your browser.
-3. Once connected, you can open the ICE Portal by clicking on "Continue" on the browser page or by entering **"ICEportal.de"** in your browser.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/login)
-
  Obwohl ich mich erfolgreich einloggen konnte, erhalte ich eine Fehlermeldung bei der Buchung. Woran kann das liegen?
 ----------
 
 Haben Sie in Ihrem DB Kundenkonto in Ihren persönlichen Daten (z. B. Name, Adresse) ein Sonderzeichen (z. B. $, ", griechische Buchstaben etc.) verwendet, kann es vorkommen, dass eine Buchung fehlschlägt. In diesem Fall korrigieren Sie bitte Ihre persönlichen Daten.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/login-fehlermeldung)
-
- Can I take luggage on the train free of charge?
-----------
-
-Luggage such as briefcases, laptops, backpacks, suitcases, etc. can be taken along free of charge.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/luggage-for-free)
 
  Kann ich persönliche Daten, wie z.B. medizinische Hinweise oder die abholenden Personen nach Buchung noch ändern? (DB Junior Express)
 ----------
@@ -4719,15 +4515,6 @@ Alternativ können Sie sich auch and die Mobilitätsservice-Zentrale wenden**.**
 * [Mehr Informationen zur Mobilitätsservice-Zentrale](https://www.bahn.de/service/individuelle-reise/barrierefrei/online-buchung)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/online-buchung-wenn-hilfeleistung)
-
- How do I know if my order can be accepted?
-----------
-
-After you have placed your order, you will first receive a message that your order has been sent to the staff. Close the information box and wait for an update on your order on the overview page.
-
-Keep the ICE Portal open in your browser until a message appears telling you that your order is being prepared. You can use the other services on the ICE Portal or visit other internet pages in a separate browser window while you are waiting for confirmation. You can retrieve your order summary at any time during this period.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/orders-ice-portal)
 
  Kann ich Passkeys in meinem Passwortmanager speichern?
 ----------
@@ -5196,14 +4983,6 @@ Sie sollten Ihre Verlustanzeige so bald wie möglich hier online aufgeben.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/rueckwirkend-suchanzeige-online-aufgeben)
 
- Is it ok to place my luggage next to safety devices?
-----------
-
-Aisles, doors and safety devices such as fire extinguishers **must** remain unobstructed for your safety.
-Always follow the instructions of the on-board crew.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/safety-devices-luggage)
-
  Darf ich mein Fahrrad mitnehmen, wenn ich mit dem Schleswig-Holstein-Ticket fahre?
 ----------
 
@@ -5234,14 +5013,6 @@ Im Fernverkehr der Deutschen Bahn haben Reisende mit einem Hilfsmittel (Größe 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/schwerbehindertenausweis-kauf-zeitkarte)
 
- How secure is the wifi network on the train?
-----------
-
-The wifi network on our trains is a public network, similar to the systems used in hotels or cafes. As with any public network, it is not possible to completely protect communication against interception.
-Our wifi system includes a range of security features that make data transfer safer than in similar wifi networks in cafes and other public places. These features include client isolation, which prevents one device in the network from accessing data on another device in the same network. To ensure secure transmission, especially for sensitive data, we recommend that you use a VPN connection and only access https pages.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/secure-wifi-on-train)
-
  Darf ich den Service DB Junior Express auch für Kinder unter 6 oder über 14 Jahren buchen?
 ----------
 
@@ -5250,15 +5021,6 @@ Nein. DB Junior Express richtet sich an allein reisende Kinder im Alter von 6 bi
 [Zum DB Junior Express](https://www.bahn.de/service/individuelle-reise/kinder/db-junior-express)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/service-fuer-kinder-unter-6-jahre)
-
- What does the ICE Portal's digital on-board catering service offer?
-----------
-
-The digital on-board catering service offers 1st class travellers on ICE trains the possibility to order food and drink to their seat digitally via the ICE Portal. You can also place your order with the 1st class service staff or visit the dining car or bistro car.
-
-Passengers in 2nd class can use the digital menu on the ICE Portal to find out about the food and drink available on the train. We are happy to take orders personally in the dining car or bistro car.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/services-ice-portal)
 
  Welche Services bieten wir für Kinder während der Fahrt im ICE?
 ----------
@@ -5751,13 +5513,6 @@ DB Junior Express startet zunächst auf sechs Direktverbindungen im Fernverkehr.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/strecken-und-angebot-juniorexpress)
 
- Is the surfing time with free wifi limited?
-----------
-
-No, there is no time limit on free wifi use throughout the journey.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/surfing-time-limited)
-
  Was ist ein Teilstreckenpreis?
 ----------
 
@@ -5823,20 +5578,6 @@ Stellplätze für Kinderwägen im Zug sind nur begrenzt vorhanden. Mit Kinderwag
 * [Alle Angebote und Informationen für Reisen mit Kindern](https://www.bahn.de/service/individuelle-reise/kinder)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/tragehilfe-statt-kinderwagen)
-
- How do I choose where I am getting off the train?
-----------
-
-A window opens up from the "Reiseplaner" on the black train progress bar on the home page, showing the route of the current journeys. You can then select a station on the route to get off at or make a connection. You can also view your connections at the selected station.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/train-exit-zug-ice-portal)
-
- Where can I find information about my current trip in the ICE Portal?
-----------
-
-The black train progress bar, which is located on the home page or at the top of the screen when you are browsing the portal, always provides you with the relevant information about your journey. In addition to the speed of the train, the next stop and the map with the current position of the train, you can also select your stop and your connections here. In the event of any delays, you will receive a notification as to whether you will still reach the selected connecting train.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/travel-information-ice-portal)
 
  Wie kann ich sicher sein, dass mein Kind im DB Junior Express nur an die richtige Person übergeben wird?
 ----------
@@ -7251,54 +6992,6 @@ Wenn Sie einen Schwerbehindertenausweis mit Merkzeichen B und Wertmarke besitzen
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wertmarke-mit-sba)
 
- What items should I carry in my hand luggage rather than in my suitcase?
-----------
-
-Pack important and valuable items in your hand luggage and do not pack them in your suitcase. These include medicines, medical records, keys and laptops.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/what-items-should-i-carry-in-my-hand-luggage-rather-than-in-my-suitcase)
-
- What other luggage items can I take on the train?
-----------
-
-In addition to bags, trolleys and suitcases, you can also take the following:
-
-**Prams and pushchairs:**
-For train journeys, we recommend easily foldable models or buggies that are easy to stow away. Some train types have spaces for prams and pushchairs in the family compartment, partly in the newly introduced family areas or in their immediate vicinity.
-
-Lots of families travel during holidays, on weekends or before public holidays. On these days, it can be difficult to take prams and pushchairs on board as there is only limited space available. You should always be able to store your luggage in the luggage compartment, the luggage rack or under the seat. This also applies to prams and pushchairs because aisles and door areas (escape routes) must remain clear, and safety devices such as fire extinguishers must be accessible.
-
-**Folding bicycles, folding pedelecs, small electric vehicles:**
-Folding bicycles, folding pedelecs and small electric vehicles (e.g. electric scooters, tread scooters, kickboards, etc.) may be carried when folded, provided they can be stowed safely (e.g. in the luggage rack) and do not obstruct or injure other passengers, or damage the carriage.
-
-**Bicycles:**
-The long-distance trains on which you may take bicycles are marked accordingly in the arrival and departure timetables, and in our travel information. You will need a long-distance transport bicycle ticket and a storage space reservation. The reservation is free of charge and included in the price of your bicycle ticket.
-
-Storage spaces are generally located in second class carriages. You can also reserve a seat on request. The seat and the storage space will generally be in the same carriage. In certain cases, however, the storage space and the seat may be in two different carriages. Each passenger can only take one bicycle.
-
-**Orthopaedic aids:**
-We will of course transport your orthopaedic aids, such as a wheelchair, rollator or walking frame, free of charge. Different regulations apply in some transport associations.
-
-[Information on taking bicycles on long-distance trains (in German)](https://www.bahn.de/angebot/zusatzticket/fahrrad/fahrradkarte-fernverkehr)
-
-[Jetzt buchen](https://www.bahn.de/buchung/intern/start#?R=3:16:KLASSENLOS:1)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/what-other-luggage-items-can-i-take-on-the-train)
-
- Where can I redeem a DB gift voucher?
-----------
-
-You can redeem DB gift vouchers:
-
-* On bahn.de
-* In the DB Navigator app
-* At a DB Travel Centre
-* At a DB agency
-
-[Further information](https://int.bahn.de/en/booking-information/vouchers)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/where-can-i-redeem-a-gift-voucher)
-
  Wie aktiviere ich die 2-Faktor-Authentifizierung für das DB Kundenkonto?
 ----------
 
@@ -8683,27 +8376,6 @@ Bei [sammelfähigen Angeboten der DB](https://www.bahn.de/service/bahnbonus/punk
 Bei [Sammelpartnern](https://www.bahn.de/service/bahnbonus/vorteile)ist die Punktegutschrift abhängig vom jeweiligen Partner.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wieviele-punkte-bei-kauf)
-
- Is wifi available on all routes to and from locations outside of Germany?
-----------
-
-Yes. Free wifi is available on all of these connections. You can keep surfing even as you cross international borders and stay connected in Austria, Switzerland, France, Belgium and the Netherlands.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wifi-abroad)
-
- What can I do with the wifi offered in first class?
-----------
-
-The wifi in first class is set up so that you can work reliably and free of charge. This means you can set up VPN connections, perform research online and send large e-mail attachments, as well as enjoying short videos and music streams.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wifi-offered-first-class)
-
- What can I do with the wifi offered in second class?
-----------
-
-The wifi in second class lets you surf, mail and chat for free. VPN connections are also possible here.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wifi-offered-second-class)
 
  Wird der Sparpreis Senioren für die 1. Klasse angeboten?
 ----------
