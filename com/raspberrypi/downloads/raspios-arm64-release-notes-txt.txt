@@ -1,3 +1,6 @@
+2026-12-04:
+  * Raspberry Pi firmware 6f0881cba8bea8ec24956a5718714730e9936ec5
+  * Linux kernel 6.18.65 - 5eafcb4f0fe5b158f2c91895d337cbe93bc55cdb
 2026-12-03:
   * Fix for non-transparent taskbar when in dock mode and dark theme set
   * Modify memory test to handle boards with older firmware

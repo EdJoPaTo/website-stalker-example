@@ -127,6 +127,8 @@ Operating System
 
 Keyboard
 
+ Available Languages
+
 * Keyboard, German - Gray (1st Gen)
 
 * Keyboard, US English - Gray - Backlit (2nd Gen) +€20
@@ -142,7 +144,6 @@ Keyboard
 * Keyboard, Hungarian - Gray (1st Gen)
 * Keyboard, Italian - Gray (1st Gen)
 * Keyboard, Korean - Gray (1st Gen)
-* Keyboard, Nordic - Gray (2nd Gen)
 * Keyboard, Portuguese - Gray (1st Gen)
 * Keyboard, Slovenian - Gray (1st Gen)
 * Keyboard, Spanish (Latin America) - Gray (1st Gen)

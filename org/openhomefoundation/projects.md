@@ -38,10 +38,6 @@ Zigbee2MQTT is a bridge that allows you to control Zigbee devices without the ve
 
 [Learn more](https://www.zigbee2mqtt.io/)
 
-OpenDisplay is a protocol standard and firmware solution for e-paper displays, providing a complete, low-power ecosystem for smart displays, such as dashboards, that integrate easily with Home Assistant and other setups. As an open project, it ensures that energy-efficient, locally controlled e-paper is accessible to the public, and interoperable across platforms.
-
-[Learn more](https://opendisplay.org/)
-
 Standards, drivers, and libraries
 ----------
 
@@ -52,6 +48,8 @@ The Open Home Foundation owns and governs over 250 open standards, drivers, and 
 [### Improv Wi-Fi ### Open standard for connecting devices to Wi-Fi using Bluetooth LE or Serial. Open standardWi-Fi](https://www.improv-wifi.com/)
 
 [### Sendspin ### An open standard for whole-home audio that plays in sync across every speaker. Open standardAudio](https://www.sendspin-audio.com/)
+
+[### OpenDisplay ### An open standard for wireless e-paper displays that allows them to work with any app or smart home platform. Open standardE-paper](https://opendisplay.org/)
 
 [### Zigpy ### Hardware independent Zigbee integration that implements Zigbee as a Python library. DriverZigbee](https://github.com/zigpy/zigpy)
 
