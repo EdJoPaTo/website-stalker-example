@@ -884,6 +884,24 @@ Nutzen Sie bitte den großen viereckigen Barcode oben rechts auf Ihrem Online-Ti
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bahnsteigsperren-sparpreis-europa-niederlande)
 
+ Gibt es barrierefreie Schalter im DB Reisezentrum?
+----------
+
+Die meisten DB Reisezentren haben wir mit Sitzplätzen und speziellen Beratungsplätzen ausgestattet. Als Fahrgast mit Gehbehinderung fängt die Reise damit schon bequem an.
+
+In unmittelbarer Nähe der Stele für den Nummernaufruf neben dem Eingang ist der Empfangschef tätig. Er hilft Ihnen bei Problemen und erklärt Ihnen gerne das Aufrufsystem oder die Bedienung der Automaten.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/barrierefreie-schalter-im-reisezentrum)
+
+ Gibt es einen barrierefreier Zugang zu den Toiletten am Bahnhof?
+----------
+
+Möchten Sie unsere Universaltoiletten an den Bahnhöfen nutzen? Dann brauchen Sie einen Euroschlüssel. Diesen erhalten Sie über den **"Club Behinderter und ihrer Freunde in Darmstadt und Umgebung e. V." (CBF)**. Der Schlüssel wird nur an Menschen mit Behinderung ausgehändigt, die auf behindertengerechte Toiletten angewiesen sind.
+
+Weitere Informationen – unter anderem auch, ob Sie für diesen Schlüssel berechtigt sind – finden Sie unter [www.cbf-da.de](http://www.cbf-da.de/). Gerne können Sie den Schlüssel auch an der DB Information an den Bahnhöfen ausleihen.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/barrierefreier-zugang-toiletten-bahnhof)
+
  Sie sind aufgrund einer Beeinträchtigung im barrierefreien Reiseverlauf verspätet an Ihrem Reiseziel angekommen? Oder Sie mussten aufgrund einer Beeinträchtigung Ihre Reise abbrechen bzw. konnten Sie diese nicht antreten?
 ----------
 
@@ -1072,6 +1090,13 @@ Nein, die Buchung von Tickets auf bahn.de, int.bahn.de oder in der App DB Naviga
 * [Zu den DB Kundenkonto-Vorteilen](https://www.bahn.de/info/kundenkonto)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/benoetige-ich-kundenkonto-um-ticket-zu-buchen)
+
+ Wie bekomme ich eine Beratung bei Fragen rund um meine Reise?
+----------
+
+Wir beantworten Ihre Fragen, z.B. zur Barrierefreiheit der Züge oder Bahnhöfe sowie zu den Mindest-Umstiegszeiten.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/beratung-bei-fragen-reise)
 
  Gibt es Besonderheiten bei internationalen Reisen?
 ----------
@@ -1699,6 +1724,19 @@ Ja. Kunden, die bereits ein Kundenkonto auf bahn.de haben, können ebenfalls Buc
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/dbkundenkonto-dennoch-buchung-ueber-msz)
 
+ Sind Rollstuhlfahrerinnen und -fahrer zutrittsberechtigt für die DB Lounge?
+----------
+
+Eine Fernverkehrsfahrkarte **2. Klasse** im Tarif **"Flexpreis"** sowie eine **BahnCard 100 2. Klasse** berechtigt Rollstuhlfahrerinnen und -fahrern zum Zutritt in den Premium Bereich der DB Lounge.
+
+Die Mitnahme von Begleitpersonen ist erlaubt, wenn im Schwerbehindertenausweis ein **"B"** eingetragen sowie der Vermerk **"die Notwendigkeit ständiger Begleitung ist nachgewiesen"** nicht gelöscht ist.
+
+Wir halten außerdem für Sie ein **praktisches Knietablett** bereit, womit u.a. Gläser rutschfest transportiert werden können. **Sprechen Sie hierzu unser Lounge-Team gerne an!**
+
+Weitere Informationen zur [DB Lounge](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/zug/db-lounge)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/dblounge-zutritt-rollstuhlfahrer)
+
  Der Zugang zu meinem DB Kundenkonto wurde gesperrt, weil ich mehrfach meine Daten falsch eingegeben habe. Was jetzt?
 ----------
 
@@ -2121,6 +2159,76 @@ Sofern Sie beim Kauf der Fahrkarte im DB Navigator oder auf bahn.de/int.bahn.de 
 * [Zu den Beförderungsbedingungen](https://www.bahn.de/agb)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrkarten-stornieren-erstatten-lassen)
+
+ Welche "Fahrtinformationen" in der Reiseauskunft sind für mich als im Rollstuhl reisende Person besonders wichtig?
+----------
+
+Zu Zügen des Fernverkehrs der Deutsche Bahn AG werden für Reisende im Rollstuhl folgende "Fahrtinformationen" angezeigt:
+
+* "Rollstuhl: Einstieg selbstständig/mit Zugpersonal"
+* "Rollstuhl: Einstieg mit Zugpersonal"
+* "Rollstuhl: Einstieg mit Bahnhofs-/Zugpersonal, Anmeldung empfohlen"
+* "Rollstuhl: Einstieg mit Bahnhofspersonal, bitte anmelden"
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-besonders-wichtig)
+
+ Was bedeutet "Rollstuhl: Einstieg mit Zugpersonal"?
+----------
+
+* Dieser Zug ist mit einem integrierten Fahrzeug-Hublift ausgestattet (ICE 3neo).
+* Die Bedienung des Fahrzeug-Hubliftes erfolgt durch das Zugpersonal.
+
+Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7B7ff820b8-0f74-448c-9db1-f0db49b21fa3%7D,repository:%7Bwebsite%7D,provider:%7Bjcr%7D,path:%7B/next-bahn/de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung%7D%7D%7D). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-einstieg-mit-zugpersonal)
+
+ Was bedeutet "Rollstuhl: Einstieg mit Bahnhofs-/Zugpersonal, Anmeldung empfohlen"?
+----------
+
+* Dieser Zug ist mit einem integrierten Fahrzeug-Hublift ausgestattet (ICE 4).
+* Die Bedienung des Fahrzeug-Hubliftes erfolgt durch das Zugpersonal.
+* Situationsbedingt kann es notwendig werden, dass für den Einstieg bzw. Ausstieg alternativ der Bahnsteig-Hublift durch das Servicepersonal am Bahnhof bedient wird; dies entscheidet der Mitarbeitende vor Ort. Daher empfehlen wir eine Anmeldung.
+
+Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7B7ff820b8-0f74-448c-9db1-f0db49b21fa3%7D,repository:%7Bwebsite%7D,provider:%7Bjcr%7D,path:%7B/next-bahn/de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung%7D%7D%7D). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-einstieg-mit-zugpersonal-anmeldung-empfohlen)
+
+ Was bedeutet "Rollstuhl: Einstieg mit Bahnhofspersonal, bitte anmelden"?
+----------
+
+* Dieser Zug ist nicht mit einem integrierten Fahrzeug-Hublift ausgestattet (ICE 1, ICE 2, ICE 3, ICE T und Intercity 1).
+* Für den Einstieg bzw. Ausstieg wird der Bahnsteig-Hublift durch das Servicepersonal am Bahnhof bedient.
+* Bitte melden Sie sich an.
+
+Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7B7ff820b8-0f74-448c-9db1-f0db49b21fa3%7D,repository:%7Bwebsite%7D,provider:%7Bjcr%7D,path:%7B/next-bahn/de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung%7D%7D%7D). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-einstieg-mit-zugpersonal-mit-anmeldung)
+
+ Was bedeutet "Rollstuhl: Einstieg selbstständig/mit Zugpersonal"?
+----------
+
+* Dieser Zug ist stufenfrei (ICE L, Intercity 2).
+* Einstieg bzw. Ausstieg mit Rollstuhl ist an vielen Bahnhöfen stufenfrei möglich.
+* Ist doch einmal eine Höhendifferenz zwischen Zug und Bahnsteig vorhanden, dann wird eine im Zug mitgeführte Rampe durch das Zugpersonal zur Überbrückung genutzt/angelegt.
+
+Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7B7ff820b8-0f74-448c-9db1-f0db49b21fa3%7D,repository:%7Bwebsite%7D,provider:%7Bjcr%7D,path:%7B/next-bahn/de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung%7D%7D%7D). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-einstieg-selbstaendig-mit-zugpersonal)
+
+ Was sind die "Fahrtinformationen" in der Reiseauskunft?
+----------
+
+Die "Fahrtinformationen" in der Reiseauskunft auf bahn.de bzw. in der App DB Navigator enthalten Informationen zu dem von Ihnen gewählten Zug.
+
+Zu diesen Informationen gehören:
+
+* Auf welchem Streckenabschnitt ist ein Bordrestaurant vorhanden
+* Informationen zur Fahrradmitnahme und zum Komfort Check-in
+* Wie ist die Ein- und Ausstiegssituation mit einem Rollstuhl für diesen Zug
+
+Sie finden die "Fahrtinformationen" indem Sie unterhalb der Zugnummer auf die Kachel "Fahrtinformationen" klicken.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-in-reiseauskunft)
 
  Was mache ich, wenn ich die Belegnummer der Fahrpreisnacherhebung nicht weiß oder die Rechnung verloren habe?
 ----------
@@ -2621,6 +2729,24 @@ Weitere Partnerbahnen finden Sie über eine Internetsuche.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/gegenstand-verloren-zug-international)
 
+ Was muss ich bei meinem Gepäck beachten, wenn ich eine Hilfeleistung buche?
+----------
+
+Wenn Sie eine Hilfeleistung angemeldet haben, unterstützen Sie unsere Mitarbeitenden beim Ein- und Ausstieg sowie beim Umsteigen.
+
+Bitte beachten Sie dabei folgende Regel für Ihr Gepäck:
+
+* Es wird maximal ein Gepäckstück bis zu 20 kg unterstützt.
+
+Wenn Sie mehr oder schwereres Gepäck dabeihaben:
+
+* Reisen Sie bitte mit einer Begleitperson, die Sie beim Gepäck unterstützt.
+* Alternativ können Sie den Gepäckversand nutzen und Ihr Gepäck vorab an Ihr Reiseziel schicken.
+
+Hier bekommen die weitere [Informationen zum Hermes Gepäckversand](https://www.bahn.de/angebot/zusatzticket/hermes-gepaeckversand).
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/gepaeck-hilfeleistung)
+
  Kann Gepäck vorab an den Zielort geschickt werden?
 ----------
 
@@ -2844,6 +2970,36 @@ Sollten Sie weiterhin Probleme mit der Anzeige haben, wenden Sie sich bitte übe
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/handyticket-zufuegen)
 
+ Wo bekomme ich Hilfe beim Ein-, Um- und Aussteigen?
+----------
+
+Wenn Sie auf Ihrer Bahnreise Hilfe beim Ein-, Um- und Aussteigen benötigen, z.B. weil Sie auf einen Rollstuhl angewiesen, blind oder sehbehindert sind, organisieren wir alles Notwendige.
+
+Hinweise zu kleineren Bahnhöfen ohne oder mit nur wenig Servicepersonal vor Ort:
+Beim Ein- und Aussteigen in den Regionalzug (RE, RB, IRE) oder in die S-Bahn können Sie auch für diese Fahrten über die Mobilitätsservice-Zentrale Hilfe durch das Zugpersonal vorbestellen.
+
+Voraussetzung ist, dass die angegebene Reiseverbindung geeignet ist. Besonders für Rollstuhlfahrer ist der stufenlose Zugang zum Bahnsteig und eine überbrückbare Einstiegshöhe in den jeweiligen Nahverkehrszug wichtig. Die Züge müssen mit technischen Einstiegshilfen ausgestattet sein, um bei unterschiedlichen Situationen den Zugang zu ermöglichen.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/hilfe-bei-ein-um-ausstiegen)
+
+ Wie bekomme ich Hilfe beim Buchen von Fahrkarten und Reservierungen?
+----------
+
+Wir helfen Ihnen bei der Buchung von Fahrkarten sowie Sitzplatz- und Rollstuhlplatzreservierungen. Dabei ermitteln wir die für Sie günstigsten Reiseverbindungen, bei Bedarf mit möglichst wenigen Umstiegen und ausreichenden Umsteigezeiten.
+
+Weitere Informationen erhalten Sie über die verlinkte Seite ["Buchung von Fahrkarten und Reservierungen über die Mobilitätsservice-Zentrale"](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung/buchung-fahrkarten-reservierungen-msz).
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/hilfe-bei-fahrkarten-buchung)
+
+ Wie bekomme ich Hilfe im Fahrgastrechte-Fall?
+----------
+
+Wir beantworten Fragen zu Ihren Fahrgastrechten oder zu den Regelungen für den Zugang zu den Zügen und zu den Bahnhöfen.
+
+[Mehr zu Fahrgastrechten für Fahrgäste mit Mobilitätseinschränkungen](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/individuelle-reise/barrierefrei/barrierefrei-fahrgastrechte)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/hilfe-im-fahrgastrechtefall)
+
  Wie kann ich Hilfeleistungen anmelden und was ist bei angemeldeten Hilfeleistungen zu beachten?
 ----------
 
@@ -2882,7 +3038,7 @@ Folgende Hilfsmittel sind auf dem Rollstuhlplatz zugelassen:
 * Kleine Dreiräder (weniger als 120 cm in der Länge und 70 cm in der Breite)
 * kurze Laufräder (weniger als 120 cm in der Länge)
 
-[https://assets.static-bahn.de/dam/jcr:4399e104-859a-4020-87ba-cc72e24c3f32/2026\_02\_18\_Leitfaden%20Mitnahme%20orthop%C3%A4discher%20Hilfsmittel.pdf](https://assets.static-bahn.de/dam/jcr:4399e104-859a-4020-87ba-cc72e24c3f32/2026_02_18_Leitfaden%20Mitnahme%20orthop%C3%A4discher%20Hilfsmittel.pdf)
+[Leitfaden Orthopädische Hilfsmittel Stand 18. Februar 2026 (PDF, 245 KB)](https://assets.static-bahn.de/dam/jcr:4399e104-859a-4020-87ba-cc72e24c3f32/2026_02_18_Leitfaden%20Mitnahme%20orthop%C3%A4discher%20Hilfsmittel.pdf)
 
 Wenn Sie mit einer Begleitperson oder mit weiteren Personen reisen, und Sie haben einen Schwerbehindertenausweis mit Merkzeichen B, dann wählen als Ermäßigung "**SBA, B mit Rollstuhlplatz**" aus. Ihre Begleitperson wird automatisch kostenfrei als Ihre Begleitperson berücksichtigt und erhält ebenfalls eine kostenfreie Sitzplatzreservierung in Ihrer Nähe zugewiesen. Für **alle weiteren** bei der Ticketbuchung angegebenen Personen ist die kostenpflichtige Sitzplatzreservierung verpflichtend. Wird für die mitreisenden Personen keine Sitzplatzreservierung gewünscht, ist für diese Personen die separate Buchung eines Tickets erforderlich.
 
@@ -3152,6 +3308,13 @@ Bei Fällen mit Erstattungsansprüchen, z.B. bei Fahrtabbruch am Startbahnhof od
 * [bahn.de/fahrgastrechte](https://www.bahn.de/service/informationen-buchung/fahrgastrechte)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/in-welcher-form-erhalte-ich-meine-entschaedigung)
+
+ Wo bekomme ich Informationen über Verfügbarkeiten und Störungen?
+----------
+
+Wir informieren Sie z.B. über die Verfügbarkeit von Servicepersonal an den Stationen, Störungen an Aufzügen oder baustellenbedingte Abweichungen.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/informationen-zu-verfuegbarkeiten-stoerungen)
 
  Innerhalb welcher Frist kann ich meine fahrgastrechtlichen Ansprüche geltend machen?
 ----------
@@ -3933,6 +4096,47 @@ Nein, alle Prämien sind nur mit BahnBonus Prämienpunkten einlösbar.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/koennen-praemien-bei-zu-wenigen-bahnbonus-praemienpunkten-per-zuzahlung-bestellt-werden)
 
+ Wie erreiche ich die 3-S-Zentralen in den Bahnhöfen?
+----------
+
+"3 S" - das steht für "Sauberkeit, Service und Sicherheit". Die 3-S-Zentralen befinden sich meist in den großen Bahnhöfen und können rund um die Uhr telefonisch und über dafür eingerichtete Rufsäulen – auch an kleineren Bahnhöfen – erreicht werden.
+
+* Berlin Ostbahnhof [(030) 297-1055](tel:(030) 297-1055)
+* Bremen Hbf [(0421) 221-4780](tel:(0421) 221-4780)
+* Dortmund Hbf [(0231) 729-1055](tel:(0231) 729-1055)
+* Dresden-Neustadt [(0351) 461-1055](tel:(0351) 461-1055)
+* Duisburg Hbf [(0203) 3017-1055](tel:(0203) 3017-1055)
+* Düsseldorf Hbf [(0211) 3680 1055](tel:(0211) 3680 1055)
+* Erfurt Hbf [(0361) 300-1055](tel:(0361) 300-1055)
+* Essen Hbf [(0201) 182-1055](tel:(0201) 182-1055)
+* Frankfurt (Main) Hbf [(069) 265-1055](tel:(069) 265-1055)
+* Freiburg (Breisgau) Hbf [(0761) 212-1055](tel:(0761) 212-1055)
+* Hamburg Hbf [(040) 3918-1053](tel:(040) 3918-1053)
+* Hannover Hbf [(0511) 286-1055](tel:(0511) 286-1055)
+* Kassel Wilhelmshöhe [(0561) 786-1055](tel:(0561) 786-1055)
+* Köln Hbf [(0221) 141-1055](tel:(0221) 141-1055)
+* Leipzig Hbf [(0341) 968-1055](tel:(0341) 968-1055)
+* Magdeburg Hbf [(0391) 549-1055](tel:(0391) 549-1055)
+* Mainz Hbf [(06131) 15-1055](tel:(06131) 15-1055)
+* Mannheim Hbf [(0621) 830-1055](tel:(0621) 830-1055)
+* München Hbf [(089) 1308-1055](tel:(089) 1308-1055)
+* Nordfranken [(0931) 34-1055](tel:0931341055)
+* Nürnberg Hbf [(0911) 219-1055](tel:(0911) 219-1055)
+* Potsdam Hbf [(0331) 235-7520](tel:(0331) 235-7520)
+* Rostock Hbf [(0381) 240-1055](tel:(0381) 240-1055)
+* Saarbrücken Hbf [(0681) 308-1055](tel:(0681) 308-1055)
+* Schleswig-Holstein [(0431) 2479-1055](tel:(0431) 2479-1055)
+* Stuttgart Hbf [(0711) 2092-1055](tel:(0711) 2092-1055)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kontakt-3-s-zentrale-bahnhof)
+
+ Welchen Kontakt gibt es bei den DB Regio Bus Gesellschaften?
+----------
+
+Informationen zu unseren DB Regio Bus Gesellschaften finden Sie auf der Website [www.dbregio.de](https://www.dbregio.de/wir/organisation/bus).
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kontakt-dbregiobus-gesellschaften)
+
  Warum werde ich trotz Komfort Check-in vom Zugpersonal kontrolliert?
 ----------
 
@@ -4032,6 +4236,29 @@ Wenn Sie mit einer Begleitperson oder mit weiteren Personen reisen, und Sie habe
 Im Fernverkehr der Deutschen Bahn haben Reisende mit einem Hilfsmittel (Größe max. 120 x 70 cm) und einem Schwerbehindertenausweis und den Merkzeichen G, aG, H oder Gl Anspruch auf einen kostenfreien Rollstuhlplatz. Wenn Sie bereits ein Ticket haben und nur noch einen Rollstuhlplatz benötigen, wenden Sie sich zur Reservierung bitte an die Mobilitätsservice-Zentrale.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostenfreien-rollstuhlplatz-ohne-ticketbuchung)
+
+ Befördern die europäischen Bahngesellschaften Begleitpersonen für mobilitätseingeschränkte Reisende kostenlos?
+----------
+
+Eine Reihe von Bahngesellschaften in Europa befördern Ihre Begleitperson kostenlos. Dazu benötigen Sie eine internationale Fahrkarte. Ihre Begleitperson erhält über die gleiche Reiseverbindung und Wagenklasse eine kostenfreie Fahrkarte mit dem Vermerk "Begleiter".
+
+Zur Information und Buchung wenden Sie sich bitte an die Mobilitätsservice-Zentrale oder ein DB Reisezentrum.
+
+Bei diesen Bahngesellschaften dürfen Sie eine Begleitperson kostenfrei mitnehmen:
+
+* CD (Tschechische Bahnen)
+* CFL (Luxemburgische Eisenbahnen)
+* DB (Deutsche Bahn AG)
+* DSB (Dänische Staatsbahnen)
+* MAV-Start/GYSEV (Ungarische Eisenbahnpersonenverkehr AG einschließlich derjenigen ungarischen Transportunternehmen, die die SCIC-NRT anerkennen)
+* NS (Niederländische Eisenbahnen)
+* ÖBB (Österreichische Bundesbahnen einschließlich derjenigen österreichischen Transportunternehmen, die die SCIC-NRT anerkennen)
+* SBB/CFF (Schweizerische Bundesbahnen einschließlich derjenigen schweizerischen Transportunternehmen, die die SCIC-NRT anerkennen)
+* SNCB/NMBS (Belgische Eisenbahnen)
+* SZ (Slowenische Staatsbahnen)
+* ZSSK (Slowakische Bahnen)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostenlose-befoerderung-europaeische-bahnen)
 
  Was passiert im Krankheitsfall vor oder während der Reise mit dem DB Junior Express?
 ----------
@@ -4967,6 +5194,34 @@ Bitte achten Sie darauf, dass Sie in reservierungspflichtigen Zügen nicht ohne 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/reservierungspflicht-sparpreis-europa)
 
+ Gibt es rollstuhl-geeignete Video-Reisezentren?
+----------
+
+In vielen Bundesländern bieten wir mit unseren Video-Reisezentren persönlichen Service für Sie. Die Video-Kabinen sind für Rollstuhlfahrer geeignet.
+
+[Weitere Informationen zu den Video-Reisezentren](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/informationen-buchung/verkaufsstellen/video-reisezentrum)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/rollstuhl-eignung-video-reisezentrum)
+
+ Welche rollstuhl-geeigneten internationale Verbindungen gibt es derzeit?
+----------
+
+Beispiele für internationale Verbindungen, die für Rollstuhlfahrer geeignet sind:
+
+* Berlin-Warschau (fast alle Verbindungen)
+* Berlin-Dresden-Prag (fast alle Verbindungen)
+* München-Wien-Budapest
+* München-Innsbruck-Norditalien
+* München-Zürich
+* Frankfurt-Paris
+* Stuttgart-Paris
+* Stuttgart-Zürich
+* Hamburg-Kopenhagen
+
+Einige wenige IC/EC Züge sind noch nicht für Rollstuhlfahrer geeignet. Bitte lassen Sie sich hierzu von den Mitarbeitenden in unserer Mobilitätsservice-Zentrale beraten.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/rollstuhl-geeignete-internationale-verbindungen)
+
  Kann ich einen Rollstuhlplatz online buchen?
 ----------
 
@@ -5012,6 +5267,19 @@ Nein, dies ist nicht möglich, da der Schwerbehindertenausweis keinen Einfluss a
 Im Fernverkehr der Deutschen Bahn haben Reisende mit einem Hilfsmittel (Größe max. 120 x 70 cm) und einem deutschen Schwerbehindertenausweis mit den Merkzeichen G, aG, H oder Gl Anspruch auf einen kostenfreien Rollstuhlplatz. Kaufen Sie sich eine Zeitkarte für den Fernverkehr, können Sie über die Mobilitätsservice-Zentrale oder das DB Reisezentrum die jeweiligen Ermäßigungen (kostenfreie Sitzplätze für Sie und Ihren Begleiter, kostenfreie Reservierung eines Rollstuhlplatzes) erhalten.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/schwerbehindertenausweis-kauf-zeitkarte)
+
+ Welche Service-Einrichtungen gibt es in den Zügen für mobilitätseingeschränkte Reisende?
+----------
+
+Unsere Züge sind mit vielen Einrichtungen ausgestattet, die Menschen mit Gehbehinderung das Reisen erleichtern:
+
+* Der Einstieg ist mit dem Rollstuhlsymbol gekennzeichnet
+* Die Tür zum Fahrgastraum öffnet und schließt automatisch (außer Bistrowagen IC/EC)
+* Ihr Sitzplatz wird zusammen mit dem Rollstuhlplatz in unmittelbarer Nähe reserviert
+* Gleich daneben können Sie einen Sitzplatz für Ihre Begleitperson reservieren
+* ICE-Züge verfügen über einen Service-Ruftaster am Tisch der Rollstuhlfahrerplätze – wenn Sie diesen drücken, kommt ein Mitarbeiter zu Ihnen. In diesen Zügen sitzen Sie an einem höhenverstellbaren Tisch.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/service-einrichtungen-in-zuegen)
 
  Darf ich den Service DB Junior Express auch für Kinder unter 6 oder über 14 Jahren buchen?
 ----------
@@ -5170,7 +5438,7 @@ Sollte eine Reservierung in den Familien- und Kleinkindbereichen nicht möglich 
 
 Übrigens, das Symbol des Familienbereichs und des Kleinkindabteils finden Sie auch außen am Zug.
 
-Weitere Infos zu [Familienbereich](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7Bea028cc6-fbcb-40c7-bc4f-86eedd89d913%7D,repository:%7Bwebsite%7D,path:%7B/next-bahn/de/service/individuelle-reise/kinder/familienbereich%7D%7D%7D)und [Kleinkindabteil](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7B91d5f055-2a07-4e19-a33c-3bf91f2c2660%7D,repository:%7Bwebsite%7D,path:%7B/next-bahn/de/service/individuelle-reise/kinder/kleinkindabteil%7D%7D%7D)
+Weitere Infos zu [Familienbereich](https://www.bahn.de/service/individuelle-reise/kinder/familienbereich) und [Kleinkindabteil](https://www.bahn.de/service/individuelle-reise/kinder/kleinkindabteil)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/sitzplatzreservierung-inklusive)
 
@@ -5619,6 +5887,17 @@ Im [Familienbereich](https://www.bahn.de/service/individuelle-reise/kinder/fami
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/unterschied-kleinkindabteil-familienbereich)
 
+ Wie bekomme ich Unterstützung mit meinem Reisegepäck?
+----------
+
+Der Transport von einem Gepäckstück mit maximal 20 kg Gewicht ist im Rahmen des Mobilitätsservice im Bahnhof kostenlos. Auf der Website [db.info](https://db.info/) finden Sie genauere Informationen, an welchen Bahnhöfen Sie Hilfeleistungen finden.
+
+Wenn Sie Ihre Koffer vorschicken möchten, vermitteln wir Ihnen gern den Hermes Gepäckversand. Unser Partner holt Ihre Koffer von zuhause ab und liefert sie an Ihr Reiseziel.
+
+Hier erhalten Sie weitere [Informationen zum Hermes Gepäckversand](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/angebot/zusatzticket/hermes-gepaeckversand).
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/unterstuetzung-reisegepaeck)
+
  Kann ich mein Verbundticket auch über die App DB Navigator kaufen?
 ----------
 
@@ -5744,6 +6023,15 @@ Details zu den Voraussetzungen können Sie der folgenden Aufstellung entnehmen.
 * Fahrt nach Reiseplan laut Ticket
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/voraussetzungen-kci)
+
+ Gibt es Vorrangplätze für mobilitätseingeschränkte Reisende?
+----------
+
+Alle wichtigen Informationen zu den Vorrangplätzen in unseren Zügen erhalten Sie über den folgenden Link:
+
+[Informationen und Liste der Wagen und Plätze](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/zug/ice-sitzplaetze/vorrangplaetze)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorrangplaetze-mobilitaetseingeschraenkte-reisende)
 
  Welche Voraussetzungen muss mein Kind für den DB Junior Express erfüllen, um reisefähig zu sein?
 ----------
@@ -5871,6 +6159,15 @@ Sie können das Ticket samstags und sonntags für Montag bis Sonntag der Folg
 [Günstigen Preis finden](https://www.bahn.de/buchung/intern/start#?BP=true)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorverkauf-super-sparpreis-last-minute)
+
+ Kann ich mir die Wagenreihung im Vorfeld anzeigen lassen?
+----------
+
+Sie finden auf der Webseite [**db.info**](https://db.info/) auch die Pläne für die aktuelle Wagenreihung Ihres Zuges. Dort sind die Sitzplätze für Rollstuhlfahrer eingezeichnet. Die Webseite enthält auch die Information, wo dieser Wagen am Bahnsteig genau anhält. So finden Sie ihn leichter.
+
+[Zur Website db.info](https://db.info/)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wagenreihung-vorab-anzeigen)
 
  Wann beginnt meine Statuslaufzeit?
 ----------
@@ -6513,6 +6810,18 @@ Als Lufthansa Express Rail Reisende:r sind Sie während der Zugfahrt bis zur Gep
 Übersteigt der Aktionsgutscheinwert den Preis des Produktes, auf das er eingelöst wird, verfällt der Restwert des Aktionsgutscheins.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/was-passiert-mit-restguthaben)
+
+ Was passiert im Anschluss an meine angemeldete Hilfeleistung?
+----------
+
+* Eingangsbestätigung: Sie erhalten eine Bestätigung, sobald Ihre Anfrage eingegangen ist.
+* Auftragsbestätigung: Nach Prüfung senden wir Ihnen die endgültige Bestätigung.
+* Alternativen: Kann Ihr Reisewunsch nicht oder nur teilweise erfüllt werden, kontaktieren wir Sie mit passenden Vorschlägen.
+* Erinnerung: Am Vortag Ihrer Reise erhalten Sie eine kurze Erinnerung per E-Mail.
+
+Wichtig: Sollten Sie die Reise nicht antreten können, stornieren Sie bitte die angemeldete Unterstützung rechtzeitig. So ermöglichen Sie anderen mobilitätseingeschränkten Reisenden die Inanspruchnahme der Hilfe.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/was-passiert-nach-anmeldung-hilfeleistung)
 
  Was passiert, wenn ich gerade kein Internet habe und die Statusvorteile einlösen möchte?
 ----------

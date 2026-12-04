@@ -18058,19 +18058,6 @@ Das bisherige Angebot DB Gepäckservice ist für Privatkunden nicht mehr erhält
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-kann-ich-gepaeck-durch-hermes-abholen-lassen)
 
- Wie kann ich mein Abo kündigen?
-----------
-
-Eine Jahreskarte im Abo/Monatskarte im Abo kann jederzeit mit einer Frist von einem Monat gekündigt werden. Die Kündigung ist unabhängig vom ersten Geltungstag. Möchten Sie Ihr Abo zum Beispiel zum 15.05 kündigen, muss die Kündigung bis zum 16.04 vorliegen.
-
-Nach Ablauf der ersten 3 Monate können Sie Ihr Monats-/Jahresabo ohne Zusatzkosten kündigen. Vor Ablauf der ersten drei Monate wird der Differenzbetrag zwischen Monats- und Abokarte für die Monate in Rechnung gestellt, in denen Sie Ihre Zeitkarte genutzt haben.
-
-Die Kündigung können Sie selbständig im Aboportal durchführen, oder bei einem Digitalen Abo auch in den Funktionen unterhalb des Handy-Tickets.
-
-* [Zum Aboportal](https://abo.bahn.de/portal/#/)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-kann-ich-mein-abo-kuendigen)
-
  Wie kann ich mein internationales Ticket buchen?
 ----------
 
@@ -18405,7 +18392,7 @@ Die Versicherung läuft ab dem vereinbarten Versicherungsbeginn ein Jahr. Sie ve
  Wie melde ich mich im Aboportal an?
 ----------
 
-Melden Sie sich im [Aboportal](https://abo.bahn.de/)mit Benutzernamen und dem Passwort Ihres DB Kundenkontos an. Bereits verknüpfte Abos werden auf der Übersichtsseite angezeigt. Weitere Abos lassen sich über "Abo hinzufügen" ergänzen.
+Melden Sie sich im [Aboportal](https://abo.bahn.de/) mit Benutzernamen und dem Passwort Ihres DB Kundenkontos an. Bereits verknüpfte Abos werden auf der Übersichtsseite angezeigt. Weitere Abos lassen sich über "Abo hinzufügen" ergänzen.
 
 Wenn Ihre Abonummer mit "AB" beginnt, finden Sie Ihr Deutschland-Ticket direkt im DB Kundenkonto unter "Abos".
 

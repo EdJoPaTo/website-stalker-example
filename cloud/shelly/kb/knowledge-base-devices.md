@@ -93,6 +93,11 @@ Learn everything you need about Shelly devices – features, applications and sp
 * [Shelly Dimmer 0/1-10V PM Gen4](https://kb.shelly.cloud/knowledge-base/shelly-dimmer-0-1-10v-pm-gen4)
 * [Shelly EM Gen4](https://kb.shelly.cloud/knowledge-base/shelly-em-gen4)
 * [Shelly Presence Gen4](https://kb.shelly.cloud/knowledge-base/shelly-presence-gen4)
+* [Shelly Nolu Floor Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-floor-gen4)
+* [Shelly Nolu Hexo Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-hexo-gen4)
+* [Shelly Nolu Mosaic Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-mosaic-gen4)
+* [Shelly Nolu Trigon Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-trigon-gen4)
+* [Shelly Nolu Bars Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-bars-gen4)
 * [Shelly IR Controller Gen4](https://kb.shelly.cloud/knowledge-base/shelly-ir-controller-gen4)
 * [Shelly Mini Gen4 devices](https://kb.shelly.cloud/knowledge-base/shelly-mini-gen4-devices)
 
