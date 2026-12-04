@@ -81,8 +81,8 @@ Memory
 * Memory, DDR5-5600 - 16GB (2 x 8GB) +€358
 * Memory, DDR5-5600 - 16GB (1 x 16GB) +€305
 * Memory, DDR5-5600 - 32GB (2 x 16GB) +€610
-* Memory, DDR5-5600 - 32GB (1 x 32GB) +€575
-* Memory, DDR5-5600 - 64GB (2 x 32GB) +€1,150
+* Memory, DDR5-5600 - 32GB (1 x 32GB) +€600
+* Memory, DDR5-5600 - 64GB (2 x 32GB) +€1,200
 * Memory, DDR5-5600 - 48GB (1 x 48GB) +€1,145
 * Memory, DDR5-5600 - 96GB (2 x 48GB) +€2,290
 * Memory, None (bring your own)
@@ -98,7 +98,7 @@ Memory
 Storage
 
 * Storage, SANDISK SN7100 PCIe® 4.0 M.2 2280 - 500GB +€150  Backordered - Ships in 2-3 weeks - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions.
-* Storage, SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB +€240
+* Storage, SANDISK SN7100 PCIe® 4.0 M.2 2280 - 1TB +€265
 * Storage, SANDISK SN7100 PCIe® 4.0 M.2 2280 - 2TB +€565
 * Storage, SANDISK SN7100 PCIe® 4.0 M.2 2280 - 4TB +€979
 * Storage, SANDISK 850X PCIe® 4.0 M.2 2280 - 1TB +€335

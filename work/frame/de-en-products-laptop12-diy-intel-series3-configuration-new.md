@@ -77,7 +77,7 @@ Memory
 
 * Memory, DDR5-5600 - 8GB (1 x 8GB) +€179
 * Memory, DDR5-5600 - 16GB (1 x 16GB) +€305
-* Memory, DDR5-5600 - 32GB (1 x 32GB) +€575
+* Memory, DDR5-5600 - 32GB (1 x 32GB) +€600
 * Memory, DDR5-5600 - 48GB (1 x 48GB) +€1,145
 * Memory, None (bring your own)
 
