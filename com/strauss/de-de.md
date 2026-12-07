@@ -190,7 +190,7 @@ Heizartikel gleichzeitig.
 
 [](https://www.strauss.com/de/de/damenblusen-hemden/e-s-fleecehemd-damen-3110920-87370-702.html)
 
-[](https://www.strauss.com/de/de/arbeitshemden/e-s-fleecehemd-3110910-87363-1996.html)
+[](https://www.strauss.com/de/de/arbeitshemden/e-s-fleecehemd-3110910-87360-702.html)
 
  Geschenke für
 

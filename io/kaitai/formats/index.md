@@ -123,6 +123,7 @@ For a summary of all entries with associated metadata, see [File Format Cross-Re
 
 [andes\_firmware](andes_firmware/)
 [broadcom\_trx](broadcom_trx/)
+[dfu](dfu/)
 [ines](ines/)
 [uefi\_te](uefi_te/)
 [uf2](uf2/)

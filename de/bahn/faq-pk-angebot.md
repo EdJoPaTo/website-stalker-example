@@ -4505,6 +4505,13 @@ Zur Nutzung der digitalen BahnCard 100 benötigen Sie ein DB Kundenkonto sowie d
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/digibc100-infos)
 
+ Ich habe kein Smartphone - kann ich die digitale BahnCard 100 trotzdem nutzen?
+----------
+
+Rufen Sie uns unter der Nummer [030 2970](tel:030%202970) an. Halten Sie bitte Ihre BahnCard-Nummer bereit.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/digitale-bahcard-100-kein-smartphone-digitale-bc-trotzdem-nutzen)
+
  Ich habe keine E-Mail-Adresse. Kann ich die digitale BahnCard trotzdem nutzen?
 ----------
 
@@ -8905,21 +8912,21 @@ Der Preis hängt von der gewählten Verbindung ab. Er entspricht der Differenz z
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kosten-upgrade-nv)
 
- Was passiert, wenn mein Zug ausfällt oder stark verspätet ist?
+ Was passiert, wenn mein Zug ausfällt oder stark verspätet ist, wenn ich mit dem ICE-Kostümticket reise?
 ----------
 
 Bei Verspätung oder Zugausfall gelten die jeweils anwendbaren Fahrgastrechte und die Beförderungsbedingungen der Deutsche Bahn AG. Informationen zu Fahrgastrechten findest du auf [bahn.de/fahrgastrechte](https://www.bahn.de/service/informationen-buchung/fahrgastrechte).
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-ausfall-verspaetung)
 
- Welche Beförderungsbedingungen gelten?
+ Welche Beförderungsbedingungen gelten für das ICE-Kostümticket?
 ----------
 
 Es gelten die [Beförderungsbedingungen der Deutsche Bahn AG](https://www.bahn.de/agb).
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-beforderungsbedingungen)
 
- Wie löse ich meinen Buchungscode ein?
+ Wie löse ich meinen Buchungscode für das ICE-Kostümticket ein?
 ----------
 
 Auf [bahn.de/kostuemticket](https://www.bahn.de/angebot/aktionsangebote/kostuemticket) eine passende Verbindung auswählen. Im DB Kundenkonto anmelden und den Buchungscode in das vorgesehene Gutschein-/Codefeld eingeben. Nach Abschluss der Buchung steht das digitale Ticket zur Verfügung
@@ -8942,7 +8949,7 @@ Auf [bahn.de/kostuemticket](https://www.bahn.de/angebot/aktionsangebote/kostuemt
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscode-einloesen)
 
- Warum funktioniert mein Buchungscode nicht?
+ Warum funktioniert mein Buchungscode für das ICE-Kostümticket nicht?
 ----------
 
 Bitte zunächst Folgendes prüfen:
@@ -8956,70 +8963,70 @@ Bitte zunächst Folgendes prüfen:
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscode-funktioniert-nicht)
 
- Kann ich mit einem Code mehrere Personen buchen?
+ Kann ich mit einem Code des ICE-Kostümtickets mehrere Personen buchen?
 ----------
 
 Je Code ist ein Ticket für einen Erwachsenen vorgesehen. Mehrpersonenbuchungen sind nicht möglich. Die Mitnahme von Familienkindern (6 bis 14 Jahre) ist möglich, sofern sie bei der Buchung mit angegeben werden.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscode-mehrere-personen)
 
- Kann ich Sitzplatzreservierungen oder Zusatzleistungen mit dem Buchungscode bezahlen?
+ Kann ich Sitzplatzreservierungen oder Zusatzleistungen mit dem Buchungscode des ICE-Kostümtickets bezahlen?
 ----------
 
 Der Buchungscode gilt für die Einlösung in ein digitales Ticket. Sitzplatzreservierung, Fahrradmitnahme etc. sind nicht enthalten, können aber bei der Buchung gegen Zuzahlung mitgebucht werden.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscode-sitzplatz-zusatzleistung)
 
- Kann ich die Buchungscodes auszahlen lassen?
+ Kann ich die Buchungscodes des ICE-Kostümtickets auszahlen lassen?
 ----------
 
 Nein. Umtausch, Erstattung, Barauszahlung und entgeltliche Weitergabe der Buchungscodes sind ausgeschlossen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscodes-auszahlen)
 
- Kann ich die Codes auch telefonisch, am Automaten oder im DB-Reisezentrum einlösen?
+ Kann ich die Codes des ICE-Kostümtickets auch telefonisch, am Automaten oder im DB-Reisezentrum einlösen?
 ----------
 
 Nein. Die Einlösung ist nur online im DB-Kundenkonto auf bahn.de oder in der App DB Navigator möglich.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscodes-automat-reisezentrum)
 
- Kann ich die Buchungscodes für die 1. Klasse nutzen?
+ Kann ich die Buchungscodes des ICE-Kostümtickets für die 1. Klasse nutzen?
 ----------
 
 Nein. Das Angebot gilt für die 2. Klasse.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscodes-fuer-erste-klasse-nutzen)
 
- Kann ich die Buchungscodes mit weiteren Ermäßigungen kombinieren?
+ Kann ich die Buchungscodes des ICE-Kostümtickets mit weiteren Ermäßigungen kombinieren?
 ----------
 
 Nein. Die Buchungscodes sind nicht mit weiteren Ermäßigungen kombinierbar, zum Beispiel nicht mit einem BahnCard-Rabatt.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscodes-kombinieren)
 
- Was passiert, wenn ich meine Buchungscodes nicht rechtzeitig einlöse?
+ Was passiert, wenn ich meine Buchungscodes des ICE-Kostümtickets nicht rechtzeitig einlöse?
 ----------
 
 Buchungscodes, die nicht innerhalb des genannten Buchungszeitraums eingelöst werden, verfallen ersatzlos.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscodes-nicht-eingeloest)
 
- Kann ich meine Buchungscodes weiterverkaufen?
+ Kann ich meine Buchungscodes des ICE-Kostümtickets weiterverkaufen?
 ----------
 
 Nein. Die entgeltliche Weitergabe ist ausgeschlossen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-buchungscodes-weiterverkaufen)
 
- Ich habe die E-Mail mit meinen Codes nicht erhalten. Was kann ich tun?
+ Ich habe die E-Mail mit meinen Codes für das ICE-Kostümticket nicht erhalten. Was kann ich tun?
 ----------
 
 Bitte zunächst den Spam-Ordner prüfen. Ist die E-Mail weiterhin nicht auffindbar, hilft der Kundenservice unseres Partners Kostümpalast.de weiter. Dafür bitte die Bestellnummer bereithalten.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-codes-nicht-erhalten)
 
- An wen wende ich mich, wenn ich Fragen zur Bahnreise oder zur Einlösung des Buchungscodes habe?
+ An wen wende ich mich, wenn ich Fragen zur Bahnreise mit dem ICE-Kostümticket oder zur Einlösung des Buchungscodes habe?
 ----------
 
 Für allgemeine Fragen zur Reise hilft die Service-Hotline der Deutschen Bahn unter [030 2970](tel: 030 2970).
@@ -9033,7 +9040,7 @@ Bei Fragen bitte den Kundenservice unseres Partners Kostümpalast.de kontaktiere
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-fragen-ice-kostuem)
 
- In welchen Zügen gelten die Buchungscodes?
+ In welchen Zügen gelten die Buchungscodes für das ICE-Kostümticket?
 ----------
 
 Die Buchungscodes gelten deutschlandweit in der 2. Klasse in den Zügen des Fernverkehrs der Deutschen Bahn, also ICE, IC und EC, sowie gültig im Vor- und Nachlauf im Nahverkehr der Deutschen Bahn (IRE, RE, RB und S-Bahn) und in den nichtbundeseigenen Eisenbahnen (NE).
@@ -9041,7 +9048,7 @@ Einzelne Züge, in denen keine ausreichende Anzahl an Sitzplätzen zur Verfügun
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-fuer-welche-zuege-gelten-buchungscodes)
 
- Kann ich das ICE-Kostüm und die Fahrkarte widerrufen oder zurückgeben?
+ Kann ich das ICE-Kostüm und die Fahrkarte für das ICE-Kostümticket widerrufen oder zurückgeben?
 ----------
 
 Für den Fahrkartenerwerb besteht kein gesetzliches Widerrufsrecht. Das Ticket ist vom Widerrufsrecht ausgeschlossen und kann nicht zurückgegeben werden.
@@ -9057,35 +9064,35 @@ Der Gesamtpreis für Kostüm und Tickets liegt bei 44,90 Euro. Der anteilige Tic
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-kosten)
 
- Kann ich das Kostüm auch ohne das Ticket kaufen?
+ Kann ich beim Kauf eines ICE-Kostümtickets das Kostüm auch ohne das Ticket kaufen?
 ----------
 
 Nein, das Kostüm und die Buchungscodes sind nur zusammen erhältlich. Das Angebot "ICE-Kostümticket" umfasst zwei rechtlich selbstständige Verträge: den Kauf des ICE-Kostüms und den Erwerb der Fahrkarte. Es handelt sich nicht um eine kostenlose Zugabe, sondern um ein gebündeltes Angebot mit eigenständigen Leistungsbestandteilen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-kostuem-ohne-ticket-kaufen)
 
- Muss ich das Kostüm auf der Bahnreise tragen?
+ Muss ich beim Kauf eines ICE-Kostümtickets das Kostüm auf der Bahnreise tragen?
 ----------
 
 Für die Reise auf den gebuchten Fahrten ist das Tragen des Kostüms nicht erforderlich. Wichtig ist das Mitführen eines gültigen Tickets für die 2. Klasse.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-kostuem-tragen)
 
- Für welchen Reisezeitraum gelten die Buchungscodes?
+ Für welchen Reisezeitraum gelten die Buchungscodes für das ICE-Kostümticket?
 ----------
 
 Die Buchungscodes gelten für Reisen im Zeitraum vom 4. Februar 2027 bis 9. Februar 2027.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-reisezeitraum-buchungscodes)
 
- Wann kann ich meine Buchungscodes einlösen?
+ Wann kann ich meine Buchungscodes für das ICE-Kostümticket einlösen?
 ----------
 
 Die Buchungscodes können im Buchungszeitraum vom 11. November 2026 bis 3. Februar 2027 eingelöst werden.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-wann-buchungscodes-einloesen)
 
- Was genau bekomme ich für die Bahnfahrt?
+ Was genau bekomme ich für die Bahnfahrt beim Kauf eines ICE-Kostümtickets?
 ----------
 
 Es gibt zwei Buchungscodes: einen für die Hinfahrt und einen für die Rückfahrt. Jeder Code kann für eine einfache Fahrt im Rahmen der Angebotskonditionen genutzt werden.
@@ -9101,7 +9108,7 @@ Mit den Buchungscodes kann je eine Hin- und Rückfahrt im Karnevalszeitraum 4. F
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-was-ist-das)
 
- Was ist im Angebot enthalten?
+ Was ist im ICE-Kostümticket enthalten?
 ----------
 
 Im Angebot enthalten sind:
@@ -9111,14 +9118,14 @@ Im Angebot enthalten sind:
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-was-ist-enthalten)
 
- Wo finde ich weitere Informationen?
+ Wo finde ich weitere Informationen zum ICE-Kostümticket?
 ----------
 
 Weitere Informationen finden sich unter [kostuempalast.de](https://kostuempalast.de/products/ice-kostuemticket).
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-weitere-informationen)
 
- Wie erhalte ich meine Buchungscodes?
+ Wie erhalte ich meine Buchungscodes für das ICE-Kostümticket?
 ----------
 
 Nach dem Kauf versendet Kostümpalast.de per E-Mail zwei Buchungscodes für die Fahrt zum Karneval. Ist die E-Mail nicht im Posteingang zu finden, lohnt sich auch ein Blick in den Spam-Ordner.
@@ -9132,7 +9139,7 @@ Der Versand des ICE-Kostüms erfolgt über unseren Partner Kostümpalast.de. Die
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-wie-kostuem-erhalten)
 
- Wo kann ich die Buchungscodes einlösen?
+ Wo kann ich die Buchungscodes für das ICE-Kostümticket einlösen?
 ----------
 
 Die Codes können im eingeloggten DB Kundenkonto auf [bahn.de](https://www.bahn.de/buchung/start?KL=2&ET=KOSTUEMTICKET) oder über die App DB Navigator eingelöst werden. Für die Buchung des DB-Kostümtickets ist ein DB Kundenkonto erforderlich. Falls noch kein Kundenkonto vorhanden ist, kann dieses vorab auf [bahn.de eingerichtet](https://www.bahn.de/info/kundenkonto) werden.
