@@ -16,65 +16,48 @@ Neuheiten
  Neuzugänge
 ---
 
- Bequeme Wärme
-für kalte Tage
+ Limited Edition
+---
+
+ für Groß & Klein
+---
+
+ Winterkomfort
+zum Wohlfühlen
 ----------
 
 ---
 
-[weitere Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+für Herren
 
- Neuheiten
----
+für Damen
 
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
+[für Kinder](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/?sort=newest)
 
  Neuzugänge
 ---
 
- Bequeme Wärme
-für kalte Tage
+ Limited Edition
+---
+
+ für Groß & Klein
+---
+
+ Winterkomfort
+zum Wohlfühlen
 ----------
 
 ---
 
-[weitere Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+für Herren
 
- Neuheiten
----
+für Damen
 
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+[für Kinder](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/?sort=newest)
 
- Geschenkideen
----
+[alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
 
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
- Neuzugänge
----
-
- Bequeme Wärme
-für kalte Tage
-----------
-
----
-
-[weitere Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+[alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
 
  Verlängertes Umtauschrecht
 ---
@@ -90,32 +73,120 @@ Profi-Arbeitskleidung vom Experten
 
 [Trustpilot](https://de.trustpilot.com/review/strauss.com/de)
 
- Engelbird X-MAS-Socke
+ Highlight-Set
 ---
 
- Da steckt
-Freude drin
+ 4 Artikel im Set
+
+ Softshelljacke e.s.motion 2020
+
+ 15 Farben
+
+ Winter Softshelljacke e.s.motion 2020
+
+ 15 Farben
+
+ Winter Softshellweste e.s.motion 2020
+
+ 7 Farben
+
+ Softshell Weste e.s.motion 2020
+
+ 12 Farben
+
+ Funktions-Troyer thermo stretch e.s.motion 2020
+
+ 13 Farben
+
+ FIBERTWIN® clima-pro Jacke e.s.motion 2020
+
+ 10 Farben
+
+ \+ Gratis
+
+ \+ Gratis
+
+ \+ Gratis
+
+ \+ Gratis
+
+ \+ Gratis
+
+ \+ Gratis
+
+ SET: Softsh.-Ja/We+Midlayer e.s.motion 2020
+**\+ zwei Geschenke gratis**
+
+[jetzt konfigurieren](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0064?variantId=8c2eda35-4264-4e10-9870-3c5fc9005cdd&itemorigin=startseiteXMAS26)
+
+[](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0064?variantId=8c2eda35-4264-4e10-9870-3c5fc9005cdd&itemorigin=startseiteXMAS26)
+
+ Weihnachtssets
 ----------
 
 ---
 
- Spielspaß mit Engelbird
+ flexibel kombinierbar
 ---
 
- exklusiv & limitiert
+ für Damen, Herren & Kinder
 ---
 
-[zur X-MAS-Socke](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
+ Weihnachtssets
+----------
 
-[zur X-MAS-Socke](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
-
-[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
-
- NEU
 ---
 
- NEU
+ für Damen, Herren & Kinder
 ---
+
+ Geschenke
+zu jedem Set
+---
+
+[alle Sets entdecken](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
+
+[alle Sets entdecken](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
+
+[](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
+
+ Heizartikel
+----------
+
+---
+
+ Wärme auf Knopfdruck
+---
+
+ schnell aufgeheizt in 3 Stufen
+---
+
+ Heizartikel
+----------
+
+---
+
+ Wärme auf Knopfdruck
+---
+
+ Perfekt für
+eisige Tage
+----------
+
+---
+
+[alle Heizartikel entdecken](https://www.strauss.com/de/de/heizprodukte/)
+
+[alle Heizartikel entdecken](https://www.strauss.com/de/de/heizprodukte/)
+
+ Lädt bis zu zwei
+Heizartikel gleichzeitig.
+
+[Power-Bank gleich mitbestellen](https://www.strauss.com/de/de/ladegeraete/power-bank-pd-10-000-mah-7100650-8371573-0.html)
+
+ Kann bis zu zwei Heizartikel gleichzeitig betreiben.
+
+[Power-Bank](https://www.strauss.com/de/de/ladegeraete/power-bank-pd-10-000-mah-7100650-8371573-0.html)
 
 [](https://www.strauss.com/de/de/damenblusen-hemden/e-s-fleecehemd-damen-3110920-87370-702.html)
 
@@ -192,179 +263,46 @@ Freude drin
 
  \*Die Preisangabe bezieht sich auf den Nettopreis
 
- Highlight-Set
+ Winter Bundhose
 ---
 
- 4 Artikel im Set
+ wärmendes Fleece-Futter
+---
 
- Bundhose e.s.motion 2020
+ robust & bequem
+---
 
- 15 Farben
+ Winter Bundhose
+---
 
- Latzhose e.s.motion 2020
-
- 11 Farben
-
- Bundhose e.s.motion 2020 Winter
-
- 12 Farben
-
- Bundhose e.s.motion 2020 Winter
-
- 12 Farben
-
- Bundhose e.s.motion 2020 Winter
-
- 12 Farben
-
- \+ Gratis
-
- \+ Gratis
-
- \+ Gratis
-
- \+ Gratis
-
- \+ Gratis
-
- \+ Gratis
-
- SET: 2x Bund- / Latzhosen e.s.motion 2020
-**\+ zwei Geschenke gratis**
-
-[jetzt konfigurieren](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0058?variantId=cbd41650-d2d1-4370-b4d1-487c0729f079&itemorigin=startseiteXMAS26)
-
-[](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0058?variantId=cbd41650-d2d1-4370-b4d1-487c0729f079&itemorigin=startseiteXMAS26)
-
- Weihnachtssets
+ Kälteblocker!
 ----------
 
 ---
 
- flexibel kombinierbar
----
+[alle Winterhosen entdecken](https://www.strauss.com/de/de/themen-winterhosen/)
 
- für Damen, Herren & Kinder
----
-
- Weihnachtssets
-----------
-
----
-
- für Damen, Herren & Kinder
----
-
- Geschenke
-zu jedem Set
----
-
-[alle Sets entdecken](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
-
-[alle Sets entdecken](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
-
-[](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
-
-[](https://www.strauss.com/de/de/westen/heizweste-e-s-ambition-3140720-78429-1.html)
-
-[](https://www.strauss.com/de/de/hybridjacken-damen/heiz-hybrid-kapuzenstrickjacke-e-s-trail-damen-3135250-78444-1.html)
-
-[](https://www.strauss.com/de/de/3-in-1-arbeitsjacken/3-in-1-heizjacke-e-s-concrete-3135240-78439-1.html)
-
-[](https://www.strauss.com/de/de/westen/heizweste-e-s-ambition-3140720-78429-1.html)
-
-[](https://www.strauss.com/de/de/hybridjacken-damen/heiz-hybrid-kapuzenstrickjacke-e-s-trail-damen-3135250-78444-1.html)
-
-[](https://www.strauss.com/de/de/3-in-1-arbeitsjacken/3-in-1-heizjacke-e-s-concrete-3135240-78439-1.html)
-
- Heizartikel
-----------
-
----
-
- 3 Heizstufen
----
-
- Jacken, Westen & Co.
----
-
- Wärme auf
-Knopfdruck
-----------
-
----
-
-[alle Heizartikel entdecken](https://www.strauss.com/de/de/heizprodukte/)
-
- Heizartikel
-----------
-
----
-
- Wärme auf
-Knopfdruck
-----------
-
----
-
-[alle Heizartikel entdecken](https://www.strauss.com/de/de/heizprodukte/)
-
- Kann bis zu zwei Heizartikel
-gleichzeitig betreiben.
-
-[Power-Bank gleich mitbestellen](https://www.strauss.com/de/de/ladegeraete/power-bank-pd-10-000-mah-7100650-8371573-0.html)
-
-[](https://www.strauss.com/de/de/ladegeraete/power-bank-pd-10-000-mah-7100650-8371573-0.html)
-
- Kann bis zu zwei Heizartikel gleichzeitig betreiben.
-
-[Power-Bank](https://www.strauss.com/de/de/ladegeraete/power-bank-pd-10-000-mah-7100650-8371573-0.html)
-
-[](https://www.strauss.com/de/de/ladegeraete/power-bank-pd-10-000-mah-7100650-8371573-0.html)
-
- 3-in-1 Funktionsjacke
-----------
-
----
-
- Regenschutz + ultraleichte Wärme
----
-
- 3 Tragevarianten
----
-
- 3-in-1 Funktionsjacke
-----------
-
----
-
- Wetter-
-Allrounder
----
-
-[alle Winterjacken entdecken](https://www.strauss.com/de/de/winter-arbeitsjacken/)
-
- ab 95,08 €
+ ab 51,05 €
 ---
 
  (m. MwSt.)
 
- ab 95,08 €
+ ab 51,05 €
 ---
 
  (m. MwSt.)
 
  \+2
 
- 3 in 1 Funktionsjacke e.s.line.core
+ Winter Bundhose e.s.line core
 
-[](https://www.strauss.com/de/de/3-in-1-arbeitsjacken/3-in-1-funktionsjacke-e-s-line-core-3135550-64319-1.html)
+[](https://www.strauss.com/de/de/bundhosen/winter-bundhose-e-s-line-core-3165130-64345-1957.html)
 
  \+2
 
- 3 in 1 Funktionsjacke e.s.line.core
+ Winter Bundhose e.s.line core
 
-[](https://www.strauss.com/de/de/3-in-1-arbeitsjacken/3-in-1-funktionsjacke-e-s-line-core-3135550-64319-1.html)
+[](https://www.strauss.com/de/de/bundhosen/winter-bundhose-e-s-line-core-3165130-64345-1957.html)
 
  Bis zum 11.12. bestellen - Lieferung pünktlich zum Fest erhalten! \*
 ----------
