@@ -1,3 +1,8 @@
+2026-12-08:
+  * pipanel - Fix for incorrect setting of taskbar colour in some locales
+  * pplug-batt - Updated German translation
+  * pplug-netman - Updated German translation
+  * raindrop - Fix for incorrect decimal handling in some locales
 2026-12-07:
   * Routine package updates
 2026-12-05:
