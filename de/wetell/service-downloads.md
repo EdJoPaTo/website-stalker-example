@@ -3,105 +3,158 @@ Downloads – Alle wichtigen Dokumente auf einen Blick
 
 Hier findest du alle wichtigen Dokumente zu deinem Mobilfunktarif – von AGBs und Preislisten bis hin zu Infos zur SIM-Karten-Aktivierung und Rufnummernmitnahme. Alle Dokumente stehen dir hier zum einfachen Herunterladen zur Verfügung.
 
-* #### AGB ####
+#### AGB ####
 
-  * [AGB Mobilfunk](https://www.wetell.de/media/filer_public/ec/f8/ecf8d0ec-a6d3-4732-9f46-a1b0e1b7bd7d/wetell_agb_gesamt_bf_2026-06.pdf)
-  * [Vorvertragliche Informationen](https://www.wetell.de/media/filer_public/b3/1c/b31c5431-d468-4d6b-901d-c82789372ba8/wetell_vorvertragliche-infos_2024-09_bf.pdf)
-  * [AGB Mobilfunkgutschein](https://www.wetell.de/media/filer_public/97/ee/97ee065c-21dd-47bb-8770-2c1fa76a55d7/agb-mobilfunkgutschein-starterpaket.pdf)
+[AGB Mobilfunk (PDF 754 kB)](https://www.wetell.de/web-assets/wetell/site//30dc31ef051600a95d23d7d54f4fcd12130ad104/wetell_agb_gesamt.pdf)
 
-* #### Datenschutz ####
+[Vorvertragliche Informationen (PDF 245 kB)](https://www.wetell.de/web-assets/wetell/site//4a20fb6c602d48d2fee422d9f4670cd0d7cca478/wetell_vorvertragliche-infos.pdf)
 
-  * [Datenschutzhinweise Mobilfunk](https://www.wetell.de/media/filer_public/20/15/201579c6-7752-4888-bfa7-73a4fe315b22/wetell_03_datenschutz_bf_2026-06.pdf)
-  * [Information Infoscore](https://www.wetell.de/media/filer_public/df/8c/df8cebdc-6a50-4fa7-8599-cf398a1e2a9d/wetell_04_infoscore_bf_2024-09.pdf)
+[AGB Mobilfunkgutschein (PDF 752 kB)](https://www.wetell.de/web-assets/wetell/site//eadf341072988fb9ce83205aa4c7609f24328578/wetell-agb-mobilfunkgutschein.pdf)
 
-* #### Preislisten ####
+#### DATENSCHUTZ ####
 
-  * [Preisliste Nanofunk](https://www.wetell.de/media/filer_public/3c/f2/3cf2cfd0-c7f4-4779-8a21-ce9967458c36/preisliste_nanofunk_bf_2026-09.pdf)
-  * [Preisliste Ultrakurz](https://www.wetell.de/media/filer_public/40/40/40402e31-a39b-4a0f-894d-2d7db85db65e/preisliste_ultrakurz_bf_2026-09.pdf)
-  * [Preisliste Mikrofon](https://www.wetell.de/media/filer_public/60/f0/60f0e9f5-6252-41ae-a4ef-8987609ef94f/preisliste_mikrofon_bf_2026-09.pdf)
-  * [Preisliste Mittelwelle](https://www.wetell.de/media/filer_public/1a/a6/1aa6964d-82af-442e-967a-279f705e9226/preisliste_mittelwelle_bf_2026-09.pdf)
-  * [Preisliste Ueberschall](https://www.wetell.de/media/filer_public/d8/d2/d8d22b6e-84a4-4592-a0ab-0cb7bef17425/preisliste_uberschall_2026-09.pdf)
-  * [Preisliste GigaMobil Unlimited](https://www.wetell.de/media/filer_public/63/43/634378c5-2649-417a-8788-3a3f864dadb9/preisliste_gigamobil_unlimited_bf_2026-03.pdf)
-  * [Preisliste Sonderrufnummern](https://www.wetell.de/media/filer_public/41/be/41bec59f-5359-45d1-a738-ec5d06afc939/preisliste_sonderrrufnummern.pdf)
-  * [Preisliste Premium-SMS](https://www.wetell.de/media/filer_public/b0/67/b067f2c0-b457-46e3-9b3f-94d1e40b0559/preisliste_premiumsms.pdf)
-  * [Preisliste Premium-Voice](https://www.wetell.de/media/filer_public/dc/5f/dc5f964e-9545-47bd-bbed-b53c67f8e599/preisliste_premiumvoice.pdf)
-  * [Preisliste Roaming](https://www.wetell.de/media/filer_public/92/2c/922c74cf-a299-4644-8047-277466adb21b/wetell_pl_roaming_bf_2026-07.pdf)
+[Datenschutzhinweise Mobilfunk (PDF 223 kB)](https://www.wetell.de/web-assets/wetell/site//cfd65ddcf4f0b38609c81b150223ad9175afb882/wetell_datenschutz.pdf)
 
-* #### Produktinformationsblätter ####
+[Information Infoscore (PDF 157 kB)](https://www.wetell.de/web-assets/wetell/site//a23e0419a3f106b7823707442f7f99e02f9916e6/wetell_infoscore.pdf)
 
-  * [PIB Nanofunk](https://www.wetell.de/media/filer_public/e5/bc/e5bc00c5-20c9-4f0f-be0f-ae257231837c/pib_nanofunk_bf_2026-09.pdf)
-  * [PIB Ultrakurz](https://www.wetell.de/media/filer_public/18/b5/18b5b790-81ac-4579-9e43-f94eaba4aec9/pib_ultrakurz_bf_2026-09.pdf)
-  * [PIB Mikrofon](https://www.wetell.de/media/filer_public/00/6e/006e58d8-7f27-4c3e-8664-3aae6ac47e36/pib_mikrofon_bf_2026-09.pdf)
-  * [PIB Mittelwelle](https://www.wetell.de/media/filer_public/29/bd/29bdc839-a0d2-4adf-bec9-25711cdd4119/pib_mittelwelle_bf_2026-09.pdf)
-  * [PIB Ueberschall](https://www.wetell.de/media/filer_public/70/ff/70ff7105-704c-4e44-b01d-52e0a9cfeb16/pib_uberschall_bf_2026-09.pdf)
+#### PREISLISTEN ####
 
-* #### Produktinformationsblätter – Archiv ####
+[Preisliste Nanofunk (PDF 162 kB)](https://www.wetell.de/web-assets/wetell/site//0ad51610005942d2d81a3981af4daffa2522dece/preisliste_nanofunk_2026.pdf)
 
-  * [PIB Ultrakurz ab 12/2024](https://www.wetell.de/media/filer_public/ce/62/ce62dcba-d0bd-4133-a5df-f71aacb158aa/pib_ultrakurz_bf_2024-12.pdf)
-  * [PIB Mikrofon ab 12/2024](https://www.wetell.de/media/filer_public/f1/f8/f1f881cb-f5ba-4b6b-b912-c11c75657af6/pib_mikrofon_bf_2024-12.pdf)
-  * [PIB Mittelwelle ab 12/2024](https://www.wetell.de/media/filer_public/4e/74/4e7400d1-69c2-4c70-b435-f219cc14375b/pib_mittelwelle_bf_2024-12.pdf)
-  * [PIB Superfunk ab 09/2026](https://www.wetell.de/media/filer_public/61/55/6155c65c-d01b-46ea-99e1-e424cf166aa1/pib_superfunk_bf_2026-09.pdf)
-  * [PIB Megafon ab 12/2024](https://www.wetell.de/media/filer_public/21/74/2174ff25-cf6b-41ad-878a-d55d309aee65/pib_megafon_bf_2024-12.pdf)
-  * [PIB Überschall ab 12/2024](https://www.wetell.de/media/filer_public/f5/af/f5afcd93-7ac3-4277-9a3f-2c54032eee45/pib_ueberschall_bf_2024-12.pdf)
-  * [PIB Nanoflex ab 03/2026](https://www.wetell.de/media/filer_public/6b/4f/6b4fc8a7-99af-4a77-8c46-b1096c06f790/preisliste_nanoflex_bf_2026-03.pdf)
-  * [PIB Superflex ab 03/2026](https://www.wetell.de/media/filer_public/61/14/6114c36e-1ab8-4334-a911-5789b8e852e9/preisliste_superflex_bf_2026-03.pdf)
-  * [PIB Gigaflex ab 03/2026](https://www.wetell.de/media/filer_public/3e/45/3e45349d-813b-4ef3-8fc7-46b3eb05cef6/preisliste_gigaflex_bf_2026-03.pdf)
+[Preisliste Ultrakurz (PDF 167 kB)](https://www.wetell.de/web-assets/wetell/site//9d4274c05bb0188a4a7352e05c133794a979ec4b/preisliste_ultrakurz_2026.pdf)
 
-* #### Abtretungserklärung der Rufnummer ####
+[Preisliste Mikrofon (PDF 167 kB)](https://www.wetell.de/web-assets/wetell/site//8cdeb4065ce0e6729f978680f36fb1722e024428/preisliste_mikrofon_2026.pdf)
 
-  * [Privat zu Geschäftlich](https://www.wetell.de/media/filer_public/c9/a3/c9a3d117-cf55-4616-a638-1228b46bd23c/abtretungserklaerung_privat_zu_geschaeftlich_bf_2025-11.pdf)
-  * [Privat zu Privat](https://www.wetell.de/media/filer_public/c1/57/c157919a-0866-47c6-9130-d5cab0fb3b50/abtretungserklaerung_privat_zu_privat_bf_2025-11.pdf)
-  * [Geschäftlich zu Privat](https://www.wetell.de/media/filer_public/d8/f4/d8f4fbc9-78d5-4799-918a-1bbecf434b2f/abtretungserklaerung_geschaeftlich_zu_privat_bf_2025-11.pdf)
-  * [Geschäftlich zu Geschäftlich](https://www.wetell.de/media/filer_public/70/c5/70c557f2-beb2-47aa-b414-60f7d6a70ceb/abtretungserklaerung_geschaeftlich_zu_geschaeftlich_bf_2025-11.pdf)
+[Preisliste Mittelwelle (PDF 167 kB)](https://www.wetell.de/web-assets/wetell/site//e59414ad88dac9cb19a5ee1d8e1bc7ed0f4614da/preisliste_mittelwelle_2026.pdf)
 
-* #### Widerruf und Kündigungen ####
+[Preisliste Überschall (PDF 159 kB)](https://www.wetell.de/web-assets/wetell/site//5237181e3065cf5711064d176fd517229bc34508/preisliste_ueberschall_2026.pdf)
 
-  * [Widerrufsformular Mobilfunk](https://www.wetell.de/media/filer_public/01/fb/01fb96ca-d0de-42d4-8f83-c5dad648d370/wetell_05_widerrufsbelehrung_bf_2026-06.pdf)
-  * [Widerrufsformular Glasfaser](https://www.wetell.de/media/filer_public/6a/75/6a757553-4534-41a5-8597-53826711cf35/wetell_05_widerrufsbelehrung_glasfaser_bf_2026-10.pdf)
-  * [Kündigungsvorlage alter Anbieter](https://www.wetell.de/media/filer_public/1a/06/1a061960-737f-4ae3-8691-7bf92fe10c8e/kuendigungsvorlage.pdf)
-  * [Kündigungsvorlage WEtell](https://www.wetell.de/media/filer_public/a7/af/a7afa2a7-1848-46c5-b902-c501fa94bed0/kuendigungsvorlage_wetell_bf.pdf)
+[Preisliste GigaMobil Unlimited (PDF 165 kB)](https://www.wetell.de/web-assets/wetell/site//20c50b57c5cc500cf26dda67e65aed6ae67fd052/preisliste_gigamobil_unlimited-2026.pdf)
 
-* #### Sonstiges ####
+[Preisliste Sonderrufnummern (PDF 103 kB)](https://www.wetell.de/web-assets/wetell/site//325711e5b547155a8d6962069929e3bcfd7e5368/preisliste_sonderrrufnummern.pdf)
 
-  * [Anleitung SIM Karte](https://www.wetell.de/media/filer_public/fd/dc/fddc9482-f4b9-410c-9353-d728e1ba009f/anleitung_sim-karte.pdf)
-  * [SEPA Lastschriftmandat Formular](https://www.wetell.de/media/filer_public/47/52/4752e3f7-6cba-4a56-bb8a-2d431eeb46db/formular_sepa-lastschriftmandat_wetell_bf_2026-07.pdf)
-  * [Vertragsübertragung Formular](https://www.wetell.de/media/filer_public/40/40/404007a9-eef8-4953-843e-c99c7f83926f/vertragsuebertragung_bf_2026-03.pdf)
-  * [Vermögensanlagen-Informationsblatt\_(VIB3)](https://www.wetell.de/media/filer_public/72/48/72487ba5-b363-44c9-a190-c8b144922faf/vib_wetell_3.pdf)
-  * [Vollmacht Ansprechpartner\*innen](https://www.wetell.de/media/filer_public/6f/2b/6f2bb321-7d75-4583-be70-737b6d0c6048/vollmacht_geschaeftlich_bf_2025-11.pdf)
+[Preisliste Premium-SMS (PDF 116 kB)](https://www.wetell.de/web-assets/wetell/site//b1af2d47d503622ce2799f2f0b9f255e9515fe22/preisliste_premiumsms.pdf)
 
-* #### Social Media ####
+[Preisliste Premium-Voice (PDF 185 kB)](https://www.wetell.de/web-assets/wetell/site//c341045167cb3ae6f8e8e40773367d3a04f4b75d/preisliste_premiumvoice.pdf)
 
-  * [Meta Datenschutzrichtlinie](https://www.wetell.de/media/filer_public/6d/a6/6da6f087-421f-440c-98c1-afa9c548da98/2025-05-21-meta-datenschutzhinweis.pdf)
-  * [Nettiquette](https://www.wetell.de/media/filer_public/67/62/6762f5a2-cb0e-4723-a2b5-e81e1e3a4726/community_nettiquette.pdf)
+[Preisliste Roaming (PDF 806 kB)](https://www.wetell.de/web-assets/wetell/site//0e5b89aade3c82797065a10a392d584467cdafe9/preisliste_roaming_2026.pdf)
 
-* #### Logo und Labels ####
+#### PRODUKTINFORMATIONSBLÄTTER ####
 
-  * [Logo Transparent - 600px](https://www.wetell.de/media/filer_public/dd/8f/dd8fcdc5-08b8-4860-a90b-8048dd085009/wetell_logo_23_600px_3c.png)
-  * [Logo Weiß - 1200px](https://www.wetell.de/media/filer_public/e8/f6/e8f67ff6-d638-49f7-9815-61738f5a8901/wetell_logo_23_1200px_3c.jpg)
-  * [Label Ich funke mit - 3500px](https://www.wetell.de/media/filer_public/3d/3d/3d3da47b-9860-41c1-9ef3-b880060ebd63/2023_wetell_logo-label_ifm_3c_3500px.png)
-  * [Label Wir funken mit - 3500px](https://www.wetell.de/media/filer_public/be/af/beaf03de-8919-4046-951f-f2b2e19829cc/2023_wetell_logo-label_wfm_3c_3500px.png)
-  * [E-Mail Signatur - Wir funken mit](https://www.wetell.de/media/filer_public/b5/e7/b5e7cb44-163c-4c5a-87a2-f3ed27f9d146/signatur_wirfunkenmitwetell.png)
-  * [E-Mail Signatur - Ich funke mit](https://www.wetell.de/media/filer_public/59/ea/59ea7c4b-aa2b-4b98-854c-2386223e3870/signatur_ichfunkemitwetell.png)
+[PIB Nanofunk (PDF 78 kB)](https://www.wetell.de/web-assets/wetell/site//f1c4b59bf9cbd85adac9f6a8205e906397be1225/pib_nanofunk_026.pdf)
 
-* #### Jahresabschluss ####
+[PIB Ultrakurz (PDF 77 kB)](https://www.wetell.de/web-assets/wetell/site//4eb05cd9bf8e1565b4103e6b95381f307bdbe375/pib_ultrakurz_2026.pdf)
 
-  * [Jahresabschluss 2025](https://www.wetell.de/media/filer_public/69/9e/699ed3f9-9fa3-4c78-9d4b-1fee5d652785/jahresabschluss-wetell-2025.pdf)
-  * [Jahresabschluss 2024](https://www.wetell.de/media/filer_public/82/9d/829d2388-bef1-4879-a4cc-20fbac19c5a0/jahresabschluss-2024.pdf)
-  * [Jahresabschluss 2023](https://www.wetell.de/media/filer_public/cb/69/cb694ccb-b7c9-48da-aa53-3efd072222c5/wetell-jahresabschluss-2023.pdf)
-  * [Jahresabschluss 2022](https://www.wetell.de/media/filer_public/7f/19/7f19ec82-9927-43ec-8ccd-6650da5858c4/jahresabschluss-wetell-2022.pdf)
-  * [Jahresabschluss 2021](https://www.wetell.de/media/filer_public/b4/c3/b4c39a0a-7561-4ddd-b76a-6b05563a3edc/jahresabschluss-wetell-2021.pdf)
-  * [Jahresabschluss 2020](https://www.wetell.de/media/filer_public/57/7e/577ecfe8-8211-4198-89e7-7239cb65611a/jahresabschluss-wetell-2020.pdf)
-  * [Jahresabschluss 2019](https://www.wetell.de/media/filer_public/f5/9e/f59e4983-7b55-4020-82a7-0dee64952698/jahresabschluss-wetell-2019.pdf)
+[PIB Mikrofon (PDF 77 kB)](https://www.wetell.de/web-assets/wetell/site//15d22eba95980332dd80c2ee844716d2b202e664/PIB_Mikrofon_2026.pdf)
 
-* #### GWÖ-Bericht ####
+[PIB Mittelwelle (PDF 77 kB)](https://www.wetell.de/web-assets/wetell/site//2344e79bb7a5e0db8f0bed6a82c372ff738365d9/PIB_Mittelwelle_2026.pdf)
 
-  * [GWÖ - Bilanz](https://www.wetell.de/media/filer_public/e2/60/e2600d91-33bc-4c6a-8a76-1691f75d12a8/wetell_gwo-bilanz_2025.pdf)
+[PIB Überschall (PDF 78 kB)](https://www.wetell.de/web-assets/wetell/site//702f99dfacd5db8ea8151eb00338822718d1d09a/pib_ueberschall_2026.pdf)
 
-* #### Glasfaser Freiburg ####
+#### PRODUKTINFORMATIONSBLÄTTER - ARCHIV ####
 
-  * [Preisliste Glasfaser](https://www.wetell.de/media/filer_public/8b/88/8b88b34a-aa35-43c8-b329-6f79a5857a90/preisliste_glasfaser_2026-10.pdf)
-  * [Produktinformationsblatt Glasfaser 150](https://www.wetell.de/media/filer_public/d1/49/d149d62c-caf7-44ea-8994-7fecfa2add4b/pib_glasfaser_150_bf_2026-10.pdf)
-  * [Produktinformationsblatt Glasfaser 300](https://www.wetell.de/media/filer_public/34/d6/34d62ed5-608c-4dda-b4c5-518312fe1f96/pib_glasfaser_300_bf_2026-10.pdf)
-  * [Produktinformationsblatt Glasfaser 600](https://www.wetell.de/media/filer_public/e1/4f/e14ffe15-38ac-48c4-addc-3904d61181d9/pib_glasfaser_600_bf_2026-10.pdf)
-  * [Produktinformationsblatt Glasfaser 1000](https://www.wetell.de/media/filer_public/da/01/da01ea5f-29c8-4c1d-bf9f-640abb8330c3/pib_glasfaser_1000_bf_2026-10.pdf)
-  * [Glasfaser AGB](https://www.wetell.de/media/filer_public/24/75/247540aa-9fa2-4206-98c2-ad3317a8c384/wetell_agb_lb_glasfaser_bf_2026-10.pdf)
+[PIB Ultrakurz ab 12/2024 (PDF 77 kB)](https://www.wetell.de/web-assets/wetell/site//4022e719552dfd8dc570564912915411db62e248/pib_ultrakurz_2024.pdf)
+
+[PIB Mikrofon ab 12/2024 (PDF 77 kB)](https://www.wetell.de/web-assets/wetell/site//bda90c8b3c244e35959ea19691f225ac557854c1/pib_mikrofon_2024.pdf)
+
+[PIB Mittelwelle ab 12/2024 (PDF 77 kB)](https://www.wetell.de/web-assets/wetell/site//d20742cb0f1cc4c3ea7f3034a4a2cb463130400c/pib_mittelwelle_2024.pdf)
+
+[PIB Superfunk ab 09/2026 (PDF 69 kB)](https://www.wetell.de/web-assets/wetell/site//60ebfe59a179309299cba644f2e35f1c690cfcec/pib_superfunk.pdf)
+
+[PIB Megafon ab 12/2024 (PDF 77 kB)](https://www.wetell.de/web-assets/wetell/site//e06163608e99d9b21de647c2c70faa04e7bfdb6e/pib_megafon_2024.pdf)
+
+[PIB Überschall ab 12/2024 (PDF 78 kB)](https://www.wetell.de/web-assets/wetell/site//2b5dc30c571791482035dba06e9419c1bac7dc81/pib_ueberschall_2024.pdf)
+
+[PIB Nanoflex ab 03/2026 (PDF 173 kB)](https://www.wetell.de/web-assets/wetell/site//5efa7a99e02f751b496cc4125d4c009b23b9e926/pib_nanoflex_2026.pdf)
+
+[PIB Superflex ab 03/2026 (PDF 173 kB)](https://www.wetell.de/web-assets/wetell/site//fc639aa6c513358dfebd06f47856f0e61ec835e7/pib_superflex_2026.pdf)
+
+[PIB Gigaflex ab 03/2026 (PDF 173 kB)](https://www.wetell.de/web-assets/wetell/site//92be194404f20eaccb6812f736c604ebeb8937b7/pib_gigaflex_2026.pdf)
+
+#### ABTRETUNGSERKLÄRUNG DER RUFNUMMER ####
+
+[Privat zu Privat (PDF 63 kB)](https://www.wetell.de/web-assets/wetell/site//7aff7112e6a01ea187508967c815504cdf05cf10/abtretungserklaerung_privat_zu_privat.pdf)
+
+[Privat zu Geschäftlich (PDF 59 kB)](https://www.wetell.de/web-assets/wetell/site//b976ac8299d4b5f9c791de3d08e333af97d6fa1a/abtretungserklaerung_privat_zu_geschaeftlich.pdf)
+
+[Geschäftlich zu Geschäftlich (PDF 61 kB)](https://www.wetell.de/web-assets/wetell/site//07631e9110a3bfad041ae439d7065a3b5ee320f9/abtretungserklaerung_geschaeftlich_zu_geschaeftlich.pdf)
+
+[Geschäftlich zu Privat (PDF 72 kB)](https://www.wetell.de/web-assets/wetell/site//0cd61c06b5b6c0643b916adbc4763a15cadfe02a/abtretungserklaerung_geschaeftlich_zu_privat.pdf)
+
+#### WIDERRUF UND KÜNDIGUNG ####
+
+[Widerrufsformular Mobilfunk (PDF 127 kB)](https://www.wetell.de/web-assets/wetell/site//9374ebfa79eedb29ddded5840e0da03f54e9ea20/wetell__widerrufsbelehrung_2026.pdf)
+
+[Widerrufsformular Glasfaser (PDF 162 kB)](https://www.wetell.de/web-assets/wetell/site//5dc08bffb670e7358c610c6df8bee709d25282f9/wetell_widerrufsbelehrung_glasfaser_2026.pdf)
+
+[Kündigungsvorlage alter Anbieter (PDF 40 kB)](https://www.wetell.de/web-assets/wetell/site//5aa7421729aaf7094a4fdf06d93d0b9baaed7127/kuendigungsvorlage_alter_anbieter.pdf)
+
+[Kündigungsvorlage WEtell (PDF 73 kB)](https://www.wetell.de/web-assets/wetell/site//a803e145bd70c8a8f0ff9dbf380f9b784b2575ee/kuendigungsvorlage_wetell.pdf)
+
+#### SONSTIGE SERVICEDOKUMENTE ####
+
+[Anleitung SIM Karte (PDF 60 kB)](https://www.wetell.de/web-assets/wetell/site//60f648bbe5051b932f77779ac71d3712e20878b0/anleitung_sim-karte.pdf)
+
+[SEPA Lastschriftmandat Formular (PDF 92 kB)](https://www.wetell.de/web-assets/wetell/site//f7daba414e42b5d3593902574414f3ba3498fe44/formular_sepa-lastschriftmandat_wetell.pdf)
+
+[Vertragsübertragung Formular (PDF 77 kB)](https://www.wetell.de/web-assets/wetell/site//63d42e09b6ef92476761f3a554ebfefa5a5b7bd2/vertragsuebertragung.pdf)
+
+[Vermögensanlagen-Informationsblatt (124 kB)](https://www.wetell.de/web-assets/wetell/site//7d4147c4d99c44e97f47b8544d5767060244a102/vermoegensanlage_vib_wetell.pdf)
+
+[Vollmacht Ansprechpartner\*innen Business (PDF 85 kB)](https://www.wetell.de/web-assets/wetell/site//08fb65990f9186abab0bd6542c38e89fbd803117/vollmacht_geschaeftlich.pdf)
+
+#### SOCIAL MEDIA ####
+
+[Meta Datenschutzrichtlinie (PDF 361 kB)](https://www.wetell.de/web-assets/wetell/site//5d828ad92e6b8e7e6645c4d7fd010c9fe7bc5edf/meta-datenschutzhinweis.pdf)
+
+[Nettiquette (PDF 196 kB)](https://www.wetell.de/web-assets/wetell/site//df9bfd8a851efb1dda213c9418ff81ef24a3dc64/wetell_community_nettiquette.pdf)
+
+#### LOGOS UND LABELS ####
+
+[Logo Transparent - 600px (png 24 kB)](https://www.wetell.de/web-assets/wetell/site//fe1a0490cff045a7f224eb640f1e4f17d0c80cfe/wetell_logo_600px.png)
+
+[Logo Weiß - 1200px (png 90 kB)](https://www.wetell.de/web-assets/wetell/site//24a68c8282924db306f1bbd26defc3436d217638/wetell_logo_1200px.jpg)
+
+[Label Ich funke mit - 3500px (png 221 kB)](https://www.wetell.de/web-assets/wetell/site//8897af1cc6938819f637e15c1380aba1ba7a56de/wetell_logo_ich_funke.png)
+
+[Label Wir funken mit - 3500px (png 231 kB)](https://www.wetell.de/web-assets/wetell/site//669c4d818b36249212fae2b36950fbbfc1ef9c86/wetell_logo_wir_funken.png)
+
+[E-Mail Signatur - Wir funken mit (png 7 kB)](https://www.wetell.de/web-assets/wetell/site//5102a53c45be917bf0a2d046b6dd05312d951bf7/wetell_signatur_wirfunkenmitwetell.png)
+
+[E-Mail Signatur - Ich funke mit (png 9 kB)](https://www.wetell.de/web-assets/wetell/site//1e5fee99a2d5db3499bfbd2d3383abd2583cd14a/wetell_signatur_ichfunkemitwetell.png)
+
+#### JAHRESABSCHLÜSSE ####
+
+[Jahresabschluss 2025 (PDF 516 kB)](https://www.wetell.de/web-assets/wetell/site//7832da48fb4517a74d4013fcc3730510a9912665/jahresabschluss-wetell-2025.pdf)
+
+[Jahresabschluss 2024 (PDF 357 kB)](https://www.wetell.de/web-assets/wetell/site//f9286410e78d8a0658969f15e5ab0695021d8e4c/jahresabschluss-wetell-2024.pdf)
+
+[Jahresabschluss 2023 (PDF 494 kB)](https://www.wetell.de/web-assets/wetell/site//37354be662f9ec58ef2c6f12f8d3053eff9bd12b/wetell-jahresabschluss-2023.pdf)
+
+[Jahresabschluss 2022 (PDF 602 kB)](https://www.wetell.de/web-assets/wetell/site//e89d759bfd5bebb4c59ff9c37a333ca0a8096a0e/jahresabschluss-wetell-2022.pdf)
+
+[Jahresabschluss 2021 (PDF 777 kB)](https://www.wetell.de/web-assets/wetell/site//e0e74613b6b9f819d0d500ac58423ea2b229e73b/jahresabschluss-wetell-2021.pdf)
+
+[Jahresabschluss 2020 (PDF 357 kB)](https://www.wetell.de/web-assets/wetell/site//97b99fc6b8d8edfd741bb29c1482c5926247b53b/jahresabschluss-wetell-2020.pdf)
+
+[Jahresabschluss 2019 (PDF 341 kB)](https://www.wetell.de/web-assets/wetell/site//71fcb7d3f90944a7610f962e3ffcbabc9babee83/jahresabschluss-wetell-2019.pdf)
+
+#### GWÖ-BERICHT ####
+
+[GWÖ-Bilanz (PDF 11 MB)](https://www.wetell.de/web-assets/wetell/site//64d037083cca68d9368c55322a07f6184dfa467a/wetell_gwoe-bilanz_2025.pdf)
+
+[GWÖ-Zertifikat (PDF 254 kB)](https://www.wetell.de/web-assets/wetell/site//3f91508144a1769b172d720d008fd3f1cc85504b/2026-wetell-zertifikat-gwoe.pdf)
+
+#### GLASFASER FREIBURG ####
+
+[Glasfaser AGB (PDF 957 kB)](https://www.wetell.de/web-assets/wetell/site//250a3700a744913e2d0576bbf2974bc214676b7b/WEtell_AGB_LB_Glasfaser_2026.pdf)
+
+[Preisliste Glasfaser (PDF 161 kB)](https://www.wetell.de/web-assets/wetell/site//550fbd050615a6b7a73b542d15617d8dc294baff/Wetell_Preisliste_Glasfaser_2026.pdf)
+
+[Produktinformationsblatt Glasfaser 150 (PDF 89 kB)](https://www.wetell.de/web-assets/wetell/site//c09e26eb898c52b9ab33ccc3b30fb99155e08a61/PIB_Glasfaser_150_2026.pdf)
+
+[Produktinformationsblatt Glasfaser 300 (PDF 89 kB)](https://www.wetell.de/web-assets/wetell/site//e9d374a755c3db61bc2f654add8a4a7bb171d9cb/PIB_Glasfaser_300_2026.pdf)
+
+[Produktinformationsblatt Glasfaser 600 (PDF 89 kB)](https://www.wetell.de/web-assets/wetell/site//fe91c70f0f993eb053ecba5eaa0c4e1b7d2329f8/PIB_Glasfaser_600_2026.pdf)
+
+[Produktinformationsblatt Glasfaser 1000 (PDF 90 kB)](https://www.wetell.de/web-assets/wetell/site//728c06a451f8dc50dec668ff8111bd7c3ff567af/PIB_Glasfaser_1000_026.pdf)

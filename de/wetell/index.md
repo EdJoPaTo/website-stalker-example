@@ -1,101 +1,74 @@
-WEtell Mobilfunk - WEtell
+WEtell - WEtell
+
+[für dich](https://www.wetell.de/)[für Business](https://www.wetell.de/fuer-business)
 
 [Login](https://mein.wetell.de/)
 
-* [für dich](https://www.wetell.de/)
-* [für Business](https://www.wetell.de/fuers-business/)
+[Zum Hauptinhalt springen](https://www.wetell.de/#mainContent)
 
-Menü [](https://www.wetell.de/)
+[](https://wetell.de/)MenüSuche
+
+[für dich](https://www.wetell.de/)[für Business](https://www.wetell.de/fuer-business)
 
 [Login](https://mein.wetell.de/)
 
-* [für dich](https://www.wetell.de/)
-* [für Business](https://www.wetell.de/fuers-business/)
+Menü schließen
 
-* [Home](https://www.wetell.de/)
-* Mobilfunk
+* [Mobilfunk](https://www.wetell.de/mobilfunk)
+  * [Optionen](https://www.wetell.de/mobilfunk/optionen)
+    * [Travel eSIM](https://www.wetell.de/mobilfunk/optionen/travel-esim)
+    * [Easy Travel](https://www.wetell.de/mobilfunk/optionen/easy-travel)
+    * [eSIM](https://www.wetell.de/mobilfunk/optionen/esim)
+    * [OneNumber](https://www.wetell.de/mobilfunk/optionen/onenumber)
+    * [Gruppenfunk](https://www.wetell.de/mobilfunk/optionen/gruppenfunk)
+    * [FAIRstärker](https://www.wetell.de/mobilfunk/optionen/fairstaerker)
 
-  Mobilfunk
-  * [Mobilfunk](https://www.wetell.de/mobilfunk/)
-  * [Optionen](https://www.wetell.de/mobilfunk/optionen/)
-    * [Travel eSIM](https://www.wetell.de/mobilfunk/optionen/travelesim/)
-    * [EasyTravel](https://www.wetell.de/mobilfunk/optionen/easytravel/)
-    * [eSIM](https://www.wetell.de/mobilfunk/optionen/esim/)
-    * [OneNumber](https://www.wetell.de/mobilfunk/optionen/onenumber/)
-    * [Gruppenfunk](https://www.wetell.de/mobilfunk/optionen/gruppenfunk/)
-    * [FAIRstärker](https://www.wetell.de/mobilfunk/optionen/fairstaerker/)
+  * [Tarif mit Handy](https://www.wetell.de/mobilfunk/tarif-mit-handy)
+  * [Auslandskonditionen](https://www.wetell.de/mobilfunk/auslandskonditionen)
+  * [Wechselservice](https://www.wetell.de/mobilfunk/wechselservice)
 
-  * [Tarif mit Handy](https://www.wetell.de/mobilfunk/tarif-mit-handy/)
-  * [Wechselservice](https://www.wetell.de/mobilfunk/wechselservice/)
-  * [Auslandskonditionen](https://www.wetell.de/mobilfunk/auslandskonditionen/)
+* [Warum WEtell?](https://www.wetell.de/warum-wetell)
+  * [Wirtschaft aufmischen](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen)
+    * [Sinn statt Profit](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen#sinn_statt_profit)
+    * [Selbstbestimmt](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen#selbstbestimmt)
+    * [Lobby in Gut](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen#lobby_in_gut)
 
-* Warum WEtell
+  * [Mobilfunk neu denken](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken)
+    * [Aktiv fürs Klima](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken#aktiv_fuers_klima)
+    * [Fairness Für Alle](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken#fairness_fuer_alle)
+    * [Service auf Augenhöhe](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken#service_auf_augenhoehe)
 
-  Warum WEtell
-  * [Warum WEtell?](https://www.wetell.de/warum-wetell/)
-  * [Wirtschaft aufmischen](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen/)
-    * [Selbstbestimmt](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen/#selbstbestimmt)
-    * [Lobby in gut](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen/#lobby_in_gut)
-    * [Sinn statt Profit](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen/#sinn_statt_profit)
+  * [Transparente Finanzen](https://www.wetell.de/warum-wetell/transparente-finanzen)
 
-  * [Mobilfunk neu denken](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/)
-    * [Aktiv fürs Klima](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/#aktiv_fuers_klima)
-    * [Fairness für alle](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/#fairness_fuer_alle)
-    * [Service auf Augenhöhe](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/#liebevoller_service)
+* [Service](https://www.wetell.de/service)
+  * [FAQ](https://www.wetell.de/service/faq)
+  * [App](https://www.wetell.de/service/app)
+  * [Downloads](https://www.wetell.de/service/downloads)
+  * [Kontakt](https://www.wetell.de/service/kontakt)
 
-  * [Transparente Finanzen](https://www.wetell.de/warum-wetell/einbilck-unternehmenszahlen-preistransparenz/)
-
-* Service
-
-  Service
-  * [Service](https://www.wetell.de/service/)
-  * [Kontakt](https://www.wetell.de/service/kontakt/)
-  * [FAQ](https://www.wetell.de/service/faq/)
-  * [App](https://www.wetell.de/service/app/)
-  * [Downloads](https://www.wetell.de/service/downloads/)
-
-* Community
-
-  Community
-  * [Community](https://www.wetell.de/community/)
-  * [youtell - Freund\*innen werben](https://www.wetell.de/community/youtell/)
-  * [Newsblog](https://www.wetell.de/community/newsblog/)
-  * [Medienbeiträge & Podcasts](https://www.wetell.de/community/medienbeitraege-podcasts/)
-  * [Whitepapers](https://www.wetell.de/community/whitepapers/)
-  * [Spotlight](https://www.wetell.de/community/spotlight/)
-  * [Team](https://www.wetell.de/community/team/)
-  * [Funklabor](https://www.wetell.de/community/funklabor/)
+* [Community](https://www.wetell.de/community)
+  * [Adventskalender](https://adventskalender.wetell.de/)
+  * [youtell](https://www.wetell.de/community/youtell)
+  * [Newsblog](https://www.wetell.de/community/newsblog)
+  * [Medienbeiträge & Podcasts](https://www.wetell.de/community/medienbeitraege-podcasts)
+  * [Whitepapers](https://www.wetell.de/community/whitepapers)
+  * [Spotlight](https://www.wetell.de/community/spotlight)
+  * [Team](https://www.wetell.de/community/team)
+  * [Funklabor](https://www.wetell.de/community/funklabor)
+  * [Jobs](https://www.wetell.de/community/jobs)
   * [Funksachen](https://funksachen.wetell.de/)
-  * [Jobs](https://www.wetell.de/community/jobs/)
 
-* Fürs Business
+* [Rechtliches](https://www.wetell.de/rechtliches)
+  * [Datenschutzerklärung](https://www.wetell.de/rechtliches/datenschutzerklaerung)
+  * [Impressum](https://www.wetell.de/rechtliches/impressum)
+  * [AGB](https://www.wetell.de/rechtliches/agb)
+  * [Kündigung](https://www.wetell.de/rechtliches/kuendigung)
+  * [Widerruf](https://www.wetell.de/rechtliches/widerruf)
+  * [Presse](https://www.wetell.de/rechtliches/presse)
+  * [Barrierefreiheit](https://www.wetell.de/rechtliches/barrierefreiheit)
+  * [Leichte Sprache](https://www.wetell.de/rechtliches/leichte-sprache)
 
-  Fürs Business
-  * [Fürs Business](https://www.wetell.de/fuers-business/businesstarife/)
-  * [SmartTech](https://www.wetell.de/fuers-business/businesstarife/smarttech/)
-  * [Optionen](https://www.wetell.de/fuers-business/businesstarife/optionen/)
-    * [OneNumber](https://www.wetell.de/fuers-business/businesstarife/optionen/onenumber/)
-    * [eSIM](https://www.wetell.de/mobilfunk/optionen/esim/)
-    * [Travel eSIM](https://www.wetell.de/mobilfunk/optionen/travelesim/)
-    * [EasyTravel](https://www.wetell.de/fuers-business/businesstarife/optionen/easytravel/)
-    * [FAIRstärker](https://www.wetell.de/fuers-business/businesstarife/optionen/fairstarker/)
-
-  * [Wechselservice](https://www.wetell.de/fuers-business/businesstarife/wechselservice/)
-  * [Tarif mit Handy](https://www.wetell.de/fuers-business/businesstarife/tarif-mit-handy/)
-  * [Auslandskonditionen](https://www.wetell.de/fuers-business/businesstarife/auslandskonditionen/)
-
-* Rechtliches
-
-  Rechtliches
-  * [Datenschutzerklärung](https://www.wetell.de/datenschutzerklaerung/)
-  * [Impressum](https://www.wetell.de/impressum/)
-  * [AGB](https://www.wetell.de/agb/#agb)
-  * [Kündigung](https://www.wetell.de/kuendigung/)
-  * [Presse](https://www.wetell.de/presse/)
-
-* Mein WEtell
-
-  Mein WEtell
+* [Mein.WEtell](https://mein.wetell.de/anmelden)
   * [Login](https://mein.wetell.de/)
 
 * [](https://www.instagram.com/wetell.mobilfunk/)
@@ -103,390 +76,588 @@ Menü [](https://www.wetell.de/)
 * [](https://www.linkedin.com/company/wetell/)
 * [](https://digitalcourage.social/@wetell)
 
-Bock auf News?
-----------
+[Leichte Sprache](https://www.wetell.de/rechtliches/leichte-sprache)
 
-Ich möchte den monatlichen WEtell Newsletter erhalten und akzeptiere die [Datenschutzerklärung zur Newsletteranmeldung](https://www.wetell.de/datenschutzerklaerung/#agb_newsletter).
+Menü schließen
 
-* [Barrierefreiheit](https://www.wetell.de/sonstiges/barrierefreiheit/)
-* [Leichte Sprache](https://www.wetell.de/leichte-sprache/)
-* Privatsphären-Einstellungen
+[Login](https://mein.wetell.de/)
 
-[info@wetell.de](mailto:info@wetell.de)
+* [Mobilfunk](https://www.wetell.de/mobilfunk)Untermenü öffnen
 
-Wie können wir Dir helfen?
+  Zurück zum Hauptmenü
 
-Hallo!
-----------
+  [Mobilfunk](https://www.wetell.de/mobilfunk)
 
-Wie können wir Dir helfen?
+  * [Optionen](https://www.wetell.de/mobilfunk/optionen)Untermenü öffnen
 
-Telefonisch – unter der
+    Zurück zum Hauptmenü
 
-[0761-76999848](tel:+4976176999848)
+    [Optionen](https://www.wetell.de/mobilfunk/optionen)
 
-(Mo-Fr, 8-18 Uhr)
+    * [Travel eSIM](https://www.wetell.de/mobilfunk/optionen/travel-esim)
+    * [Easy Travel](https://www.wetell.de/mobilfunk/optionen/easy-travel)
+    * [eSIM](https://www.wetell.de/mobilfunk/optionen/esim)
+    * [OneNumber](https://www.wetell.de/mobilfunk/optionen/onenumber)
+    * [Gruppenfunk](https://www.wetell.de/mobilfunk/optionen/gruppenfunk)
+    * [FAIRstärker](https://www.wetell.de/mobilfunk/optionen/fairstaerker)
 
-* [Wechselservice Dein Wechsel zu uns leicht gemacht.](https://www.wetell.de/mobilfunk/wechselservice)
-* [Häufig gestellte Fragen](https://www.wetell.de/service/faq)
-* [Schreib uns eine E-Mail](mailto:service@wetell.de)
+  * [Tarif mit Handy](https://www.wetell.de/mobilfunk/tarif-mit-handy)
 
-Stelle hier deine Fragen zu WEtell – z. B. zu Tarifen, Wechsel oder Service-Themen.
+  * [Auslandskonditionen](https://www.wetell.de/mobilfunk/auslandskonditionen)
 
-Die Antworten basieren auf unseren FAQs und werden mit Hilfe von KI erzeugt. Sie können im Einzelfall unvollständig oder ungenau sein.
+  * [Wechselservice](https://www.wetell.de/mobilfunk/wechselservice)
 
-Bitte gib keine persönlichen oder sensiblen Daten ein.
+* [Warum WEtell?](https://www.wetell.de/warum-wetell)Untermenü öffnen
 
-Übrigens: Während unserer Öffnungszeiten (Mo–Fr, 8:00–18:00 Uhr) erreichst du unser Service-Team telefonisch unter 0761 / 76 999 848 – für persönliche Beratung durch echte Menschen.
+  Zurück zum Hauptmenü
 
-Chat zurücksetzen
+  [Warum WEtell?](https://www.wetell.de/warum-wetell)
 
-###### Haben dir diese Antworten geholfen? ######
+  * [Wirtschaft aufmischen](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen)Untermenü öffnen
 
-Frag unseren FAQ-Bot:
+    Zurück zum Hauptmenü
 
-Unser FAQ-Bot nutzt KI ([mehr Details zur Funktion und unsere Gedanken zur Nutzung von KI](https://www.wetell.de/community/newsblog/ki-bei-wetell/)). Informationen zur Nutzung deiner Daten findest du in unserer [Datenschutzerklärung](https://www.wetell.de/datenschutzerklaerung#ki-faq-bot).
+    [Wirtschaft aufmischen](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen)
 
-Mobilfunk von Menschen für Menschen.
+    * [Sinn statt Profit](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen#sinn_statt_profit)
+    * [Selbstbestimmt](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen#selbstbestimmt)
+    * [Lobby in Gut](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen#lobby_in_gut)
 
-Gemeinsam was verändern?
-Jetzt mit deinem Mobilfunk.
+  * [Mobilfunk neu denken](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken)Untermenü öffnen
 
-Für dich, fürs Klima, für alle!
+    Zurück zum Hauptmenü
 
-* Unsere Tarife
+    [Mobilfunk neu denken](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken)
 
-* 2GB
-* 5GB
-* 15GB
-* 35GB
-* ∞GB
+    * [Aktiv fürs Klima](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken#aktiv_fuers_klima)
+    * [Fairness Für Alle](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken#fairness_fuer_alle)
+    * [Service auf Augenhöhe](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken#service_auf_augenhoehe)
 
-Nanofunk
-----------
+  * [Transparente Finanzen](https://www.wetell.de/warum-wetell/transparente-finanzen)
 
-**Angebot!?**
-Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [FAQ](https://www.wetell.de/service/faq/).
+* [Service](https://www.wetell.de/service)Untermenü öffnen
 
-**Mobilfunkinfos**
+  Zurück zum Hauptmenü
 
-* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
-* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
-* 2 GB Inklusiv-Datenvolumen mit max. 50 Mbit/s Downloadgeschwindigkeit, anschließend max. 64 kbit/s
-* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/filer/canonical/1789369235/1834/).
+  [Service](https://www.wetell.de/service)
 
-**Tarifwechsel**
-Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
+  * [FAQ](https://www.wetell.de/service/faq)
 
-Nanofunk
-----------
+  * [App](https://www.wetell.de/service/app)
 
-2 GB
+  * [Downloads](https://www.wetell.de/service/downloads)
 
-* Daten 5G
-* Allnet Flat (Telefonie/SMS)
-* Monatlich kündbar
+  * [Kontakt](https://www.wetell.de/service/kontakt)
 
-* [Preisliste](https://www.wetell.de/filer/canonical/1789369235/1834/)
-* [Produktinformationsblatt](https://www.wetell.de/filer/canonical/1789369286/1836/)
+* [Community](https://www.wetell.de/community)Untermenü öffnen
 
-12€ /Monat
+  Zurück zum Hauptmenü
 
-[Jetzt bestellen](https://www.wetell.de/shop/privat/nanofunk)
+  [Community](https://www.wetell.de/community)
 
-Ultrakurz
-----------
+  * [Adventskalender](https://adventskalender.wetell.de/)
 
-**Angebot!?**
-Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [FAQ](https://www.wetell.de/service/faq/).
+  * [youtell](https://www.wetell.de/community/youtell)
 
-**Mobilfunkinfos**
+  * [Newsblog](https://www.wetell.de/community/newsblog)
 
-* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
-* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
-* 5 GB Inklusiv-Datenvolumen mit max. 50 Mbit/s Downloadgeschwindigkeit, anschließend max. 64 kbit/s
-* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/filer/canonical/1732624908/540/).
+  * [Medienbeiträge & Podcasts](https://www.wetell.de/community/medienbeitraege-podcasts)
 
-**Tarifwechsel**
-Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
+  * [Whitepapers](https://www.wetell.de/community/whitepapers)
 
-Ultrakurz
-----------
+  * [Spotlight](https://www.wetell.de/community/spotlight)
 
-5 GB
+  * [Team](https://www.wetell.de/community/team)
 
-* Daten 5G
-* Allnet Flat (Telefonie/SMS)
-* Monatlich kündbar
+  * [Funklabor](https://www.wetell.de/community/funklabor)
 
-* [Preisliste](https://www.wetell.de/filer/canonical/1732624908/540/)
-* [Produktinformationsblatt](https://www.wetell.de/filer/canonical/1732624940/545/)
+  * [Jobs](https://www.wetell.de/community/jobs)
 
-15€ /Monat
+  * [Funksachen](https://funksachen.wetell.de/)
 
-[Jetzt bestellen](https://www.wetell.de/shop/privat/ultrakurz)
+* [Rechtliches](https://www.wetell.de/rechtliches)Untermenü öffnen
 
-Mikrofon
-----------
+  Zurück zum Hauptmenü
 
-**Angebot!?**
-Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [FAQ](https://www.wetell.de/service/faq/).
+  [Rechtliches](https://www.wetell.de/rechtliches)
 
-**Mobilfunkinfos**
+  * [Datenschutzerklärung](https://www.wetell.de/rechtliches/datenschutzerklaerung)
 
-* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
-* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
-* 15 GB Inklusiv-Datenvolumen mit max. 50 Mbit/s Downloadgeschwindigkeit, anschließend max. 64 kbit/s
-* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/filer/canonical/1741780586/808/).
+  * [Impressum](https://www.wetell.de/rechtliches/impressum)
 
-**Tarifwechsel**
-Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
+  * [AGB](https://www.wetell.de/rechtliches/agb)
 
-Mikrofon
-----------
+  * [Kündigung](https://www.wetell.de/rechtliches/kuendigung)
 
-15 GB
+  * [Widerruf](https://www.wetell.de/rechtliches/widerruf)
 
-* Daten 5G
-* Allnet Flat (Telefonie/SMS)
-* Monatlich kündbar
+  * [Presse](https://www.wetell.de/rechtliches/presse)
 
-* [Preisliste](https://www.wetell.de/filer/canonical/1741780586/808/)
-* [Produktinformationsblatt](https://www.wetell.de/filer/canonical/1742375872/929/)
+  * [Barrierefreiheit](https://www.wetell.de/rechtliches/barrierefreiheit)
 
-17€ /Monat
+  * [Leichte Sprache](https://www.wetell.de/rechtliches/leichte-sprache)
 
-[Jetzt bestellen](https://www.wetell.de/shop/privat/mikrofon)
+* [Mein.WEtell](https://mein.wetell.de/anmelden)Untermenü öffnen
 
-Mittelwelle
-----------
+  Zurück zum Hauptmenü
 
-**Angebot!?**
-Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [FAQ](https://www.wetell.de/service/faq/).
+  [Mein.WEtell](https://mein.wetell.de/anmelden)
 
-**Mobilfunkinfos**
+  * [Login](https://mein.wetell.de/)
 
-* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
-* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
-* 35 GB Inklusiv-Datenvolumen mit max. 100 Mbit/s Downloadgeschwindigkeit, anschließend max. 64 kbit/s
-* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/filer/canonical/1732624908/532/).
-
-**Tarifwechsel**
-Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
-
-Mittelwelle
-----------
-
-35 GB
-
-* Daten 5G
-* Allnet Flat (Telefonie/SMS)
-* Monatlich kündbar
-
-* [Preisliste](https://www.wetell.de/filer/canonical/1732624908/532/)
-* [Produktinformationsblatt](https://www.wetell.de/filer/canonical/1732624940/543/)
-
-20€ /Monat
-
-[Jetzt bestellen](https://www.wetell.de/shop/privat/mittelwelle)
-
-Überschall
-----------
-
-**Angebot!?**
-Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [FAQ](https://www.wetell.de/service/faq/).
-
-**Mobilfunkinfos**
-
-* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
-* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
-* unlimited GB Inklusiv-Datenvolumen mit max. 100 Mbit/s Downloadgeschwindigkeit
-* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/filer/canonical/1732624908/539/).
-
-**Tarifwechsel**
-Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
-
-Überschall
-----------
-
-Unbegrenzt
-
-* Daten 5G
-* Allnet Flat (Telefonie/SMS)
-* Monatlich kündbar
-
-* [Preisliste](https://www.wetell.de/filer/canonical/1732624908/539/)
-* [Produktinformationsblatt](https://www.wetell.de/filer/canonical/1732624940/544/)
-
-40€ /Monat
-
-[Jetzt bestellen](https://www.wetell.de/shop/privat/ueberschall)
-
-Jeweils zzgl. 10 € einmalige Bereitstellungsgebühr& ggf. FAIRstärker Option: -1 € bis +5 € / Monat& ggf. FAIRstärker Option: -5 € bis +5 € / Monat& ggf. FAIRstärker Option: -5 € bis +5 € / Monat& ggf. FAIRstärker Option: -5 € bis +5 € / Monat& ggf. FAIRstärker Option: -5 € bis +5 € / Monat
-
-Wir leben unsere Werte - Jeden Tag.
-----------
-
-[Von Menschen für Menschen: ### Service für dich. ###](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/#liebevoller_service)
-
-[Unsere Zukunft gestalten: ### Aktiv fürs Klima. ###](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/)
-
-[Gemeinsam gestalten wir die Wirtschaft: ### Sinn statt Profit. ###](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen/#sinn_statt_profit)
-
-[Auf der Straße und in die Politik: ### Lobby in Gut. ###](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen/#lobby_in_gut)
-
-Über uns
-----------
-
-* Wer ist WEtell?
-
-  Hallo, wir sind WEtell!
-  Im schönen Freiburg ist unsere Zentrale, von der aus wir die Mobilfunkbranche nachhaltige aufmischen. Unser [motiviertes Team](https://www.wetell.de/community/team/) erstreckt sich inzwischen bis nach Bonn, das Münchener Umland und ins Frankenländle. Und egal ob remote oder vor Ort: Uns alle verbindet die Mission, den sozialen und ökologischen Wandel in der Wirtschaft voranzubringen.
-
-  Seit 2019 sind wir schon dabei und haben seither einige revolutionäre Aktionen umgesetzt: Die erste solidarische Tarifoption im deutschen Mobilfunk, der [FAIRstärker](https://www.wetell.de/mobilfunk/optionen/fairstaerker/), geht auf unsere Kappe. Wir haben [mehrfach Tarifverbesserungen](https://www.wetell.de/community/newsblog/tarifumzug/) automatisch an alle Bestandskund\*innen weitergegeben und haben uns getraut, einen Kündigungsservice einzuführen. Auch im Klimaaktivismus haben wir als Unternehmen Stellung bezogen. Und nicht zuletzt sind wir das einzige Mobilfunkunternehmen in [Verantwortungseigentum](https://www.wetell.de/community/newsblog/wetell-ist-purpose-unternehmen/).
-
-  Uns zeichnet also aus, dass wir mehr wollen: Mehr Klimaschutz, mehr Fairness, mehr Gemeinwohl, mehr Miteinander. Das leben wir im Team, mit unseren Kund\*innen und unseren Kooperationspartner\*innen.
-
-* Was macht euch besonders?
-
-  Wir arbeiten wertebasiert statt profitorientiert. Das bedeutet für dich:
-  Faire Tarifbedingungen, hilfreicher [Wechselservice](https://www.wetell.de/mobilfunk/wechselservice/), echter [Datenschutz](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/#fairness_fuer_alle) und einen wirklich tollen [Kund\*innenservice mit echten Menschen](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/#liebevoller_service), motivierter Lösungsfindung und viel Verständnis für die Tücken des Alltags.
-
-  Mit deinem Mobilfunktarif bei WEtell trägst du auch zum Klimaschutz bei. Das heißt, wir gleichen alle CO2-Emissionen aus, die durch deine Mobilfunknutzung entstehen. Zusätzlich unterstützt du mit deinem Tarif den Ausbau von Solar- und Wind-Energie. Details dazu und was wir alles bereits erreicht haben, erfährst du auf unserer [Infoseite zum Klimaschutz](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/#aktiv_fuers_klima).
-  Außerdem fließt ein Teil deiner Grundgebühr in unser Wertebudget, mit dem wir [Projekte](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen/#werteprojekte) rund um Klimaschutz, Digitale Selbstbestimmung, Soziale Teilhabe, Demokratiestärkung und Bildung finanzieren. Damit wollen wir an möglichst vielen Stellschrauben drehen, um unsere Gesellschaft fairer zu gestalten.
-
-  Wenn du genau wissen willst, wie sich deine Tarifkosten zusammensetzen, schau dir gerne unsere Preistransparenz an.
-
-* Passt WEtell zu mir?
-
-  Ok, das mit den Werten hat dich überzeugt - jetzt muss aber natürlich auch noch der Mobilfunk zu dir passen.
-  Dafür mal das Wichtigste im Überblick. Dein Mobilfunk bei WEtell:
-
-  * Funkt im Vodafone-Netz (D2)
-  * Ist ein monatlich kündbarer Vertrag
-  * Enthält immer eine Telefon- und SMS-Flat mit unterschiedlich hohem Datenvolumen
-  * Ist mit eSIM oder physischer SIM-Karte nutzbar
-  * Bietet dir mit dem Gruppenfunk einen Family & Friends-Tarif
-
-  Alle Details zu Tarifen und Optionen findest du auf unserer [Mobilfunk-Überssichtsseite](https://www.wetell.de/mobilfunk/).
-  Wenn du noch mehr wissen willst, schau dich gern auf unserer Website um oder melde dich bei unserem Service [per Mail](mailto:service@wetell.de) oder am [Telefon](tel:+4976176999848).
-
-*you*tell
-----------
-
-Freund\*innen werben & wirksam werden
-
-[Hol deine Leute zu WEtell und sichert euch tolle Prämien!](https://www.wetell.de/community/youtell/)
-
-Das sagen unsere Kund\*innen
-----------
-
-\*\*\*\*\*\*\* [Trustpilot](https://de.trustpilot.com/review/wetell.de): 4,6 Sterne \*\*\*\*\*\*\* Juhu! Die Community ist begeistert. Wenn du noch mehr Erfahrungen lesen willst, schau doch mal bei [Trustpilot](https://de.trustpilot.com/review/wetell.de)oder Google Rezenssionen vorbei.
-
-**Deine Meinung zählt!**
-Jeden Tag
-
-Hallo WEtell-Team!
-
-Das ist einfach so ein unglaublich guter Service. Vor allem auch Eure Kommunikation! 7 Mails innerhalb von zwei Monaten, die mich einfach auf dem Laufenden halten, wie der Stand ist!
-
-Ich finde Euch einfach toll.
-
-Dankbare Grüße
-
-**Moritz N.**
-27.07.26
-
-**Svenja**
-WEtell Kundin
-
-"Ihr seid so klasse und beweist echt wie einfach, und fair und menschlich es sein kann."
-
-**Carina W.**
-16.09.26
-
-**Jasper**
-WEtell Kunde
-
-Vernetzt, geprüft, ausgezeichnet
-----------
-
-[](https://audit.econgood.org/firmen-label/?qrfkey=2z9z2) [](https://www.bnw-bundesverband.de/) [](https://www.send-ev.de/netzwerk/regionalgruppen/baden-wuerttemberg/) [](https://unternehmen.nachhaltigkeitspreis.de/telekommunikation)
-
-Bock auf News?
-----------
-
-Ich möchte den monatlichen WEtell Newsletter erhalten und akzeptiere die [Datenschutzerklärung zur Newsletteranmeldung](https://www.wetell.de/datenschutzerklaerung/#agb_newsletter).
+[für Business](https://www.wetell.de/fuer-business)
 
 * [](https://www.instagram.com/wetell.mobilfunk/)
 * [](https://www.facebook.com/WEtell-156996021903053)
 * [](https://www.linkedin.com/company/wetell/)
 * [](https://digitalcourage.social/@wetell)
 
-* Mobilfunk
-  ----------
+[Leichte Sprache](https://www.wetell.de/rechtliches/leichte-sprache)
 
-* [Mobilfunk](https://www.wetell.de/mobilfunk/)
-* [Optionen](https://www.wetell.de/mobilfunk/optionen/)
-* [Tarif mit Handy](https://www.wetell.de/mobilfunk/tarif-mit-handy/)
-* [Wechselservice](https://www.wetell.de/mobilfunk/wechselservice/)
-* [Auslandskonditionen](https://www.wetell.de/mobilfunk/auslandskonditionen/)
+Suche schließen
 
-* Warum WEtell?
-  ----------
+SuchbegriffSuchen
 
-* [Warum WEtell?](https://www.wetell.de/warum-wetell/)
-* [Wirtschaft aufmischen](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen/)
-* [Mobilfunk neu denken](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/)
+Mobilfunk von Menschen für Menschen.
+==========
 
-* Service
-  ----------
+Für dich gemacht.
+Für die Umwelt gedacht.
+Für ein anderes Wirtschaften.
 
-* [Service](https://www.wetell.de/service/)
-* [Kontakt](https://www.wetell.de/service/kontakt/)
-* [FAQ](https://www.wetell.de/service/faq/)
-* [App](https://www.wetell.de/service/app/)
-* [Downloads](https://www.wetell.de/service/downloads/)
-* [Providerliste](https://www.wetell.de/service/providerliste/)
+[Zu den Tarifen](https://www.wetell.de/#tarife)
 
-* Community
-  ----------
+---
 
-* [Community](https://www.wetell.de/community/)
-* [youtell – Freund\*innen werben](https://www.wetell.de/community/youtell/)
-* [Newsblog](https://www.wetell.de/community/newsblog/)
-* [Whitepapers](https://www.wetell.de/community/whitepapers/)
-* [Spotlight](https://www.wetell.de/community/spotlight/)
-* [Team](https://www.wetell.de/community/team/)
-* [Jobs](https://www.wetell.de/community/jobs/)
-* [Affiliatepartner\*in werden](https://www.wetell.de/community/affiliatepartnerin-werden/)
-* [Funksachen](https://funksachen.wetell.de/)
+Wir leben unsere Werte - jeden Tag.
+----------
 
-* Fürs Business
-  ----------
+[Von Menschen für Menschen:Service für dich.](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/#service_auf_augenhoehe)
 
-* [Fürs Business](https://www.wetell.de/fuers-business/)
-* [Businesstarife](https://www.wetell.de/fuers-business/businesstarife/)
-* [SmartTech](https://www.wetell.de/fuers-business/businesstarife/smarttech/)
-* [Optionen](https://www.wetell.de/fuers-business/businesstarife/optionen/)
-* [Wechselservice](https://www.wetell.de/fuers-business/businesstarife/wechselservice/)
-* [Tarif mit Handy](https://www.wetell.de/fuers-business/businesstarife/tarif-mit-handy/)
-* [Auslandskonditionen](https://www.wetell.de/fuers-business/businesstarife/auslandskonditionen/)
+[Unsere Zukunft gestalten:Aktiv fürs Klima.](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken)
 
-* Rechtliches
-  ----------
+[Gemeinsam ändern wir die Wirtschaft:Sinn statt Profit.](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen)
 
-* [Datenschutzerklärung](https://www.wetell.de/datenschutzerklaerung/)
-* [Impressum](https://www.wetell.de/impressum/)
-* [AGB](https://www.wetell.de/agb/#agb)
-* [Kündigung](https://www.wetell.de/kuendigung/)
-* [Widerruf](https://www.wetell.de/widerruf/)
-* [Presse](https://www.wetell.de/presse/)
+[Auf der Straße und in der Politik:Lobby in Gut.](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen#lobby_in_gut)
 
-[info@wetell.de](mailto:info@wetell.de)
+---
 
-* [Barrierefreiheit](https://www.wetell.de/sonstiges/barrierefreiheit/)
-* [Leichte Sprache](https://www.wetell.de/leichte-sprache/)
-* Privatsphären-Einstellungen
+Welcher Tarif passt zu dir?
+----------
+
+**Fair, flexibel und ohne lange Bindung:** mit 5G im D-Netz, Allnet-Flat und monatlich kündbar.
+Und... na klar kannst du deine Rufnummer mitnehmen!
+
+Nanofunk
+----------
+
+Mehr Infos anzeigen
+
+2 GB
+
+12 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//0ad51610005942d2d81a3981af4daffa2522dece/preisliste_nanofunk_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//f1c4b59bf9cbd85adac9f6a8205e906397be1225/pib_nanofunk_026.pdf)
+
+[Jetzt Bestellen](https://www.wetell.de/shop)
+
+Mehr Infos anzeigen2 GB·12 € / Monat
+
+2 GB
+
+12 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//0ad51610005942d2d81a3981af4daffa2522dece/preisliste_nanofunk_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//f1c4b59bf9cbd85adac9f6a8205e906397be1225/pib_nanofunk_026.pdf)
+
+[Jetzt Bestellen](https://www.wetell.de/shop)
+
+Nanofunk
+----------
+
+**Angebot!?**
+Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [FAQ](https://www.wetell.de/service/faq).
+
+**Mobilfunkinfos**
+
+* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
+* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
+* 2 GB Inklusiv-Datenvolumen mit max. 50 Mbit/s Downloadgeschwindigkeit, anschließend max. 64 kbit/s
+* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/web-assets/wetell/site//0ad51610005942d2d81a3981af4daffa2522dece/preisliste_nanofunk_2026.pdf).
+
+**Tarifwechsel**
+Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
+
+Schließen
+
+Ultrakurz
+----------
+
+Mehr Infos anzeigen
+
+5 GB
+
+15 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//9d4274c05bb0188a4a7352e05c133794a979ec4b/preisliste_ultrakurz_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//4eb05cd9bf8e1565b4103e6b95381f307bdbe375/pib_ultrakurz_2026.pdf)
+
+[Jetzt Bestellen](https://www.wetell.de/shop)
+
+Mehr Infos anzeigen5 GB·15 € / Monat
+
+5 GB
+
+15 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//9d4274c05bb0188a4a7352e05c133794a979ec4b/preisliste_ultrakurz_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//4eb05cd9bf8e1565b4103e6b95381f307bdbe375/pib_ultrakurz_2026.pdf)
+
+[Jetzt Bestellen](https://www.wetell.de/shop)
+
+Ultrakurz
+----------
+
+**Angebot!?**
+Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [FAQ](https://www.wetell.de/service/faq).
+
+**Mobilfunkinfos**
+
+* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
+* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
+* 5 GB Inklusiv-Datenvolumen mit max. 50 Mbit/s Downloadgeschwindigkeit, anschließend max. 64 kbit/s
+* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/web-assets/wetell/site//9d4274c05bb0188a4a7352e05c133794a979ec4b/preisliste_ultrakurz_2026.pdf).
+
+**Tarifwechsel**
+Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
+
+Schließen
+
+Mikrofon
+----------
+
+Mehr Infos anzeigen
+
+15 GB
+
+17 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//8cdeb4065ce0e6729f978680f36fb1722e024428/preisliste_mikrofon_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//15d22eba95980332dd80c2ee844716d2b202e664/PIB_Mikrofon_2026.pdf)
+
+[Jetzt bestellen](https://www.wetell.de/shop)
+
+Mehr Infos anzeigen15 GB·17 € / Monat
+
+15 GB
+
+17 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//8cdeb4065ce0e6729f978680f36fb1722e024428/preisliste_mikrofon_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//15d22eba95980332dd80c2ee844716d2b202e664/PIB_Mikrofon_2026.pdf)
+
+[Jetzt bestellen](https://www.wetell.de/shop)
+
+Mikrofon
+----------
+
+**Angebot!?**
+Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [F](https://www.wetell.de/service/faq/)[A](https://www.wetell.de/service/faq)[Q](https://www.wetell.de/service/faq/).
+
+**Mobilfunkinfos**
+
+* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
+* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
+* 15 GB Inklusiv-Datenvolumen mit max. 50 Mbit/s Downloadgeschwindigkeit, anschließend max. 64 kbit/s
+* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/web-assets/wetell/site//8cdeb4065ce0e6729f978680f36fb1722e024428/preisliste_mikrofon_2026.pdf).
+
+**Tarifwechsel**
+Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
+
+Schließen
+
+Mittelwelle
+----------
+
+Mehr Infos anzeigen
+
+35 GB
+
+20 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//e59414ad88dac9cb19a5ee1d8e1bc7ed0f4614da/preisliste_mittelwelle_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//2344e79bb7a5e0db8f0bed6a82c372ff738365d9/PIB_Mittelwelle_2026.pdf)
+
+[Jetzt bestellen](https://www.wetell.de/shop)
+
+Mehr Infos anzeigen35 GB·20 € / Monat
+
+35 GB
+
+20 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//e59414ad88dac9cb19a5ee1d8e1bc7ed0f4614da/preisliste_mittelwelle_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//2344e79bb7a5e0db8f0bed6a82c372ff738365d9/PIB_Mittelwelle_2026.pdf)
+
+[Jetzt bestellen](https://www.wetell.de/shop)
+
+Mittelwelle
+----------
+
+**Angebot!?**
+Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [FAQ](https://www.wetell.de/service/faq).
+
+**Mobilfunkinfos**
+
+* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
+* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
+* 35 GB Inklusiv-Datenvolumen mit max. 100 Mbit/s Downloadgeschwindigkeit, anschließend max. 64 kbit/s
+* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/web-assets/wetell/site//c8269b42e27a236ef09669235e3bb36975614017/preisliste_mittelwelle.pdf).
+
+**Tarifwechsel**
+Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
+
+Schließen
+
+Überschall
+----------
+
+Mehr Infos anzeigen
+
+Unbegrenzt
+
+40 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//5237181e3065cf5711064d176fd517229bc34508/preisliste_ueberschall_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//702f99dfacd5db8ea8151eb00338822718d1d09a/pib_ueberschall_2026.pdf)
+
+[Jetzt bestellen](https://www.wetell.de/shop)
+
+Mehr Infos anzeigenUnbegrenzt·40 € / Monat
+
+Unbegrenzt
+
+40 € / Monat
+
+* [Preisliste](https://www.wetell.de/web-assets/wetell/site//5237181e3065cf5711064d176fd517229bc34508/preisliste_ueberschall_2026.pdf)
+* [Produktinformationsblatt](https://www.wetell.de/web-assets/wetell/site//702f99dfacd5db8ea8151eb00338822718d1d09a/pib_ueberschall_2026.pdf)
+
+[Jetzt bestellen](https://www.wetell.de/shop)
+
+Überschall
+----------
+
+**Angebot!?**
+Dieses Angebot gilt nur für Tarif-Bestellungen bis zum Ende des Monats. Wir behalten uns vor dieses Angebot zu verlängern, damit es auch für Bestellungen im nächsten Monat gilt. Wir schreiben das, da wir euch nur durch diese formelle Befristung des Angebotes bereits jetzt bessere Konditionen weitergeben können. Erfahre mehr im [FAQ](https://www.wetell.de/service/faq).
+
+**Mobilfunkinfos**
+
+* Telefonieflatrate in alle dt. Netze, ausgenommen Sonderrufnummern.
+* SMS Flatrate in alle dt. Mobilfunknetze, ausgenommen Sonderrufnummern.
+* Unbegrenztes Datenvolumen mit max. 100 Mbit/s Downloadgeschwindigkeit, anschließend max. 64 kbit/s
+* Mehr Details findest du in der [Preisliste des Tarifs](https://www.wetell.de/web-assets/wetell/site//5237181e3065cf5711064d176fd517229bc34508/preisliste_ueberschall_2026.pdf).
+
+**Tarifwechsel**
+Wenn du später in einen größeren Tarif wechseln willst (Tarifupgrade), melde dich bei unserem Service. Downgrades bieten wir in Sonderfällen einmalig und dann dauerhaft an. Den Aufwand von mehrfachem Hin- und Herwechseln können wir nicht mehrfach leisten.
+
+Schließen
+
+---
+
+Über uns
+----------
+
+Wer ist WEtell
+
+Hallo, wir sind WEtell!
+Im schönen Freiburg ist unsere Zentrale, von der aus wir die Mobilfunkbranche nachhaltige aufmischen. Unser [motiviertes Team](https://www.wetell.de/community/team) erstreckt sich inzwischen bis nach Bonn, das Münchener Umland und ins Frankenländle. Und egal ob remote oder vor Ort: Uns alle verbindet die Mission, den sozialen und ökologischen Wandel in der Wirtschaft voranzubringen.
+
+Seit 2019 sind wir schon dabei und haben seither einige revolutionäre Aktionen umgesetzt: Die erste solidarische Tarifoption im deutschen Mobilfunk, der [FAIRstärker](https://www.wetell.de/mobilfunk/optionen/fairstaerker), geht auf unsere Kappe. Wir haben [mehrfach Tarifverbesserungen](https://www.wetell.de/community/newsblog/tarifumzug) automatisch an alle Bestandskund\*innen weitergegeben und haben uns getraut, einen Kündigungsservice einzuführen. Auch im [Klimaaktivismus](https://www.wetell.de/community/newsblog/unternehmen-klimaschutz)haben wir als Unternehmen Stellung bezogen. Und nicht zuletzt sind wir das einzige Mobilfunkunternehmen in [Verantwortungseigentum](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen#verantwortungseigentum).
+
+Uns zeichnet also aus, dass wir mehr wollen: Mehr Klimaschutz, mehr Fairness, mehr Gemeinwohl, mehr Miteinander. Das leben wir im Team, mit unseren Kund\*innen und unseren Kooperationspartner\*innen.
+
+Was macht uns besonders?
+
+Wir arbeiten wertebasiert statt profitorientiert. Das bedeutet für dich:
+
+Faire Tarifbedingungen, hilfreicher [Wechselservice](https://www.wetell.de/mobilfunk/wechselservice), echter [Datenschutz](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken#datenschutz) und einen wirklich tollen [Kund\*innenservice mit echten Menschen](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken#service_auf_augenhoehe), motivierter Lösungsfindung und viel Verständnis für die Tücken des Alltags.
+
+Mit deinem Mobilfunktarif bei WEtell trägst du auch zum Klimaschutz bei. Das heißt, wir gleichen alle CO<sub>2</sub>-Emissionen aus, die durch deine Mobilfunknutzung entstehen. Zusätzlich unterstützt du mit deinem Tarif den Ausbau von Solar- und Wind-Energie. Details dazu und was wir alles bereits erreicht haben, erfährst du auf unserer [Infoseite zum Klimaschutz](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken).
+
+Außerdem fließt ein Teil deiner Grundgebühr in unser Wertebudget, mit dem wir [Projekte](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen#werteprojekte) rund um Klimaschutz, Digitale Selbstbestimmung, Soziale Teilhabe, Demokratiestärkung und Bildung finanzieren. Damit wollen wir an möglichst vielen Stellschrauben drehen, um unsere Gesellschaft fairer zu gestalten.
+
+Wenn du genau wissen willst, wie sich deine Tarifkosten zusammensetzen, schau dir gerne unsere [Preistransparenz](https://www.wetell.de/warum-wetell/transparente-finanzen)an.
+
+Passt WEtell zu mir?
+
+Ok, das mit den Werten hat dich überzeugt - jetzt muss aber natürlich auch noch der Mobilfunk zu dir passen.
+Dafür mal das Wichtigste im Überblick. Dein Mobilfunk bei WEtell:
+
+* Funkt im Vodafone-Netz (D2)
+* Ist ein monatlich kündbarer Vertrag
+* Enthält immer eine Telefon- und SMS-Flat mit unterschiedlich hohem Datenvolumen
+* Ist mit eSIM oder physischer SIM-Karte nutzbar
+* Bietet dir mit dem Gruppenfunk einen Family & Friends-Tarif
+
+Alle Details zu Tarifen und Optionen findest du auf unserer [Mobilfunk-Überssichtsseite](https://www.wetell.de/mobilfunk).
+Wenn du noch mehr wissen willst, schau dich gern auf unserer Website um oder melde dich bei unserem Service [per Mail](mailto:service@wetell.de) oder am [Telefon](tel:+4976176999848).
+
+---
+
+*you***tell
+Freund\*innen werben & wirksam werden**
+
+Hol deine Leute zu WEtell und sichert euch tolle Prämien
+
+[Jetzt mitmachen](https://www.wetell.de/community/youtell)
+
+---
+
+Das sagen unsere Kund\*innen
+----------
+
+**Trustpilot: 4,6 Stern**
+
+Die Community ist begeistert. Wenn du noch mehr Erfahrungen lesen willst, schau doch mal bei [Trustpilot](https://de.trustpilot.com/review/wetell.de) oder in unseren Google Rezenssionen vorbei.
+
+**Deine Meinung zählt!** Jeden Tag
+
+**Hallo WEtell-Team!**
+
+Das ist einfach so ein unglaublich guter Service. Vor allem auch Eure Kommunikation! Sieben Mails über zwei Monate hinweg, die mich auf dem Laufenden halten, wie der Stand ist.
+
+Ich finde Euch einfach toll!
+
+Dankbare Grüße
+
+**Moritz N.** 27.07.26
+
+Ihr seid so klasse und beweist echt wie einfach und fair und menschlich es sein kann.
+
+**Carina W.**16.09.26
+
+WEtell begeistert uns, weil sie sich für Nachhaltigkeit und Gemeinwohl einsetzen. Wir freuen uns mit ihnen gemeinsam den Mobilfunk zu gestalten.
+
+**Samuel Waldeck**Geschäftsführer SHIFT GmbH
+
+---
+
+Vernetzt, geprüft, ausgezeichnet
+----------
+
+[](https://audit.econgood.org/firmen-label/?qrfkey=2z9z2)
+
+[](https://www.bnw-bundesverband.de/)
+
+[](https://www.send-ev.de/netzwerk/regionalgruppen/baden-wuerttemberg/)
+
+[](https://unternehmen.nachhaltigkeitspreis.de/telekommunikation)
+
+Bock auf News?
+----------
+
+Deine E-Mail-AdresseFür Newsletter anmelden
+
+Ich möchte den monatlichen WEtell Newsletter erhalten und akzeptiere die [Datenschutzerklärung zur Newsletteranmeldung (öffnet in neuem Tab)](https://www.wetell.de/rechtliches/datenschutzerklaerung#agb_newsletter).
+
+Bitte leer lassen
+
+Kontakt und Hilfe
+
+Hallo!
+Wie können wir Dir helfen?
+----------
+
+Telefonisch – unter der
+[0761-76999848](tel:+4976176999848)
+(Mo-Fr, 8-18 Uhr)
+
+* Wechselservice
+
+  Dein Wechsel zu uns leicht gemacht.
+
+  [Mehr über Wechselservice erfahren](https://www.wetell.de/mobilfunk/wechselservice)
+* Schreib uns eine E-Mail
+
+  [Mehr über Schreib uns eine E-Mail erfahren](mailto:service@wetell.de)
+* Häufig gestellte Frage
+
+  [Mehr über Häufig gestellte Frage erfahren](https://www.wetell.de/service/faq)
+
+Schließen
+
+* [](https://www.instagram.com/wetell.mobilfunk/)
+* [](https://www.facebook.com/WEtell-156996021903053)
+* [](https://www.linkedin.com/company/wetell/)
+* [](https://digitalcourage.social/@wetell)
+
+[Mobilfunk](https://www.wetell.de/mobilfunk)
+
+[Optionen](https://www.wetell.de/mobilfunk/optionen)
+
+* [Tarif mit Handy](https://www.wetell.de/mobilfunk/tarif-mit-handy)
+* [Wechselservice](https://www.wetell.de/mobilfunk/wechselservice)
+* [Auslandskonditionen](https://www.wetell.de/mobilfunk/auslandskonditionen)
+
+[Warum WEtell](https://www.wetell.de/warum-wetell)
+
+[Wirtschaft aufmischen](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen)
+
+[Mobilfunk neu denken](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken)
+
+[Transparente Finanzen](https://www.wetell.de/warum-wetell/transparente-finanzen)
+
+[Service](https://www.wetell.de/service)
+
+[Kontakt](https://www.wetell.de/service/kontakt)
+
+[FAQ](https://www.wetell.de/service/faq)
+
+[App](https://www.wetell.de/service/app)
+
+[Downloads](https://www.wetell.de/service/downloads)
+
+[Community](https://www.wetell.de/community)
+
+[youtell - Freund\*innen werben](https://www.wetell.de/community/youtell)
+
+[Newsblog](https://www.wetell.de/community/newsblog)
+
+[Spotlight](https://www.wetell.de/community/spotlight)
+
+[Whitepapers](https://www.wetell.de/community/whitepapers)
+
+[Medien & Podcast](https://www.wetell.de/community/medienbeitraege-podcasts)
+
+[Funksachen](https://funksachen.wetell.de/)
+
+[Rechtliches](https://www.wetell.de/rechtliches)
+
+[Datenschutz](https://www.wetell.de/rechtliches/datenschutzerklaerung)
+
+[Impressum](https://www.wetell.de/rechtliches/impressum)
+
+[AGB](https://www.wetell.de/rechtliches/agb)
+
+[Kündigung](https://www.wetell.de/rechtliches/kuendigung)
+
+[Widerruf](https://www.wetell.de/rechtliches/widerruf)
+
+[Barrierefreiheit](https://www.wetell.de/rechtliches/barrierefreiheit)
+
+[Cookie Einstellungen](https://www.wetell.de/#open_cookie_punch_modal)
+
+Auch wichtig
+
+[Presse](https://www.wetell.de/rechtliches/presse)
+
+[Für Affiliatepartner\*innen](https://www.wetell.de/community/affiliatepartnerin-werden)
+
+[Providerliste](https://www.wetell.de/service/providerliste)
+
+[Leichte Sprache](https://www.wetell.de/rechtliches/leichte-sprache)
+
+---
 
 © 2026 Copyright WEtell. All rights reserved.

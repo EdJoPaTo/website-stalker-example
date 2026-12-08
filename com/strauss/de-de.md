@@ -223,7 +223,7 @@ Heizartikel gleichzeitig.
 
 [jetzt entdecken](https://www.strauss.com/de/de/geschenkideen-accessoires/)
 
-[](https://www.strauss.com/de/de/socken/e-s-faserpelzsocke-1501090-7915811-1987.html)
+[](https://www.strauss.com/de/de/socken/e-s-faserpelzsocke-1501090-7915812-1987.html)
 
  Geschenke
 

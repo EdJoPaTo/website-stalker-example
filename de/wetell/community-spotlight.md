@@ -1,239 +1,239 @@
 Spotlight
 ==========
 
- Unternehmen, die sich für Nachhaltigkeit engagieren, sich für sozialen Wohlstand einsetzen oder das Gemeinwohl fördern, verdienen einen Platz im Rampenlicht. Und den bieten wir ihnen in unserem Spotlight. Unser Interview-Blog lässt Menschen zu Wort kommen, die sich tagtäglich dafür einsetzen, unsere Welt besser zu machen. Lies dich einfach quer durch und lerne innovativen Unternehmen und die Köpfe dahinter kennen.
+Unternehmen, die sich für Nachhaltigkeit engagieren, sich für sozialen Wohlstand einsetzen oder das Gemeinwohl fördern, verdienen einen Platz im Rampenlicht. Und den bieten wir ihnen in unserem Spotlight.
 
-[Bridge&Tunnel](https://www.wetell.de/community/spotlight/bridgetunnel/)
-----------
+Unser Interview-Blog lässt Menschen zu Wort kommen, die sich tagtäglich dafür einsetzen, unsere Welt besser zu machen. Lies dich einfach quer durch und lerne innovativen Unternehmen und die Köpfe dahinter kennen.
 
-[fairafric](https://www.wetell.de/community/spotlight/fairafric/)
-----------
+* [Bridge&Tunnel](https://www.wetell.de/community/spotlight/bridgetunnel)
+  ----------
 
-Der Münchner Schokoladenhersteller fairafric hat in Ghana die weltweit erste solarbetriebene Schokoladenfabrik aufgebaut. Wie diese dabei hilft die Mission „Use business to fight poverty“ umzusetzen, erklärt uns CFO Jonas Schaller.
+* [fairafric](https://www.wetell.de/community/spotlight/fairafric)
+  ----------
 
-[guud](https://www.wetell.de/community/spotlight/guud/)
-----------
+  Der Münchner Schokoladenhersteller fairafric hat in Ghana die weltweit erste solarbetriebene Schokoladenfabrik aufgebaut. Wie diese dabei hilft die Mission „Use business to fight poverty“ umzusetzen, erklärt uns CFO Jonas Schaller.
 
-“Mitarbeiter-Benefits nachhaltiger machen!” Mit dieser Mission hat Co-Gründerin Alina das Unternehmen guud gegründet. Was es damit auf sich hat erfährst du wenn du weiter clickst.
+* [guud](https://www.wetell.de/community/spotlight/guud)
+  ----------
 
-[gebana](https://www.wetell.de/community/spotlight/gebana/)
-----------
+  “Mitarbeiter-Benefits nachhaltiger machen!” Mit dieser Mission hat Co-Gründerin Alina das Unternehmen guud gegründet. Was es damit auf sich hat erfährst du wenn du weiter clickst.
 
-Zusammen mit hunderttausend engagierten Kund:innen und Bauernfamilien ist gebana richtungsweisend im nachhaltigen Handel.
+* [gebana](https://www.wetell.de/community/spotlight/gebana)
+  ----------
 
-[Omas for Future](https://www.wetell.de/community/spotlight/omas-for-future/)
-----------
+  Zusammen mit hunderttausend engagierten Kund:innen und Bauernfamilien ist gebana richtungsweisend im nachhaltigen Handel.
 
-Mit positiven Zukunftsbildern machen die Omas for Future Lust auf morgen.
+* [Omas for Future](https://www.wetell.de/community/spotlight/omas-for-future)
+  ----------
 
-[SHIFT](https://www.wetell.de/community/spotlight/shift/)
-----------
+  Mit positiven Zukunftsbildern machen die Omas for Future Lust auf morgen.
 
-Modulares Design, faire Lieferkette und ein hohes soziales Engagement machen SHIFT zu einem ganz besonderen Hersteller nachhaltiger Elektronik.
+* [SHIFT](https://www.wetell.de/community/spotlight/shift)
+  ----------
 
-[modem conclusa](https://www.wetell.de/community/spotlight/modem-conclusa/)
-----------
+  Modulares Design, faire Lieferkette und ein hohes soziales Engagement machen SHIFT zu einem ganz besonderen Hersteller nachhaltiger Elektronik.
 
-Seit über 30 Jahren berät modem conclusa Unternehmen und Verbänden wie Pukka, Daikin, die Biofach oder gebana. Heute nehmen wir einen Blick hinter die Kulissen der Münchner Agentur.
+* [modem conclusa](https://www.wetell.de/community/spotlight/modem-conclusa)
+  ----------
 
-[Panelretter](https://www.wetell.de/community/spotlight/panelretter/)
-----------
+  Seit über 30 Jahren berät modem conclusa Unternehmen und Verbänden wie Pukka, Daikin, die Biofach oder gebana. Heute nehmen wir einen Blick hinter die Kulissen der Münchner Agentur.
 
-Jedes Jahr landen funktionstüchtige Solarmodule im Müll. Doch keine Sorge, die beiden Elektroingenieure Chris und Tilmann schenken aussortierten Modulen ein zweites Leben.
+* [Panelretter](https://www.wetell.de/community/spotlight/panelretter)
+  ----------
 
-[everwave](https://www.wetell.de/community/spotlight/everwave/)
-----------
+  Jedes Jahr landen funktionstüchtige Solarmodule im Müll. Doch keine Sorge, die beiden Elektroingenieure Chris und Tilmann schenken aussortierten Modulen ein zweites Leben.
 
-Jedes Jahr gelangen 11 Millionen Tonnen Plastikmüll in die Ozeane. Mit speziellen Booten und einem ausgeklügelten System, beugt everwave der Bildung von Mikroplastik vor.
+* [everwave](https://www.wetell.de/community/spotlight/everwave)
+  ----------
 
-[Avocadostore](https://www.wetell.de/community/spotlight/avocadostore/)
-----------
+  Jedes Jahr gelangen 11 Millionen Tonnen Plastikmüll in die Ozeane. Mit speziellen Booten und einem ausgeklügelten System, beugt everwave der Bildung von Mikroplastik vor.
 
-Mit 10 Nachhaltigkeitskriterien verschafft Avocadostore uns einen Überblick darüber, welche Produkte wir mit gutem Gewissen kaufen können. Egal ob Yogamatten, Fashion oder Dinge für den alltäglichen Haushalt.
+* [Avocadostore](https://www.wetell.de/community/spotlight/avocadostore)
+  ----------
 
-[GLS Bank](https://www.wetell.de/community/spotlight/gls-bank/)
-----------
+  Mit 10 Nachhaltigkeitskriterien verschafft Avocadostore uns einen Überblick darüber, welche Produkte wir mit gutem Gewissen kaufen können. Egal ob Yogamatten, Fashion oder Dinge für den alltäglichen Haushalt.
 
-Oft wird unser Geld zur Finanzierung von Kriegsgerät, Pestiziden oder Atomenergie verwendet. Damit du dich über den Effekt deines Geldes freuen kannst, investiert die GLS Bank das Geld dort, wo es dem Gemeinwohl dient.
+* [GLS Bank](https://www.wetell.de/community/spotlight/gls-bank)
+  ----------
 
-[Green Planet Energy](https://www.wetell.de/community/spotlight/green-planet-energy/)
-----------
+  Oft wird unser Geld zur Finanzierung von Kriegsgerät, Pestiziden oder Atomenergie verwendet. Damit du dich über den Effekt deines Geldes freuen kannst, investiert die GLS Bank das Geld dort, wo es dem Gemeinwohl dient.
 
-Als Mischung aus einer streitbaren NGO und einer Ökoenergiegenossenschaft wurde Green Planet Energy einst gegründet. Noch heute sind diese Wurzeln stark spürbar.
+* [Green Planet Energy](https://www.wetell.de/community/spotlight/green-planet-energy)
+  ----------
 
-[memo](https://www.wetell.de/community/spotlight/memo/)
-----------
+  Als Mischung aus einer streitbaren NGO und einer Ökoenergiegenossenschaft wurde Green Planet Energy einst gegründet. Noch heute sind diese Wurzeln stark spürbar.
 
-Nachhaltigkeit im Büroalltag ist keine Kür mehr, sondern moralische Pflicht. Bei memo kriegst du alles dafür. Nachhaltig produziert, in einer Mehrwegkiste verpackt und klimaneutral geliefert.
+* [memo](https://www.wetell.de/community/spotlight/memo)
+  ----------
 
-[ChargeHorizons](https://www.wetell.de/community/spotlight/chargehorizons/)
-----------
+  Nachhaltigkeit im Büroalltag ist keine Kür mehr, sondern moralische Pflicht. Bei memo kriegst du alles dafür. Nachhaltig produziert, in einer Mehrwegkiste verpackt und klimaneutral geliefert.
 
-Egal ob geringer CO<sub>2</sub>-Ausstoß, veganes Essen, oder glückliche Mitarbeiter\*innen. Mit der App „ChargeHolidays“ kannst du schnell deine Reisen nach den Kriterien buchen, die dir wichtig sind.
+* [ChargeHorizons](https://www.wetell.de/community/spotlight/chargehorizons)
+  ----------
 
-[Polarstern](https://www.wetell.de/community/spotlight/polarstern/)
-----------
+  Egal ob geringer CO2-Ausstoß, veganes Essen, oder glückliche Mitarbeiter\*innen. Mit der App „ChargeHolidays“ kannst du schnell deine Reisen nach den Kriterien buchen, die dir wichtig sind.
 
-„Ein bunter Haufen voller die Ärmel hochkrempelnder Energiewende-Verwirklicher und Weltveränderer.“ So sehen sich die Menschen bei Polarstern und haben sich deshalb den Titel #teamwirklich gegeben.
+* [Polarstern](https://www.wetell.de/community/spotlight/polarstern)
+  ----------
 
-[forpeople skincare](https://www.wetell.de/community/spotlight/forpeople-skincare/)
-----------
+  „Ein bunter Haufen voller die Ärmel hochkrempelnder Energiewende-Verwirklicher und Weltveränderer.“ So sehen sich die Menschen bei Polarstern und haben sich deshalb den Titel #teamwirklich gegeben.
 
-forpeople skincare hat die Mission, die biologische Vielfalt vor deiner Haustür zu schützen. Als Kosmetikhersteller sind Cremes bei ihnen fester Bestandteil. Buchstäblich, denn diese kommen fest, handlich und plastikfrei verpackt zu dir nach Hause.
+* [forpeople skincare](https://www.wetell.de/community/spotlight/forpeople-skincare)
+  ----------
 
-[Murena](https://www.wetell.de/community/spotlight/murena/)
-----------
+  forpeople skincare hat die Mission, die biologische Vielfalt vor deiner Haustür zu schützen. Als Kosmetikhersteller sind Cremes bei ihnen fester Bestandteil. Buchstäblich, denn diese kommen fest, handlich und plastikfrei verpackt zu dir nach Hause.
 
-Das französische Unternehmen Murena arbeitet ständig daran, Datenlöcher in deinem Android Betriebssystem für dich zu schließen. Also haben wir Gründer und Linux-Pionier Gaël Duval ins WEtell Spotlight gesetzt.
+* [Murena](https://www.wetell.de/community/spotlight/murena)
+  ----------
 
-[WeDoSolar](https://www.wetell.de/community/spotlight/wedosolar/)
-----------
+  Das französische Unternehmen Murena arbeitet ständig daran, Datenlöcher in deinem Android Betriebssystem für dich zu schließen. Also haben wir Gründer und Linux-Pionier Gaël Duval ins WEtell Spotlight gesetzt.
 
-„Haushalte sollen über 50 % ihres Energiebedarfs durch Solarenergie decken können, und das zu einem Bruchteil der Kosten, die Solarteure verlangen.“ Mit kostengünstigen Lösungen bringt WeDoSolar die Solarenergie in die Breite.
+* [WeDoSolar](https://www.wetell.de/community/spotlight/wedosolar)
+  ----------
 
-[iFixit](https://www.wetell.de/community/spotlight/ifixit/)
-----------
+  „Haushalte sollen über 50 % ihres Energiebedarfs durch Solarenergie decken können, und das zu einem Bruchteil der Kosten, die Solarteure verlangen.“ Mit kostengünstigen Lösungen bringt WeDoSolar die Solarenergie in die Breite.
 
-„Wenn du es nicht reparieren kannst, dann gehört es dir nicht.“ Hinter iFixit steht eine Community mit ca. 3 Millionen Mitgliedern, die inzwischen über 100.000 kostenlosen Reparaturanleitungen für deine elektronischen Geräte zur Verfügung stellt.
+* [iFixit](https://www.wetell.de/community/spotlight/ifixit)
+  ----------
 
-[WECHANGE](https://www.wetell.de/community/spotlight/wechange/)
-----------
+  „Wenn du es nicht reparieren kannst, dann gehört es dir nicht.“ Hinter iFixit steht eine Community mit ca. 3 Millionen Mitgliedern, die inzwischen über 100.000 kostenlosen Reparaturanleitungen für deine elektronischen Geräte zur Verfügung stellt.
 
-WECHANGE bietet dir eine offene und werbefreie Plattform, mit der du dich in Gruppen und Projekten vernetzen und in diesen zusammenarbeiten kannst.
+* [WECHANGE](https://www.wetell.de/community/spotlight/wechange)
+  ----------
 
-[Silbernetz](https://www.wetell.de/community/spotlight/silbernetz/)
-----------
+  WECHANGE bietet dir eine offene und werbefreie Plattform, mit der du dich in Gruppen und Projekten vernetzen und in diesen zusammenarbeiten kannst.
 
-Einfach mal reden. Selbstverständlich für viele von uns, aber gerade im Alter nimmt die Einsamkeit für viele zu. Mit über 200 Ehrenamtlichen bietet das Silbertelefon und eine Vermittlung für Silbernetz-Freundschaften.
+* [Silbernetz](https://www.wetell.de/community/spotlight/silbernetz)
+  ----------
 
-[SuperCoop](https://www.wetell.de/community/spotlight/supercoop/)
-----------
+  Einfach mal reden. Selbstverständlich für viele von uns, aber gerade im Alter nimmt die Einsamkeit für viele zu. Mit über 200 Ehrenamtlichen bietet das Silbertelefon und eine Vermittlung für Silbernetz-Freundschaften.
 
-Beste Lebensmittel zu erschwinglichen Preisen aus einem solidarischen Supermarkt. Ein schöner Traum, der in Berlin Wirklichkeit geworden ist.
+* [SuperCoop](https://www.wetell.de/community/spotlight/supercoop)
+  ----------
 
-[Volla Phone](https://www.wetell.de/community/spotlight/volla-phone/)
-----------
+  Beste Lebensmittel zu erschwinglichen Preisen aus einem solidarischen Supermarkt. Ein schöner Traum, der in Berlin Wirklichkeit geworden ist.
 
-Ein neues Smartphone anschalten und direkt loslegen. Komplett Ohne Registrierung, ohne Verpflichtung. Kennt ihr das? Nein? Bei Volla Phone ist das Standard.
+* [Volla Phone](https://www.wetell.de/community/spotlight/volla-phone)
+  ----------
 
-[naturstrom](https://www.wetell.de/community/spotlight/naturstrom/)
-----------
+  Ein neues Smartphone anschalten und direkt loslegen. Komplett Ohne Registrierung, ohne Verpflichtung. Kennt ihr das? Nein? Bei Volla Phone ist das Standard.
 
-Solarenergie, Windkraft, Ökogasanlagen, Nahwärme mit Biomasse und Solarthermie. naturstrom bietet alles an was mit nachhaltiger Energie zu tun hat.
+* [naturstrom](https://www.wetell.de/community/spotlight/naturstrom)
+  ----------
 
-[ver.de](https://www.wetell.de/community/spotlight/verde/)
-----------
+  Solarenergie, Windkraft, Ökogasanlagen, Nahwärme mit Biomasse und Solarthermie. naturstrom bietet alles an was mit nachhaltiger Energie zu tun hat.
 
-Der Weg zur ersten nachhaltigen Versicherung ist steinig und lang. Marie Luise Reinhold will ihn trotzdem gehen und hat dafür die Genossenschaft Ver.de gegründet.
+* [ver.de](https://www.wetell.de/community/spotlight/verde)
+  ----------
 
-[oekobonus](https://www.wetell.de/community/spotlight/oekobonus/)
-----------
+  Der Weg zur ersten nachhaltigen Versicherung ist steinig und lang. Marie Luise Reinhold will ihn trotzdem gehen und hat dafür die Genossenschaft Ver.de gegründet.
 
-Als echt nachhaltiges Bonusprogramm beschenkt uns oekobonus für jeden Einkauf mit „Bees“. Was wir mit den kleinen digitalen Brummern anstellen können, verrät uns Ludwig Gruber im derzeitigen Spotlight.
+* [oekobonus](https://www.wetell.de/community/spotlight/oekobonus)
+  ----------
 
-[Sandstorm](https://www.wetell.de/community/spotlight/sandstorm/)
-----------
+  Als echt nachhaltiges Bonusprogramm beschenkt uns oekobonus für jeden Einkauf mit „Bees“. Was wir mit den kleinen digitalen Brummern anstellen können, verrät uns Ludwig Gruber im derzeitigen Spotlight.
 
-Nachhaltig programmieren. Für die meisten geht es dabei um Code-Effizienz. Für Sandstorm heißt es an übermorgen denken, bewusst auf finanziellen Erfolg zu verzichten und in zukunftsträchtige Projekte zu investieren. Karoline Bünker erzählt uns was das im Detail heißt.
+* [Sandstorm](https://www.wetell.de/community/spotlight/sandstorm)
+  ----------
 
-[WIWIN](https://www.wetell.de/community/spotlight/wiwin/)
-----------
+  Nachhaltig programmieren. Für die meisten geht es dabei um Code-Effizienz. Für Sandstorm heißt es an übermorgen denken, bewusst auf finanziellen Erfolg zu verzichten und in zukunftsträchtige Projekte zu investieren. Karoline Bünker erzählt uns was das im Detail heißt.
 
-Demokratisierung von Kapital, Energiewende und mehr „power to the people“. All das kann Crowdfunding erreichen.
+* [WIWIN](https://www.wetell.de/community/spotlight/wiwin)
+  ----------
 
-[GermanZero](https://www.wetell.de/community/spotlight/germanzero/)
-----------
+  Demokratisierung von Kapital, Energiewende und mehr „power to the people“. All das kann Crowdfunding erreichen.
 
-„Das Ruder ist gelegt, die Segel sind gesetzt. Nun brauchen wir Rückenwind!“ Mit über 80 Teams in Deutschland organisiert GermanZero regionale Klimaentscheide, um Kommunen auf das 1,5 Grad-Ziel einzuschwören.
+* [GermanZero](https://www.wetell.de/community/spotlight/germanzero)
+  ----------
 
-[BOS Deutschland](https://www.wetell.de/community/spotlight/bos-deutschland/)
-----------
+  „Das Ruder ist gelegt, die Segel sind gesetzt. Nun brauchen wir Rückenwind!“ Mit über 80 Teams in Deutschland organisiert GermanZero regionale Klimaentscheide, um Kommunen auf das 1,5 Grad-Ziel einzuschwören.
 
-Artgerechte Haltung. Daniel Merdes sagt „Lass frei, was du liebst“ und schickt Orang-Utans zurück in die Wildnis.
+* [BOS Deutschland](https://www.wetell.de/community/spotlight/bos-deutschland)
+  ----------
 
-[Regionalwert AG](https://www.wetell.de/community/spotlight/regionalwert-ag/)
-----------
+  Artgerechte Haltung. Daniel Merdes sagt „Lass frei, was du liebst“ und schickt Orang-Utans zurück in die Wildnis.
 
-“Ein zukunftsfähiges Land- und Ernährungswirtschaft, Ausbildung und Arbeitsplätze, Biodiversität und Bodenfruchtbarkeit.“ Solche Worte hört man von einer AG wohl eher selten.
+* [Regionalwert AG](https://www.wetell.de/community/spotlight/regionalwert-ag)
+  ----------
 
-[Goldeimer](https://www.wetell.de/community/spotlight/goldeimer/)
-----------
+  “Ein zukunftsfähiges Land- und Ernährungswirtschaft, Ausbildung und Arbeitsplätze, Biodiversität und Bodenfruchtbarkeit.“ Solche Worte hört man von einer AG wohl eher selten.
 
-"Fliegen verschwenden ihre Zeit nicht damit Bienen zu erklären, dass Scheiße besser ist als Honig ;)" so Malte von Goldeimer. Mit Fäkalien als Dünger möchte er 20 % kommunalen Stroms und 3 Mio Tonnen CO₂ pro Jahr sparen.
+* [Goldeimer](https://www.wetell.de/community/spotlight/goldeimer)
+  ----------
 
-[Iodé Tech](https://www.wetell.de/community/spotlight/iode-tech/)
-----------
+  "Fliegen verschwenden ihre Zeit nicht damit Bienen zu erklären, dass Scheiße besser ist als Honig ;)" so Malte von Goldeimer. Mit Fäkalien als Dünger möchte er 20 % kommunalen Stroms und 3 Mio Tonnen CO₂ pro Jahr sparen.
 
-Smartphones, Laptops, Smartwatches, Smarthomes, etc. Heutzutage haben wir schienbar alles, bis auf eins: Privatsphäre. Iodé schützt mit ihrem googlefreiem Android die Umwelt und deine privaten Daten.
+* [Iodé Tech](https://www.wetell.de/community/spotlight/iode-tech)
+  ----------
 
-[my Boo](https://www.wetell.de/community/spotlight/my-boo/)
-----------
+  Smartphones, Laptops, Smartwatches, Smarthomes, etc. Heutzutage haben wir schienbar alles, bis auf eins: Privatsphäre. Iodé schützt mit ihrem googlefreiem Android die Umwelt und deine privaten Daten.
 
-Bambus ist nicht nur für Panflöten und Pandas gut, sondern auch für hochwertige Fahrräder. Warum diese am besten aus Ghana kommen hat einen sozialen Hintergrund.
+* [my Boo](https://www.wetell.de/community/spotlight/my-boo)
+  ----------
 
-[GLS Crowd](https://www.wetell.de/community/spotlight/gls-crowd/)
-----------
+  Bambus ist nicht nur für Panflöten und Pandas gut, sondern auch für hochwertige Fahrräder. Warum diese am besten aus Ghana kommen hat einen sozialen Hintergrund.
 
-Nachhaltig investieren. Das heißt nicht nur nachhaltige Projekte, sondern auch transparente Bedingungen. Dabei leiht man vorwiegend Jungunternehmen Geld, damit diese den Weg hin zu wirtschaftlichem Schaffen erreichen können.
+* [GLS Crowd](https://www.wetell.de/community/spotlight/gls-crowd)
+  ----------
 
-[Loveco](https://www.wetell.de/community/spotlight/loveco/)
-----------
+  Nachhaltig investieren. Das heißt nicht nur nachhaltige Projekte, sondern auch transparente Bedingungen. Dabei leiht man vorwiegend Jungunternehmen Geld, damit diese den Weg hin zu wirtschaftlichem Schaffen erreichen können.
 
-Jährlich werden 850 Mio. Tonnen CO2 ausgestoßen für unsere Kleidung. Loveco setzt deshalb auf natürliche Materialien wie Bio-Baumwolle, Leinen, Hanf, Tencel oder EcoVero.
+* [Loveco](https://www.wetell.de/community/spotlight/loveco)
+  ----------
 
-[Perspective Daily](https://www.wetell.de/community/spotlight/perspective-daily/)
-----------
+  Jährlich werden 850 Mio. Tonnen CO2 ausgestoßen für unsere Kleidung. Loveco setzt deshalb auf natürliche Materialien wie Bio-Baumwolle, Leinen, Hanf, Tencel oder EcoVero.
 
-Kriege, Morde, Naturkatastrophen und Wirtschaftskrisen. Tagtäglich stecken wir in diesen Themen mittendrin, raus kommen wird da manchmal schwer. Darum berichtet Perspective Daily nicht nur über Probleme, sondern auch über mögliche Lösungen.
+* [Perspective Daily](https://www.wetell.de/community/spotlight/perspective-daily)
+  ----------
 
-[Zündstoff](https://www.wetell.de/community/spotlight/zundstoff/)
-----------
+  Kriege, Morde, Naturkatastrophen und Wirtschaftskrisen. Tagtäglich stecken wir in diesen Themen mittendrin, raus kommen wird da manchmal schwer. Darum berichtet Perspective Daily nicht nur über Probleme, sondern auch über mögliche Lösungen.
 
-Selten ist die Lösung so schön, bunt und sexy wie bei nachhaltiger Mode. Und Zündstoff bringt die coolsten Labels für dich zusammen.
+* [Zündstoff](https://www.wetell.de/community/spotlight/zundstoff)
+  ----------
 
-[SIRPLUS](https://www.wetell.de/community/spotlight/sirplus/)
-----------
+  Selten ist die Lösung so schön, bunt und sexy wie bei nachhaltiger Mode. Und Zündstoff bringt die coolsten Labels für dich zusammen.
 
-MHD - das steht nicht für Müllhaldedatum. Und trotzdem schmeißen wir in Deutschland jedes Jahr 18 Millionen Tonnen Lebensmittel auf den Müll, viele davon noch top in Ordnung.
+* [SIRPLUS](https://www.wetell.de/community/spotlight/sirplus)
+  ----------
 
-[fairfood Freiburg](https://www.wetell.de/community/spotlight/fairfood-freiburg/)
-----------
+  MHD - das steht nicht für Müllhaldedatum. Und trotzdem schmeißen wir in Deutschland jedes Jahr 18 Millionen Tonnen Lebensmittel auf den Müll, viele davon noch top in Ordnung.
 
-"Faire und nachhaltige Nahrung, ohne Verpackungsmüll auf den Markt bringen." Dafür muss fairfood Freiburg harte Nüsse knacken. Diese werfen sie zuerst in superleckere, orientalische Gewürze und danach in Pfandgläser.
+* [fairfood Freiburg](https://www.wetell.de/community/spotlight/fairfood-freiburg)
+  ----------
 
-[Commown](https://www.wetell.de/community/spotlight/commown/)
-----------
+  "Faire und nachhaltige Nahrung, ohne Verpackungsmüll auf den Markt bringen." Dafür muss fairfood Freiburg harte Nüsse knacken. Diese werfen sie zuerst in superleckere, orientalische Gewürze und danach in Pfandgläser.
 
-Aus Frankreich zu uns nach Deutschland gekommen, hat Commown sich darauf spezialisiert Elektronik zu vermieten, die man rumträgt, swiped, betippt, in die man reinhört und mit denen man in der Geegnd rumfunkt.
+* [Commown](https://www.wetell.de/community/spotlight/commown)
+  ----------
 
-[The Generation Forest](https://www.wetell.de/community/spotlight/the-generation-forest/)
-----------
+  Aus Frankreich zu uns nach Deutschland gekommen, hat Commown sich darauf spezialisiert Elektronik zu vermieten, die man rumträgt, swiped, betippt, in die man reinhört und mit denen man in der Geegnd rumfunkt.
 
-The Generation Forest, forsten Regenwälder auf, um CO<sub>2</sub> zu binden, Biodiversität zu stärken und gute Arbeitsbedingungen in Panama zu schaffen. Wie genau? Hat Janosch etwas damit zu tun?
+* [The Generation Forest](https://www.wetell.de/community/spotlight/the-generation-forest)
+  ----------
 
-[hello simple](https://www.wetell.de/community/spotlight/hello-simple/)
-----------
+  The Generation Forest, forsten Regenwälder auf, um CO2 zu binden, Biodiversität zu stärken und gute Arbeitsbedingungen in Panama zu schaffen. Wie genau? Hat Janosch etwas damit zu tun?
 
-Formaldehyd, PEG, Mikroplastik, Methyliso…. Bitte was? Alles Dinge über die du dir keine Gedanken machen musst, wenn du auf die Beauty und Haushalts-Produkte von hello simple zurück greifst.
+* [hello simple](https://www.wetell.de/community/spotlight/hello-simple)
+  ----------
 
-[bleed clothing](https://www.wetell.de/community/spotlight/bleed-clothing/)
-----------
+  Formaldehyd, PEG, Mikroplastik, Methyliso…. Bitte was? Alles Dinge über die du dir keine Gedanken machen musst, wenn du auf die Beauty und Haushalts-Produkte von hello simple zurück greifst.
 
-„Franconian Denim“, Jacken aus Kork und Bademode aus Teppichresten. Mit Herzblut arbeitet bleed clothing dafür, dass die Natur weniger für unseren Konsum bluten muss.
+* [bleed clothing](https://www.wetell.de/community/spotlight/bleed-clothing)
+  ----------
 
-[soulbottles](https://www.wetell.de/community/spotlight/soulbottles/)
-----------
+  „Franconian Denim“, Jacken aus Kork und Bademode aus Teppichresten. Mit Herzblut arbeitet bleed clothing dafür, dass die Natur weniger für unseren Konsum bluten muss.
 
-Flaschen mit Impact, Purpose und Seele? Elisabeth Kropp von soulbottles aus Berlin erzählt, wie das geht und warum es unbedingt notwendig ist.
+* [soulbottles](https://www.wetell.de/community/spotlight/soulbottles)
+  ----------
 
-[Prokon](https://www.wetell.de/community/spotlight/prokon/)
-----------
+  Flaschen mit Impact, Purpose und Seele? Elisabeth Kropp von soulbottles aus Berlin erzählt, wie das geht und warum es unbedingt notwendig ist.
 
-10 Terawattstunden Ökostrom hat Prokon schon aus der Luft geholt und unterstützt damit den Klimawandel aufzuhalten.
-Katharina erzählt euch welche Vision hinter Prokon steht.
+* [Prokon](https://www.wetell.de/community/spotlight/prokon)
+  ----------
 
-[Tomorrow Bank](https://www.wetell.de/community/spotlight/tomorrow-bank/)
-----------
+  10 Terawattstunden Ökostrom hat Prokon schon aus der Luft geholt und unterstützt damit den Klimawandel aufzuhalten.Katharina erzählt euch welche Vision hinter Prokon steht.
 
-„Wir verpflichten uns der Nachhaltigkeit und sozialen Gerechtigkeit. Alles, was wir tun, machen wir mit Haltung, Herzblut und state-of-the-art Technologie.“
-Lilly von der Tomorrow Bank erzählt uns wie das klappt.
+* [Tomorrow Bank](https://www.wetell.de/community/spotlight/tomorrow-bank)
+  ----------
+
+  „Wir verpflichten uns der Nachhaltigkeit und sozialer Gerechtigkeit. Alles, was wir tun, machen wir mit Haltung, Herzblut und state-of-the-art Technologie.“ Lilly von der Tomorrow Bank erzählt uns wie das klappt.

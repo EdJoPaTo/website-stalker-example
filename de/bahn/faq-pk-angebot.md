@@ -10019,14 +10019,12 @@ Sie haben jetzt die Möglichkeit, dies ganz unkompliziert zu erledigen und Ihre 
  Wie kann ich meine Probe BahnCard 25 oder Probe BahnCard 50 kündigen?
 ----------
 
-Ja, die Probe BahnCard 25/50 müssen Sie bis zu 4 Wochen vor Laufzeitende in Textform kündigen. In Ihrem DB Kundenkonto kündigen Sie am einfachsten.
+Ja, die Probe BahnCard 25/50 müssen Sie bis zu 4 Wochen vor Laufzeitende in Textform kündigen. In Ihrem [DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/bahncard) kündigen Sie am einfachsten.
 
-So kündigen Sie online:
+So kündigen Sie [online](https://www.bahn.de/buchung/kundenkonto/bahncard):
 
-* In Ihr DB Kundenkonto unter: [BahnCard](https://www.bahn.de/buchung/kundenkonto/bahncard) einloggen.
-* Auf "BahnCard" am BahnCard-Vertrag klicken und "Optionen" auswählen.
-* Dort erhalten Sie die Info, ob eine Kündigung möglich ist.
-* Wenn dies möglich ist, bestätigen Sie den Button "BahnCard kündigen".
+* Im Bereich "BahnCard" am BahnCard-Vertrag klicken Sie auf "Optionen".
+* Folgen Sie den Schritten.
 * Die Kündigungsbestätigung wird an Ihre hinterlegte E-Mail-Adresse gesendet. Für die Probe BahnCard 100 ist keine Kündigung notwendig. Sie endet am letzten Geltungstag automatisch.
 
 [Zum Kundenkonto](http://www.bahn.de/link_bc-selfservices)
@@ -18136,14 +18134,12 @@ Fügen Sie in der Buchungsanfrage auf der Website unter "Reisende" den Reisenden
  Wie kann ich meine BahnCard 25 oder BahnCard 50 kündigen?
 ----------
 
-Sie können Ihre BahnCard 25 oder BahnCard 50 bis zu 4 Wochen vor Laufzeitende in Textform kündigen. In Ihrem DB Kundenkonto kündigen Sie am einfachsten.
+Sie können Ihre BahnCard 25 oder BahnCard 50 bis zu 4 Wochen vor Laufzeitende in Textform kündigen. In Ihrem [DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/bahncard) kündigen Sie am einfachsten.
 
-So kündigen Sie online:
+So kündigen Sie [online](https://www.bahn.de/buchung/kundenkonto/bahncard):
 
-* In Ihr DB Kundenkonto unter: [BahnCard](https://www.bahn.de/buchung/kundenkonto/bahncard) einloggen.
 * Auf "BahnCard" am BahnCard-Vertrag klicken und "Optionen" auswählen.
-* Dort erhalten Sie die Info, ob eine Kündigung möglich ist.
-* Wenn dies möglich ist, bestätigen Sie den Button "BahnCard kündigen".
+* Folgen Sie den Schritten.
 * Die Kündigungsbestätigung wird an Ihre hinterlegte E-Mail-Adresse gesendet.
 
 [Zum Kundenkonto](http://www.bahn.de/link_bc-selfservices)

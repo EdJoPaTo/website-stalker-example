@@ -1443,16 +1443,21 @@ Liegen Ursache und Wirkung für die verspätete Ankunft des Fahrgastes hingegen 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bus-schiff-fahrgastrechte-verspaetung-anschluss)
 
- Gibt es einen Chatbot auf bahn.de?
+ Gibt es einen Chatbot auf bahn.de und im DB Navigator?
 ----------
 
-Ja, auf bahn.de wird aktuell **testweise** der KI-gestützte **Chatbot Kiana** eingesetzt. Ein Teil angemeldeter Kundinnen und Kunden bekommt Kiana angezeigt und kann Kiana Fragen stellen. Die Anzeige erfolgt zufallsbasiert.
+Ja, auf bahn.de und im DB Navigator wird aktuell **testweise** der KI-gestützte **Chatbot Kiana** eingesetzt. Auf bahn.de wird Kiana allen eingeloggten Privatkundinnen und Privatkunden auf ausgewählten Seiten angezeigt. Im DB Navigator steht Kiana aktuell nur einem Teil der eingeloggten Privatkundinnen und Privatkunden im Störungsfall zur Verfügung. Die Ausspielung erfolgt zufallsbasiert.
 
-Kiana informiert über **Angebote und Services** der Deutschen Bahn. Mit dem KI-Chatbot können Sie **Verbindungen suchen, in Echtzeit über Fahrplanänderungen informiert werden, Fahrtzeiten abfragen, Fragen zu Bahnhöfen, Öffnungszeiten oder Services vor Ort stellen** sowie Informationen unter anderem zur **Barrierefreiheit** und zum **Deutschland-Ticket** erhalten.
+Kiana informiert über **Angebote und Services** der Deutschen Bahn. Mit dem KI-Chatbot können Sie:
+
+* Verbindungen suchen
+* in Echtzeit über Fahrplanänderungen informiert werden
+* Fahrtzeiten abfragen
+* im Störungsfall (z. B. Ausfall eines Zuges, Nichterreichen eines Anschlusses) individuelle Hilfe zu Ihrer gebuchten oder gemerkten Reise erhalten
+* Fragen zu Bahnhöfen, Öffnungszeiten oder Services vor Ort stellen
+* Informationen unter anderem zur **Barrierefreiheit** und zum **Deutschland-Ticket** erhalten
 
 Die Funktionen werden während der Testphase gezielt weiterentwickelt und optimiert.
-
-Falls Sie mit Ihrem DB Kundenkonto eingeloggt sind, aber Ihnen Kiana unter "Hilfe & Kontakt" auf bahn.de nicht angezeigt wird, sind Sie aktuell nicht Teil der Testgruppe.
 
 * [Zur Hilfe & Kontakt-Seite](https://www.bahn.de/hilfe)
 
@@ -1460,12 +1465,14 @@ Falls Sie mit Ihrem DB Kundenkonto eingeloggt sind, aber Ihnen Kiana unter "Hilf
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana)
 
- Bei welchen Anliegen hilft der Chatbot Kiana auf bahn.de?
+ Bei welchen Anliegen hilft der KI-Chatbot Kiana auf bahn.de und in der App DB Navigator?
 ----------
 
 Der KI-gestützte Chatbot Kiana auf bahn.de unterstützt Sie bei Fragen rund um die Deutsche Bahn. Dazu gehören unter anderem Verbindungs- und Fahrplanauskünfte, Echtzeit-Informationen zu Zügen, Informationen zu Bahnhöfen sowie Antworten auf häufige Fragen zu Services der Deutschen Bahn.
 
-Aktuell befindet sich Kiana in einer Testphase. Daher kann der KI-Chatbot noch nicht alle Anliegen bearbeiten. Kiana hat derzeit keinen Zugriff auf Ihr DB Kundenkonto und somit auch keine Informationen zu Ihren Buchungen. Kiana kann daher keine Anliegen zu Ihren gebuchten Tickets oder Aufträgen wie z.B. Umbuchungen oder Stornierungen durchführen, sondern nur allgemeine Informationen wiedergeben.
+Insbesondere im DB Navigator kann Kiana Sie im Störungsfall, wenn Ihr Anschluss z. B. aufgrund von Verspätungen nicht erreichbar ist sowie bei Halt- und Zugausfällen, individuell bei Fragen zu Ihrer Reise unterstützen. Der KI-Chatbot hilft Ihnen beispielsweise alternative Verbindungen zu finden, unterstützt Sie beim Umsteigen und bei der Orientierung vor Ort und zeigt Ihnen passende Möglichkeiten für Ihre Weiterreise auf.
+
+Aktuell befindet sich Kiana in einer Testphase. Daher kann der KI-Chatbot zum Beispiel Anliegen wie Umbuchungen oder Stornierungen nicht durchführen, sondern nur Fragen zu Ihrer gebuchten oder gemerkten Reise beantworten.
 
 Wenn Kiana Ihr Anliegen nicht lösen kann, verweist der KI-Chatbot auf passende Kontaktformulare oder Servicenummern des Kundenservice der Deutschen Bahn.
 
@@ -1475,34 +1482,111 @@ Da Kiana ein KI-gestützter Chatbot ist, können vereinzelt fehlerhafte oder unv
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-anliegen)
 
+ Wie verlässlich sind die Antworten vom KI-Chatbot Kiana?
+----------
+
+Da Kiana ein KI-gestützter Chatbot ist, können fehlerhafte oder unvollständige Antworten auftreten. Die bereitgestellten Informationen dienen stets als Orientierungshilfe und stellen keine rechtsverbindliche Auskunft dar.
+
+Bei Fragen zur Ticketgültigkeit für alternative Verbindungen kann Kiana Ihnen anhand der Tarifbedingungen lediglich Informationen zu möglichen Einschränkungen geben. Vor Fahrtantritt müssen Sie jedoch selbstständig sicherstellen, dass sie ein gültiges Ticket für die alternative Verbindung besitzen.
+
+Es gelten weiterhin uneingeschränkt die Beförderungsbedingungen und Tarifbestimmungen der Deutschen Bahn.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-antworten)
+
  Können Geschäftsreisende den KI-Chatbot Kiana aktuell nutzen?
 ----------
 
-Nein. Kiana steht Nutzerinnen und Nutzern mit einem geschäftlichen DB Kundenkonto auf bahn.de derzeit nicht zur Verfügung.
+Nein. Kiana steht Nutzerinnen und Nutzern mit einem geschäftlichen DB Kundenkonto auf bahn.de derzeit **nicht** zur Verfügung.
 
-Der KI-Chatbot befindet sich aktuell in einer Testphase. Kiana wird nur eingeloggten Kundinnen und Kunden mit einem privaten DB Kundenkonto auf bahn.de ausgespielt.
+Der KI-Chatbot befindet sich aktuell in einer Testphase. Kiana wird nur eingeloggten Kundinnen und Kunden **mit einem privaten DB Kundenkonto** auf bahn.de und im DB Navigator ausgespielt. Im DB Navigator steht Kiana aktuell nur einem Teil der eingeloggten Nutzerinnen und Nutzern zur Verfügung, wenn ihre gebuchte oder gemerkte Reise von einer Störung beeinträchtigt ist – beispielsweise wenn durch eine Verspätung ein Anschluss nicht erreichbar ist, bei einem Halt- oder Zugausfall oder einer Streckensperrung.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-bb)
 
- Kann ich über den Chatbot Kiana direkt mit dem Kundenservice chatten?
+ Kann der KI-Chatbot Kiana Tickets für mich buchen oder meine gebuchten Reisen anpassen?
 ----------
 
-Nein. Kiana ist ein KI-basierter Chatbot, der automatisiert Antworten auf Ihre Fragen bereitstellt. Eine direkte Kommunikation mit oder Weiterleitung an Mitarbeitende unseres Kundenservices ist über Kiana nicht möglich.
+Nein. Der KI-Chatbot Kiana kann keine Tickets buchen und keine gebuchten Reisen ändern oder stornieren.
 
-Wenn Ihr Anliegen eine persönliche Prüfung oder Bearbeitung durch den Kundenservice der Deutschen Bahn erfordert, verweist Kiana auf die passenden Kontaktmöglichkeiten, beispielsweise ein Kontaktformular oder eine Telefonnummer.
+Kiana kann auf gebuchte Tickets und gemerkte Reisen zugreifen, um Ihnen Informationen und individuelle Unterstützung zu Ihrer Reise zu geben. Kiana kann Ihnen erklären, wie Sie eine Buchung, Umbuchung oder Stornierung selbst vornehmen.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-buchen)
+
+ Welche Daten nutzt der KI-Chatbot Kiana?
+----------
+
+Wenn Sie Ihre Zustimmung erteilen, kann Kiana bestimmte Informationen aus Ihrem DB Kundenkonto nutzen, um Ihnen bei Fragen zu Ihrer Reise individuell zu helfen. Zu diesen Informationen gehören die Auftragsdaten von gebuchten und gemerkten Reisen sowie Ihr Vor- und Nachname.
+
+Kiana verarbeitet Ihre Texteingaben sowie die in Text umgewandelten Spracheingaben aus dem Chat, um Ihre Anfragen zu beantworten. Die Eingaben werden nicht dauerhaft gespeichert.
+
+Weitere Informationen finden Sie in den Nutzungsbedingungen und unseren Datenschutzhinweisen.
+
+* [Zu den Nutzungsbedingungen von Kiana](https://www.bahn.de/nutzungsbedingungen/besondere-nutzungsbedingungen-db-kiana)
+* [Zu den Datenschutzhinweisen vom DB Kundenkonto](https://www.bahn.de/datenschutz/datenschutz-kundenkonto)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-daten)
+
+ Kann ich Kiana deaktivieren, wenn ich keine KI-Assistenz möchte?
+----------
+
+Ja. Sie können den KI-Chatbot Kiana in Ihrem DB Kundenkonto unter "Newsletter & Services" jederzeit deaktivieren.
+
+Kiana wird aktiv, wenn Sie den KI-Chatbot auf bahn.de und im DB Navigator öffnen. Vor der erstmaligen Nutzung müssen Sie den Nutzungsbedingungen zustimmen. Es gelten unsere Datenschutzhinweise.
+
+* [Zu den Nutzungsbedingungen von Kiana](https://www.bahn.de/nutzungsbedingungen/besondere-nutzungsbedingungen-db-kiana)
+* [Zu den Datenschutzhinweisen vom DB Kundenkonto](https://www.bahn.de/datenschutz/datenschutz-kundenkonto)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-deaktivieren)
+
+ Nutzt der KI-Chatbot Kiana Echtzeit-Informationen?
+----------
+
+Ja. Kiana greift auf aktuelle Echtzeit-Informationen zurück, um Sie im Störungsfall zu unterstützen, beispielsweise wenn durch eine Verspätung ein Anschluss nicht erreichbar ist, bei einem Halt- oder Zugausfall oder einer Streckensperrung.
+
+Kiana verfügt über dieselben Echtzeit-Informationen, die Ihnen im DB Navigator und auf bahn.de zur Verfügung stehen.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-echtzeit)
+
+ Kann ich über den KI-Chatbot Kiana direkt mit dem Kundenservice chatten?
+----------
+
+Nein. Kiana ist ein KI-gestützter Chatbot, der automatisiert Antworten auf Ihre Fragen bereitstellt. Eine direkte Kommunikation mit oder Weiterleitung an Mitarbeitende unseres Kundenservices ist über Kiana nicht möglich.
+
+Wenn Ihr Anliegen eine persönliche Prüfung oder Bearbeitung durch den Kundenservice der Deutschen Bahn erfordert, verweist Kiana auf die passenden Kontaktmöglichkeiten, beispielsweise ein Kontaktformular oder eine Telefonnummer. Der bis dahin erfolgte Chat-Verlauf wird nicht weitergeleitet. Bei Kontaktaufnahme mit dem Kundenservice müssen Sie Ihr Anliegen erneut schildern.
 
 * [Zur Hilfe & Kontakt-Seite](https://www.bahn.de/hilfe)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-kundenservice)
 
- Warum kann ich Kiana nur nutzen, wenn ich eingeloggt bin?
+ Warum kann ich den KI-Chatbot Kiana nur nutzen, wenn ich eingeloggt bin?
 ----------
 
-Der KI-Chatbot Kiana befindet sich aktuell in einer Testphase. Kiana wird nur eingeloggten Kundinnen und Kunden mit einem privaten DB Kundenkonto auf bahn.de angezeigt.
+Der KI-Chatbot Kiana befindet sich aktuell in einer Testphase. Kiana wird nur eingeloggten Kundinnen und Kunden mit einem privaten DB Kundenkonto auf bahn.de und im DB Navigator angezeigt. Im DB Navigator wird Kiana aktuell nur einem Teil eingeloggter Nutzerinnen und Nutzern im Störungsfall angezeigt, beispielsweise wenn durch eine Verspätung ein Anschluss nicht erreichbar ist, bei einem Halt- oder Zugausfall oder einer Streckensperrung.
 
-Der Login ist erforderlich, damit Sie den Nutzungsbedingungen und Datenschutzhinweisen zustimmen können.
+Sie müssen sich einloggen, damit Sie den Nutzungsbedingungen von Kiana zustimmen können.
+
+* [Zu den Nutzungsbedingungen von Kiana](https://www.bahn.de/nutzungsbedingungen/besondere-nutzungsbedingungen-db-kiana)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-login)
+
+ Warum wird mir der KI-Chatbot Kiana im DB Navigator nicht (mehr) angezeigt?
+----------
+
+Der KI-Chatbot Kiana befindet sich aktuell in einer Testphase und steht im DB Navigator einer Testgruppe zur Verfügung. Voraussetzung ist, dass Sie mit einem privaten DB Kundenkonto eingeloggt sind und eine Störung bei Ihrer gebuchten oder gemerkten Reise vorliegt, beispielsweise wenn durch eine Verspätung ein Anschluss nicht erreichbar ist oder bei einem Halt- oder Zugausfall.
+
+Auch wenn diese Voraussetzungen erfüllt sind, wird Ihnen Kiana während der Testphase unter Umständen nicht bei jeder Störung angezeigt, da die Testgruppe zufällig ausgewählt wird.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-nicht-mehr-angezeigt)
+
+ Wo kann ich den KI-Chatbot Kiana im DB Navigator finden?
+----------
+
+Der KI-Chatbot Kiana befindet sich aktuell in einer Testphase und wird nur einem Teil eingeloggter Privatkundinnen und -kunden im DB Navigator angezeigt.
+
+Voraussetzung ist, dass die gebuchte oder gemerkte Reise durch eine Störung beeinträchtigt ist – beispielsweise wenn durch eine Verspätung ein Anschluss nicht erreichbar ist, bei einem Halt- oder Zugausfall oder einer Streckensperrung.
+
+In einem solchen Störungsfall finden Nutzerinnen und Nutzer der Testgruppe Kiana im Menübereich "Reisen" über Ihr gebuchtes bzw. gemerktes Ticket oder über die Reisevorschau. Der Einstieg zu Kiana erfolgt über das blaue Kiana-Icon (Sprechblasen-Symbol).
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/chatbot-kiana-wo)
 
  Darf ich dienstlich gesammelte BahnBonus Punkte privat nutzen?
 ----------
