@@ -4003,16 +4003,20 @@ Es gelten außerdem die Regeln der Landestarife, Verkehrsverbünde und Verkehrsu
  Mein Deutschland-Ticket wird in der App DB Navigator nicht mehr angezeigt. Was kann ich tun?
 ----------
 
-Sollten Sie Ihr Handy-Ticket nicht mehr sehen, können Sie es jederzeit unter "Reisen" mit der Abonummer aus Ihrer Aktivierungsmail neu hinzufügen.
+Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen. Ihre Abo-/Vertragsnummer finden Sie auch im Buchungstext auf Ihrem Kontoauszug oder in der Aboverwaltung, wenn Sie sich mit dem identischen DB Kundenkonto anmelden, das Sie für die Online-Bestellung genutzt haben.
 
-Bitte beachten Sie: Bei einer Neubestellung des Abos entstehen Ihnen Kosten für den neuen Abovertrag. Schließen Sie einen neuen Vertrag nur ab, wenn Sie den alten zum Vertragsbeginn eines neuen gekündigt haben.
+Andere Deutschland-Tickets und Abos können Sie über den Link in der Aktivierungsmail, im Aboportal beziehungsweise unter "Meine Reisen" über das Plus-Symbol mit Ihren Daten hinzufügen.
 
-* Öffnen Sie "Reisen". Tippen Sie auf "+" (oben rechts im Bildschirm).
-* Geben Sie die Ticketinformationen (Abonummer und Nachname) ein.
+Prüfen Sie die Schreibweise Ihrer Angaben, mögliche Leerzeichen und die aktuelle App-Version.
 
-Ihre Abo-/Vertragsnummer finden Sie auch im Buchungstext auf Ihrem Kontoauszug oder in der Aboverwaltung, wenn Sie sich mit dem identischen DB Kundenkonto anmelden, das Sie für die Online-Bestellung genutzt haben.
+Chipkarten können nicht als Handy-Ticket hinzugefügt werden.
+
+Sollten Sie weiterhin Probleme mit der Anzeige haben, wenden Sie sich bitte über das Kontaktformular an den Kundensupport. Geben Sie hier die Version Ihrer App und hilfreiche Screenshots an.
 
 * [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
+* [Informationen zum begrenzten Gerätewechsel](https://www.bahn.de/faq/begrenzung-uebertragung)
+* [Digitales Abo: Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
+* [Zum Kontaktformular](https://abo.bahn.de/kontakt/support_handyticket)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-im-db-navigator-nicht-angezeigt)
 
@@ -6305,7 +6309,7 @@ Es ist kein Login für das Hinzufügen oder Aktualisieren des Handy-Tickets erfo
  Warum wird das Handy-Ticket für mein Abo (Deutschland-Ticket) nicht im DB Navigator angezeigt?
 ----------
 
-Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen.
+Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen. Ihre Abo-/Vertragsnummer finden Sie auch im Buchungstext auf Ihrem Kontoauszug oder in der Aboverwaltung, wenn Sie sich mit dem identischen DB Kundenkonto anmelden, das Sie für die Online-Bestellung genutzt haben.
 
 Andere Deutschland-Tickets und Abos können Sie über den Link in der Aktivierungsmail, im Aboportal beziehungsweise unter "Meine Reisen" über das Plus-Symbol mit Ihren Daten hinzufügen.
 
@@ -6527,7 +6531,7 @@ Bei einer Neubestellung wird Ihr Abo automatisch mit dem verwendeten DB Kundenko
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/ich-finde-mein-abo-im-aboportal-nicht-wie-kann-das-sein)
 
- Ich habe kein Smartphone – kann ich die digitale BahnCard trotzdem nutzen?
+ Ich habe kein Smartphone - kann ich die digitale BahnCard 25/50 trotzdem nutzen?
 ----------
 
 Ja. Sie finden das Ersatzdokument als PDF-Dokument in Ihrem DB Kundenkonto. Dieses Dokument können Sie ausdrucken und bei Ihrer Bahnreise mitführen.
@@ -9395,17 +9399,13 @@ Die Probe BahnCard 50 verlängert sich automatisch um ein Jahr, sofern sie nicht
  Läuft die Senioren BahnCard in ein Abo über?
 ----------
 
-Ihre Senioren BahnCard können Sie bis zu 4 Wochen vor Laufzeitende in Textform oder online kündigen.
+Sie können Ihre Senioren BahnCard bis zu 4 Wochen vor Laufzeitende in Textform kündigen. In Ihrem [DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/bahncard) kündigen Sie am einfachsten.
 
-Nutzen Sie für die Online-Kündigung einfach Ihr DB Kundenkonto:
+So kündigen Sie [online](https://www.bahn.de/buchung/kundenkonto/bahncard):
 
-1. Loggen Sie sich in Ihr [Kundenkonto](https://www.bahn.de/link_bc-selfservices)ein.
-2. Klicken Sie danach im Bereich "BahnCard" am BahnCard-Vertrag auf "Optionen". Sie erhalten dort die Information, ob eine Kündigung möglich ist.
-3. Ist die Kündigung möglich, bestätigen Sie den Button „BahnCard kündigen“.
-
-Die Kündigungsbestätigung wird an Ihre hinterlegte E-Mail-Adresse gesendet.
-
-[Rückfragen zum Abo](https://www.bahn.de/hilfe#/bahncard)
+* Im Bereich "BahnCard" am BahnCard-Vertrag klicken Sie auf "Optionen".
+* Folgen Sie den Schritten.
+*  Die Kündigungsbestätigung wird an Ihre hinterlegte E-Mail-Adresse gesendet.
 
 [Zum Kundenkonto](http://www.bahn.de/link_bc-selfservices)
 
@@ -15664,7 +15664,7 @@ Bitte beachten Sie:
 
 * Sie können das Kontingent für Sitzplatzreservierungen oder die Mitnahme eines Fahrrads ohne Ticketkauf verwenden.
 * Das Kontingent ist gültig für alle nicht reservierungspflichtigen Züge der Deutschen Bahn AG.
-* Nicht eingelöste Kontingente verfallen mit dem Gültigkeitsende der BahnCard bzw. mit der Kündigung der BahnCard. Bitte buchen Sie Ihre Sitzplätze direkt eingeloggt in Ihrem DB Kundenkonto.
+* Nicht eingelöste Kontingente verfallen mit dem Gültigkeitsende der BahnCard bzw. mit der Kündigung der BahnCard. Bitte buchen Sie Ihre Reservierungen direkt eingeloggt in Ihrem DB Kundenkonto.
 
 [Weitere Informationen zur BahnCard 100](https://www.bahn.de/angebot/bahncard/bahncard100)
 

@@ -42,10 +42,6 @@ Wenn Sie die Fahrradmitnahme nicht vorab gebucht haben, können Sie das Fahrrad 
 
 Sie können sich auch an die DB Reisezentren, DB Agenturen oder die Service-Rufnummer [030 2970](tel:+49302970) wenden. Im Zug können Sie kein Fahrradticket kaufen.
 
-**Hinweis für BahnCard 100-Inhaber:innen**
-
-Wenden sich direkt an die Service-Rufnummer [030 586020900](tel:+4930586020900) oder an unsere DB Reisezentren. So können Sie für Ihre kostenfreie Fahrradmitnahme einen Stellplatz reservieren.
-
 **Gruppen ab 6 Personen**
 
 Sie können Ihre Fahrradkarten nicht online buchen. Kontaktieren Sie unsere DB Verkaufsstellen oder rufen Sie die Servicenummer unter [030 2970](tel:+49302970) an.
@@ -1817,7 +1813,7 @@ Die Mitnahme von Begleitpersonen ist erlaubt, wenn im Schwerbehindertenausweis e
 
 Wir halten außerdem für Sie ein **praktisches Knietablett** bereit, womit u.a. Gläser rutschfest transportiert werden können. **Sprechen Sie hierzu unser Lounge-Team gerne an!**
 
-Weitere Informationen zur [DB Lounge](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/zug/db-lounge)
+Weitere Informationen zur [DB Lounge](https://www.bahn.de/service/zug/db-lounge)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/dblounge-zutritt-rollstuhlfahrer)
 
@@ -2262,7 +2258,7 @@ Zu Zügen des Fernverkehrs der Deutsche Bahn AG werden für Reisende im Rollstuh
 * Dieser Zug ist mit einem integrierten Fahrzeug-Hublift ausgestattet (ICE 3neo).
 * Die Bedienung des Fahrzeug-Hubliftes erfolgt durch das Zugpersonal.
 
-Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7B7ff820b8-0f74-448c-9db1-f0db49b21fa3%7D,repository:%7Bwebsite%7D,provider:%7Bjcr%7D,path:%7B/next-bahn/de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung%7D%7D%7D). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
+Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-einstieg-mit-zugpersonal)
 
@@ -2273,7 +2269,7 @@ Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Rei
 * Die Bedienung des Fahrzeug-Hubliftes erfolgt durch das Zugpersonal.
 * Situationsbedingt kann es notwendig werden, dass für den Einstieg bzw. Ausstieg alternativ der Bahnsteig-Hublift durch das Servicepersonal am Bahnhof bedient wird; dies entscheidet der Mitarbeitende vor Ort. Daher empfehlen wir eine Anmeldung.
 
-Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7B7ff820b8-0f74-448c-9db1-f0db49b21fa3%7D,repository:%7Bwebsite%7D,provider:%7Bjcr%7D,path:%7B/next-bahn/de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung%7D%7D%7D). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
+Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-einstieg-mit-zugpersonal-anmeldung-empfohlen)
 
@@ -2284,7 +2280,7 @@ Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Rei
 * Für den Einstieg bzw. Ausstieg wird der Bahnsteig-Hublift durch das Servicepersonal am Bahnhof bedient.
 * Bitte melden Sie sich an.
 
-Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7B7ff820b8-0f74-448c-9db1-f0db49b21fa3%7D,repository:%7Bwebsite%7D,provider:%7Bjcr%7D,path:%7B/next-bahn/de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung%7D%7D%7D). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
+Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-einstieg-mit-zugpersonal-mit-anmeldung)
 
@@ -2295,7 +2291,7 @@ Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Rei
 * Einstieg bzw. Ausstieg mit Rollstuhl ist an vielen Bahnhöfen stufenfrei möglich.
 * Ist doch einmal eine Höhendifferenz zwischen Zug und Bahnsteig vorhanden, dann wird eine im Zug mitgeführte Rampe durch das Zugpersonal zur Überbrückung genutzt/angelegt.
 
-Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/faq/pk/$%7Blink:%7Buuid:%7B7ff820b8-0f74-448c-9db1-f0db49b21fa3%7D,repository:%7Bwebsite%7D,provider:%7Bjcr%7D,path:%7B/next-bahn/de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung%7D%7D%7D). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
+Auch wenn keine Verpflichtung besteht, ihre Reisen anzumelden, empfehlen wir Reisenden im Rollstuhl eine Voranmeldung der gewünschten Reise über unsere [Mobilitätsservice-Zentrale (MSZ)](https://www.bahn.de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung). Dies gibt Ihnen zusätzliche Planungssicherheit und ermöglicht uns eine bestmögliche Vorbereitung.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrplaninformationen-einstieg-selbstaendig-mit-zugpersonal)
 
@@ -2406,6 +2402,27 @@ Die Fahrradtageskarte Niedersachsen kostet 7 Euro pro Rad und Tag. Sie ist nur 
 [Jetzt auswählen](https://www.bahn.de/buchung/katalog/REGIONALEANGEBOTE/LTNRADL00001O201)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrrad-niedersachsen-kosten)
+
+ Was muss ich wissen, wenn ich mein Fahrrad innerhalb des Niedersachsentarifs mitnehmen möchte?
+----------
+
+Beachten Sie bei der Fahrrad-Mitnahme:
+
+* im Geltungsbereich des Niedersachsentarifs
+* in den dafür vorgesehenen Bereichen im Zug (bei ausreichenden Platzkapazitäten)
+* am Geltungstag von 0 Uhr bis 3 Uhr des Folgetages bzw. bis zur letzten, im Fahrplan als Nachtzug gekennzeichneten Fahrt
+* Es besteht keine Gewähr für die Fahrradmitnahme im Zug.
+* Fahrgäste mit Kinderwagen und Rollstühlen haben Vorrang vor Fahrrädern.
+* Im Zweifelsfall entscheidet das Betriebs- und Kontrollpersonal im Zug.
+* Im Schienenersatzverkehr mit Bussen ist die Fahrradmitnahme nicht möglich.
+
+* [Weitere Infos auf niedersachsentarif.de](https://www.niedersachsentarif.de/fahrkarten/fahrradtageskarte)
+
+[Weitere Informationen zur Fahrrad-Tageskarte Niedersachsen](https://www.bahn.de/angebot/zusatzticket/fahrrad/tageskarte-niedersachsen)
+
+[Jetzt auswählen](https://www.bahn.de/buchung/katalog/REGIONALEANGEBOTE/LTNRADL00001O201)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrrad-niedersachsen-niedersachsentarif)
 
  Kann ich die Fahrradtageskarte Niedersachsen stornieren?
 ----------
@@ -3016,7 +3033,7 @@ Es ist kein Login für das Hinzufügen oder Aktualisieren des Handy-Tickets erfo
  Warum wird das Handy-Ticket für mein Abo (Deutschland-Ticket) nicht im DB Navigator angezeigt?
 ----------
 
-Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen.
+Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen. Ihre Abo-/Vertragsnummer finden Sie auch im Buchungstext auf Ihrem Kontoauszug oder in der Aboverwaltung, wenn Sie sich mit dem identischen DB Kundenkonto anmelden, das Sie für die Online-Bestellung genutzt haben.
 
 Andere Deutschland-Tickets und Abos können Sie über den Link in der Aktivierungsmail, im Aboportal beziehungsweise unter "Meine Reisen" über das Plus-Symbol mit Ihren Daten hinzufügen.
 
@@ -3071,7 +3088,7 @@ Voraussetzung ist, dass die angegebene Reiseverbindung geeignet ist. Besonders f
 
 Wir helfen Ihnen bei der Buchung von Fahrkarten sowie Sitzplatz- und Rollstuhlplatzreservierungen. Dabei ermitteln wir die für Sie günstigsten Reiseverbindungen, bei Bedarf mit möglichst wenigen Umstiegen und ausreichenden Umsteigezeiten.
 
-Weitere Informationen erhalten Sie über die verlinkte Seite ["Buchung von Fahrkarten und Reservierungen über die Mobilitätsservice-Zentrale"](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung/buchung-fahrkarten-reservierungen-msz).
+Weitere Informationen erhalten Sie über die verlinkte Seite ["Buchung von Fahrkarten und Reservierungen über die Mobilitätsservice-Zentrale"](https://www.bahn.de/service/individuelle-reise/barrierefrei/reiseplanung-und-beratung/buchung-fahrkarten-reservierungen-msz).
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/hilfe-bei-fahrkarten-buchung)
 
@@ -3080,7 +3097,7 @@ Weitere Informationen erhalten Sie über die verlinkte Seite ["Buchung von Fahrk
 
 Wir beantworten Fragen zu Ihren Fahrgastrechten oder zu den Regelungen für den Zugang zu den Zügen und zu den Bahnhöfen.
 
-[Mehr zu Fahrgastrechten für Fahrgäste mit Mobilitätseinschränkungen](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/individuelle-reise/barrierefrei/barrierefrei-fahrgastrechte)
+[Mehr zu Fahrgastrechten für Fahrgäste mit Mobilitätseinschränkungen](https://www.bahn.de/service/individuelle-reise/barrierefrei/barrierefrei-fahrgastrechte)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/hilfe-im-fahrgastrechtefall)
 
@@ -4816,10 +4833,10 @@ Ja, dies ist auch ohne die BahnBonus App möglich. Sie finden die PrämienWelt a
  Was muss ich bei der Online-Buchung beachten, wenn ich eine Hilfeleistung benötige?
 ----------
 
-Die Anmeldung einer *Hilfeleistung* erfolgt nicht automatisch mit der Ticketbuchung. Wenn Sie bei Ihrer Reise Unterstützung brauchen, informieren Sie sich vor der Ticketbuchung:
+Die Anmeldung einer **Hilfeleistung** erfolgt nicht automatisch mit der Ticketbuchung. Wenn Sie bei Ihrer Reise Unterstützung brauchen, informieren Sie sich vor der Ticketbuchung:
 
 * Über die Barrierefreiheit am Bahnhof und die Anwesenheit mobiler Service-Mitarbeitenden und deren Servicezeiten auf [db.info](https://db.info.de/).
-* Über die Ein- und Ausstiegssituation in den Zug auf bahn.de oder im DB Navigator in den Verbindungsdetails unter „Fahrtinformationen“.
+* Über die Ein- und Ausstiegssituation in den Zug auf bahn.de oder im DB Navigator in den Verbindungsdetails unter "Fahrtinformationen".
 
 Alternativ können Sie sich auch and die Mobilitätsservice-Zentrale wenden**.**
 
@@ -5283,7 +5300,7 @@ Bitte achten Sie darauf, dass Sie in reservierungspflichtigen Zügen nicht ohne 
 
 In vielen Bundesländern bieten wir mit unseren Video-Reisezentren persönlichen Service für Sie. Die Video-Kabinen sind für Rollstuhlfahrer geeignet.
 
-[Weitere Informationen zu den Video-Reisezentren](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/informationen-buchung/verkaufsstellen/video-reisezentrum)
+[Weitere Informationen zu den Video-Reisezentren](https://www.bahn.de/service/informationen-buchung/verkaufsstellen/video-reisezentrum)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/rollstuhl-eignung-video-reisezentrum)
 
@@ -5978,7 +5995,7 @@ Der Transport von einem Gepäckstück mit maximal 20 kg Gewicht ist im Rahmen de
 
 Wenn Sie Ihre Koffer vorschicken möchten, vermitteln wir Ihnen gern den Hermes Gepäckversand. Unser Partner holt Ihre Koffer von zuhause ab und liefert sie an Ihr Reiseziel.
 
-Hier erhalten Sie weitere [Informationen zum Hermes Gepäckversand](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/angebot/zusatzticket/hermes-gepaeckversand).
+Hier erhalten Sie weitere [Informationen zum Hermes Gepäckversand](https://www.bahn.de/angebot/zusatzticket/hermes-gepaeckversand).
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/unterstuetzung-reisegepaeck)
 
@@ -6113,7 +6130,7 @@ Details zu den Voraussetzungen können Sie der folgenden Aufstellung entnehmen.
 
 Alle wichtigen Informationen zu den Vorrangplätzen in unseren Zügen erhalten Sie über den folgenden Link:
 
-[Informationen und Liste der Wagen und Plätze](https://cms-author-prd-default.dbv4.comp.db.de/next-bahn-de/service/zug/ice-sitzplaetze/vorrangplaetze)
+[Informationen und Liste der Wagen und Plätze](https://www.bahn.de/service/zug/ice-sitzplaetze/vorrangplaetze)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorrangplaetze-mobilitaetseingeschraenkte-reisende)
 

@@ -1,3 +1,9 @@
+2026-12-09:
+  * agnostics - Fix zombie spawned processes
+  * pplug-menu - Prevent zombie editor processes
+  * pplug-netman - Prevent zombie rpcc process
+  * rp-bookshelf - Better method for preventing zombie processes
+  * wfplug-imenu - Prevent zombie editor processes
 2026-12-08:
   * pipanel - Fix for incorrect setting of taskbar colour in some locales
   * pplug-batt - Updated German translation

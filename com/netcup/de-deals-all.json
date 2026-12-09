@@ -477,6 +477,8 @@
 	"alternative-domains",
 	"disabled",
 	"rate-us-campaign",
+	"ticketingActive",
+	"ticketing",
 	"appleWalletActive",
 	"apple-wallet",
 	"enabled",

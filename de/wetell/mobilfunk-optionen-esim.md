@@ -84,7 +84,7 @@ Fairphone
 12. Klicke "**Weiter**"
 13. Klicke "**Fertig**"
 
-Falls du mehrere (e)SIM-Karten auf deinem Gerät nutzt, bennenne deine (e)SIM-Karte zur besseren Unterscheidung.
+Falls du mehrere (e)SIM-Karten auf deinem Gerät nutzt, benenne deine (e)SIM-Karte zur besseren Unterscheidung.
 
 War diese Antwort hilfreich?
 
@@ -109,7 +109,7 @@ iPhone
 11. Klicke "**Mobilfunktarif hinzufügen**" oder "**eSIM aktivieren**" oder "**Fortfahren**"
 12. Klicke "**Fertig**"
 
-Falls du mehrere (e)SIM-Karten auf deinem Gerät nutzt, bennenne deine (e)SIM-Karte zur besseren Unterscheidung.
+Falls du mehrere (e)SIM-Karten auf deinem Gerät nutzt, benenne deine (e)SIM-Karte zur besseren Unterscheidung.
 
 War diese Antwort hilfreich?
 
@@ -137,7 +137,7 @@ Android
 14. Schiebe "**SIM1**" auf **Aus**
 15. Bestätige mit "**OK**"
 
-Falls du mehrere (e)SIM-Karten auf deinem Gerät nutzt, bennenne deine (e)SIM-Karte zur besseren Unterscheidung.
+Falls du mehrere (e)SIM-Karten auf deinem Gerät nutzt, benenne deine (e)SIM-Karte zur besseren Unterscheidung.
 
 War diese Antwort hilfreich?
 
@@ -218,7 +218,7 @@ Was muss ich machen, wenn der QR-Code nicht funktioniert?
 Du hast den QR-Code im Mein.WEtell Bereich gefunden, aber die Installation klappt nicht?
 Folgende Tipps und Kniffe könnten dir helfen:
 
-* Starte dein Gerät auf dem die eSIM installiert werden soll vor jedem Installationsversuch neu.
+* Starte dein Gerät, auf dem die eSIM installiert werden soll, vor jedem Installationsversuch neu.
 * Prüfe, ob dein Gerät eSIM-fähig ist.
 * Prüfe, ob die eSIM bereits auf einem anderen Gerät installiert ist. Falls ja, muss sie dort zuerst gelöscht werden.
 * Prüfe, ob dein Gerät bereits die maximale Anzahl an installierten eSIM-Profilen erreicht hat.
