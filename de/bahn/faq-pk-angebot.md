@@ -22079,15 +22079,15 @@ Der Preis eines Fahrrads oder Scooters setzt sich aus dem Basistarif sowie einer
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/zusatzleistungen-bundeswehr-dienstantrittsreisen)
 
- Ich habe meine Meinung geändert. Kann ich meine bereits erteilte Zustimmung zurückziehen?
+ Ich habe meine Meinung geändert. Kann ich meine bereits erteilte Zustimmung zurückziehen? (Deutschland-Ticket)
 ----------
 
 Nein. Eine bereits erteilte Zustimmung kann aus technischen Gründen nicht mehr widerrufen werden.
-Sie können Ihr Abo aber im Abo-Portal oder in Ihrem Handy-Ticket jederzeit selbständig kündigen.
+Sie können Ihr Abo aber im Aboportal oder in Ihrem Handy-Ticket jederzeit selbständig kündigen.
 
 Alternativ können Sie über unser Kündigungsformular zum nächstmöglichen Zeitpunkt kündigen. Bitte beachten Sie dabei die tarifliche Kündigungsfrist. Ein Deutschland-Ticket-Abonnement kann **bis zum 10. Kalendertag eines Monats noch zum jeweiligen Monatsende** gekündigt werden.
 
-* [Abo verwalten](https://abo.bahn.de/)
+* [Zurm Aboportal](https://abo.bahn.de/)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/zustimmung-zurueckziehen)
 
