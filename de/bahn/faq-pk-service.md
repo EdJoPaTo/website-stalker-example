@@ -9322,7 +9322,7 @@ Diese Regelung gilt nicht bei stark ermäßigten Fahrkarten (z. B. Schönes-Woch
  In welchen Fällen ist die Zugbindung aufgehoben und was bedeutet das?
 ----------
 
-Bei Tickets mit Zugbindung (Sparpreisen) ist diese **Zugbindung** in **folgenden Fällen aufgehoben**:
+Bei Tickets mit Zugbindung (Sparpreisen) ist die **Zugbindung** in **folgenden Fällen aufgehoben**:
 
 * Bei **erwartbarer Verspätung am Zielort** von:
   mindestens 20 Minuten bei nationalen Reisen
@@ -9334,8 +9334,8 @@ Bei Tickets mit Zugbindung (Sparpreisen) ist diese **Zugbindung** in **folgen
 
 **Zugbindung aufgehoben bedeutet**:
 
-* Für Reisen mit Fernverkehr-Tickets: Sie können mit Ihrem ursprünglichen Ticket alle DB Fernverkehrszüge (ICE, IC/EC) und Nahverkehrszüge (RE, RB, IRE, S-Bahnen) nutzen.
-* Für Reisen mit Fahrkarten des Nahverkehrs: Sie können einen anderen Nahverkehrszug nutzen. Bei Nutzung eines höherwertigen Zugs (z.B. IC/EC, ICE) müssen Sie ein zusätzliches Ticket kaufen. Die Kosten können Sie über das Servicecenter Fahrgastrechte erstatten lassen. Diese Regelung gilt nicht für erheblich ermäßigte Fahrkarten (z.B. Deutschland-Ticket, Länder-Tickets).
+* Für Reisen mit DB Fernverkehr-Tickets: Sie können mit Ihrem ursprünglichen Ticket alle DB Fernverkehrszüge (ICE, IC/EC) und Nahverkehrszüge (RE, RB, IRE, S-Bahnen) nutzen.
+* Für Reisen mit DB Fahrkarten des Nahverkehrs: Sie können einen anderen Nahverkehrszug nutzen. Bei Nutzung eines höherwertigen Zugs (z.B. IC/EC, ICE) müssen Sie ein zusätzliches Ticket kaufen. Die Kosten können Sie über das Servicecenter Fahrgastrechte erstatten lassen. Diese Regelung gilt nicht für erheblich ermäßigte Fahrkarten (z.B. Deutschland-Ticket, Länder-Tickets).
 * Sie können eine spätere Verbindung Ihrer Wahl nutzen (z.B. später am selben Reisetag, einen Tag später oder auch erst in 3 Wochen. Dies ist bis zu einem Jahr nach ursprünglichem Reisedatum möglich).
 * Für Reisen im Fernverkehr können Sie auch eine frühere Verbindung am selben Reisetag nehmen.
 * Sie haben freie Wahl der Reiseroute. Die Reise zum auf der Fahrkarte angegebenen Zielort kann also auch über eine andere Strecke führen.
@@ -9346,7 +9346,7 @@ Bei Tickets mit Zugbindung (Sparpreisen) ist diese **Zugbindung** in **folgen
 * Wählen Sie bitte nur Züge derselben Beförderer, die Sie ursprünglich gebucht hatten (z.B. DB, SNCF, ÖBB, etc.).
 * Falls Sie einen reservierungspflichtigen Zug gebucht hatten (durch ein „R"-Symbol an der Zugnummer im Fahrplan gekennzeichnet), ist Ihre bisherige Sitzplatzreservierung nur für den ursprünglich gebuchten Zug gültig. Wenn Sie einen anderen Zug nehmen, können Sie für diesen Zug einen neuen Sitzplatz kostenpflichtig selbst auf der Seite [www.bahn.de/sitzplatzreservierung](https://www.bahn.de/angebot/zusatzticket/sitzplatzreservierung) oder im DB Navigator buchen und die Kosten Ihrer ursprünglichen nicht genutzten Sitzplatzreservierung im Servicecenter Fahrgastrechte zur Erstattung einreichen. Alternativ erhalten Sie eine neue Sitzplatzreservierung kostenfrei in einem DB Reisezentrum.
 
-Hinweis: Bei Fahrkarten mit Zugbindung (z. B. Sparpreisen) ist diese automatisch aufgehoben.
+Hinweis: Bei DB Fahrkarten mit Zugbindung (z. B. Sparpreisen) ist diese automatisch aufgehoben.
 
 * [bahn.de/fahrgastrechte](https://www.bahn.de/service/informationen-buchung/fahrgastrechte)
 
