@@ -1,5 +1,3 @@
-WEtell - WEtell
-
 [für dich](https://www.wetell.de/)[für Business](https://www.wetell.de/fuer-business)
 
 [Login](https://mein.wetell.de/)

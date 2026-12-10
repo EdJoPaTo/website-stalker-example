@@ -469,8 +469,8 @@ sites:
 
   - url: https://www.wetell.de/
     editors:
-      # - css_select: body
-      - css_remove: img, noscript, script, style
+      - css_select: body
+      - css_remove: img, noscript, script, style, div:has(> div[data-faq-feedback])
       - html_url_canonicalize
       - html_markdownify
   - url: https://www.wetell.de/service/faq/
@@ -484,21 +484,22 @@ sites:
       - html_markdownify
   - url:
       - https://www.wetell.de/community/spotlight/
+      - https://www.wetell.de/rechtliches/leichte-sprache
       - https://www.wetell.de/warum-wetell/
-      - https://www.wetell.de/service/
-      - https://www.wetell.de/mobilfunk/optionen/esim/
     editors:
       - css_select: main
-      - css_remove: nav, img, noscript, script, style
+      - css_remove: nav, img, noscript, script, style, div:has(> div[data-faq-feedback])
       - html_url_canonicalize
       - html_markdownify
   - url:
+      - https://www.wetell.de/mobilfunk/optionen/esim/
+      - https://www.wetell.de/service/
       - https://www.wetell.de/service/downloads/
       - https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/
       - https://www.wetell.de/warum-wetell/wirtschaft-aufmischen/
     editors:
       - css_select: main
-      - css_remove: nav, img, noscript, script, style
+      - css_remove: nav, img, noscript, script, style, div:has(> div[data-faq-feedback])
       - css_tag_replace:
           selector: button
           replace: h4

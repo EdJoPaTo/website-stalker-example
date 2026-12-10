@@ -68,7 +68,7 @@ Beachte dabei, dass die Installation bei Android Geräten leicht variieren kann.
 Schritt für Schritt Anleitungen
 ----------
 
-Fairphone
+#### Fairphone ####
 
 1. Entferne die alte SIM-Karte oder lösche die alte eSIM vom Gerät
 2. Öffne an einem anderen Gerät den **eSIM QR-Code** in deinem **WEtell Kund\*innenbereich**
@@ -86,15 +86,7 @@ Fairphone
 
 Falls du mehrere (e)SIM-Karten auf deinem Gerät nutzt, benenne deine (e)SIM-Karte zur besseren Unterscheidung.
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-iPhone
+#### iPhone ####
 
 1. Entferne die alte SIM-Karte oder lösche die alte eSIM vom Gerät
 2. Öffne an einem anderen Gerät den **eSIM QR-Code** in deinem **WEtell Kund\*innenbereich**
@@ -111,15 +103,7 @@ iPhone
 
 Falls du mehrere (e)SIM-Karten auf deinem Gerät nutzt, benenne deine (e)SIM-Karte zur besseren Unterscheidung.
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Android
+#### Android ####
 
 1. Entferne die alte SIM-Karte oder lösche die alte eSIM vom Gerät
 2. Öffne an einem anderen Gerät den **eSIM QR-Code** in deinem **WEtell Kund\*innenbereich**
@@ -139,15 +123,7 @@ Android
 
 Falls du mehrere (e)SIM-Karten auf deinem Gerät nutzt, benenne deine (e)SIM-Karte zur besseren Unterscheidung.
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Galaxy Watch
+#### Galaxy Watch ####
 
 1. Entferne die alte SIM-Karte oder lösche die alte eSIM vom Gerät
 2. Öffne die **Galaxy Wearable-App** auf dem gekoppelten Smartphone.
@@ -157,15 +133,7 @@ Galaxy Watch
 
 Möchtest du im Nachhinein noch eine eSIM aktivieren, wähle in der Galaxy Wearable App "Mobiltarife" aus. Scanne den QR-Code von deinem Netzanbieter. Wähle "Code verwenden" und folge den Anweisungen.
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Apple Watch
+#### Apple Watch ####
 
 1. Entferne die alte SIM-Karte oder lösche die alte eSIM vom Gerät
 2. Öffne die **Apple Watch-App** auf deinem gekoppelten iPhone.
@@ -174,46 +142,22 @@ Apple Watch
 5. Gib deine **6-stellige ePIN** aus deinem „Mein WEtell-Bereich“ ein.
 6. Die eSIM wird nun innerhalb weniger Minuten aktiviert.
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Laptop / Windows
+#### Laptop / Windows ####
 
 Mit Windows 10 und Windows 11 kannst du eSIM-Profile nutzen.
 Hier findest du eine Anleitung:
 [Zum Windows Support](https://support.microsoft.com/de-de/windows/verwenden-einer-esim-zum-herstellen-einer-datenverbindung-auf-ihrem-windows-pc-0e255714-f8be-b9ef-9e84-f75b05ed98a3)
-
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
 
 ---
 
 Noch ein paar Tipps
 ----------
 
-Der QR-Code wird nicht angezeigt?
+#### Der QR-Code wird nicht angezeigt? ####
 
 Versuche es mal mit einem anderen Browser (z.B.: Chrome, Firefox, Opera, Edge, Safari, …).
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Was muss ich machen, wenn der QR-Code nicht funktioniert?
+#### Was muss ich machen, wenn der QR-Code nicht funktioniert? ####
 
 Du hast den QR-Code im Mein.WEtell Bereich gefunden, aber die Installation klappt nicht?
 Folgende Tipps und Kniffe könnten dir helfen:
@@ -232,40 +176,16 @@ Folgende Tipps und Kniffe könnten dir helfen:
 
 Du kannst die eSIM auch manuell installieren. Die dazu benötigten Daten findest du im Mein.WEtell-Bereich direkt unter dem QR-Code unter „Manuelle Einrichtung ohne QR-Code“.
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Die ePIN ist nicht sichtbar?
+#### Die ePIN ist nicht sichtbar? ####
 
 Klicke auf das kleine Auge neben den Punkten, dann erscheinen die Zahlen.
 Wenn das nicht hilft, dann auch hier Browser wechseln oder Cache löschen.
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Mehr Infos?
+#### Mehr Infos? ####
 
 Du willst es ganz genau wissen oder hast noch technische Fragen?
 Dann melde dich bei unserem Service:
 [service@wetell.de](mailto:service@wetell.de)
-
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
 
 ---
 
@@ -274,7 +194,7 @@ Welche Geräte unterstützen die eSIM?
 
 Viele moderne Smartphones, Tablets und Smartwatches unterstützen bereits die eSIM-Technologie. Hier findest du eine Auswahl der beliebtesten Geräte, die mit der WEtell eSIM kompatibel sind. **(Stand: Mai 2025)**
 
-Apple Smartphones mit eSIM
+#### Apple Smartphones mit eSIM ####
 
 Alle aktuellen iPhones sind eSIM-fähig. Das erste eSIM-fähige iPhone war das iPhone XS/XS Max/XR.
 
@@ -292,15 +212,7 @@ iPhone XS, iPhone XS Max
 Ab dem iPhone XS / XR bis iPhone 12 können mehrere eSIMs gespeichert, aber nur eine eSIM aktiv genutzt werden (plus 1 x physische SIM-Karte).
 Ab iPhone 13: Dual-SIM mit 2 aktiven eSIMs ODER eSIM + physische SIM möglich
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Samsung Smartphones mit eSIM
+#### Samsung Smartphones mit eSIM ####
 
 Ab der Galaxy S20-Serie (2020) sind die Modelle eSIM-fähig (Ausnahme FE beachten).
 
@@ -315,15 +227,7 @@ Samsung Galaxy Z Fold, Z Fold 2, Z Fold 3, Z Fold 4, Z Fold 5, Z Fold 6
 
 FE-Modelle (Fan Edition) können erst ab dem Samsung Galaxy S23 FE eSIM nutzen.
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Google Smartphones mit eSIM
+#### Google Smartphones mit eSIM ####
 
 Alle Pixel-Modelle ab Pixel 3 besitzen eSIM-Funktion.
 
@@ -337,30 +241,14 @@ Google Pixel 3, Pixel 3a, Pixel 3 XL, Pixel 3a XL
 
 Ab dem Pixel 7+ (inkl. Pro) und neuer ist es möglich zwei eSIMs parallel zu nutzen.
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Xiaomi Smartphones mit eSIM
+#### Xiaomi Smartphones mit eSIM ####
 
 Xiaomi 12T Pro
 Xiaomi 13, 13 Pro, 13T, 13T Pro
 Xiaomi 14, 14 Ultra, 14T, 14T Pro
 Xiaomi 15, 15 Ultra
 
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
-
-Weitere Smartphones mit eSIM
+#### Weitere Smartphones mit eSIM ####
 
 **Asus**
 ROG Phone 9, 9 Pro
@@ -417,14 +305,6 @@ Vivo V29 Lite, V40
 
 **ZTE**
 ZTE Nubia Flip
-
-War diese Antwort hilfreich?
-
-JaNein
-
-Danke für dein Feedback!
-
-Link kopieren
 
 **Tipp:** Überprüfe die Kompatibilität deines Geräts in den Einstellungen oder im Benutzerhandbuch.
 
