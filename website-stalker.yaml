@@ -475,8 +475,8 @@ sites:
       - html_markdownify
   - url: https://www.wetell.de/service/faq/
     editors:
-      - css_select: .faq-entry
-      - css_remove: nav, img, noscript, script, style
+      - css_select: main div:has(> button[id])
+      - css_remove: nav, img, noscript, script, style, div:has(> div[data-faq-feedback])
       - css_tag_replace:
           selector: button
           replace: h4
