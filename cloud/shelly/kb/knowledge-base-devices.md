@@ -201,6 +201,7 @@ Learn everything you need about Shelly devices – features, applications and sp
 
 [Shelly smart cameras](https://kb.shelly.cloud/knowledge-base/shelly-smart-cameras)
 * [Shelly Camera](https://kb.shelly.cloud/knowledge-base/shelly-camera)
+* [Shelly Window Camera](https://kb.shelly.cloud/knowledge-base/shelly-window-camera)
 
 [Amazon-compatible devices](https://kb.shelly.cloud/knowledge-base/amazon-compatible-devices)
 * [Shelly AZ Plug](https://kb.shelly.cloud/knowledge-base/shelly-az-plug)

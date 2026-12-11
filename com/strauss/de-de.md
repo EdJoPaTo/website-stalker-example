@@ -89,6 +89,51 @@ Profi-Arbeitskleidung vom Experten
 
 [Trustpilot](https://de.trustpilot.com/review/strauss.com/de)
 
+ Engelbird X-MAS-Socke
+---
+
+ Da steckt
+Freude drin
+----------
+
+---
+
+ Spielspaß mit Engelbird
+---
+
+ exklusiv & limitiert
+---
+
+ e.s.Engelbird X-MAS-Socke
+
+ 9,98 €
+
+ (m. MwSt.)
+
+ 8,39 € (ohne MwSt.)
+
+[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
+
+[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
+
+ e.s.Engelbird X-MAS-Socke
+
+ 9,98 €
+
+ (m. MwSt.)
+
+ 8,39 € (ohne MwSt.)
+
+[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
+
+[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
+
+ NEU
+---
+
+ NEU
+---
+
  Neuheiten
 ---
 

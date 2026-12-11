@@ -196,7 +196,7 @@ WEtell nutzt das Netz der Vodafone. Damit haben wir uns für zuverlässige D-Net
 
 #### Ist 5G gefährlich für die Gesundheit? ####
 
-Nach jetzigem Stand der Forschung bringt der neue Mobilfunkstandard 5G laut [Bundesamt für Strahlenschutz keine belegbaren neuen Gesundheitsrisiken mit sich](https://www.deutschland-spricht-ueber-5g.de/magazin/die-gesundheitsrelevanten-wirkungen-sind-sehr-gut-erforscht/). Alle aktuell für 5G verwendeten Frequenzbereiche wurden bereits früher für andere Zwecke verwendet und sind gut erforscht. Eine neue Antennentechnik funkt bei Verwendung von 5G die Personen, die den Mobilfunk nutzen, direkter an. Wer gerade digitale Pause macht, bekommt dabei dann weniger Strahlung ab.
+Nach jetzigem Stand der Forschung bringt der neue Mobilfunkstandard 5G laut [Bundesamt für Strahlenschutz keine belegbaren neuen Gesundheitsrisiken mit sich](https://www.bfs.de/DE/themen/emf/mobilfunk/basiswissen/5g/5g_node.html). Alle aktuell für 5G verwendeten Frequenzbereiche wurden bereits früher für andere Zwecke verwendet und sind gut erforscht. Eine neue Antennentechnik funkt bei Verwendung von 5G die Personen, die den Mobilfunk nutzen, direkter an. Wer gerade digitale Pause macht, bekommt dabei dann weniger Strahlung ab.
 
 Die wichtigste Strahlungsquelle ist bei 5G, wie auch bei allen anderen Mobilfunkstandards, die Antenne im Handy selbst, da wir es nah bei uns tragen. Zur Reduktion der Strahlung hilft daher z.B. eine Freisprecheinrichtung oder die Verwendung von Kopfhörern beim Telefonieren, um Abstand zum Handy zu behalten.
 
@@ -511,7 +511,7 @@ Allerdings ermöglicht 5G neue Möglichkeiten, mobile Kommunikation zu nutzen. D
 
 #### Ist 5G gefährlich für die Gesundheit? ####
 
-Nach jetzigem Stand der Forschung bringt der neue Mobilfunkstandard 5G laut [Bundesamt für Strahlenschutz keine belegbaren neuen Gesundheitsrisiken mit sich](https://www.deutschland-spricht-ueber-5g.de/magazin/die-gesundheitsrelevanten-wirkungen-sind-sehr-gut-erforscht/). Alle aktuell für 5G verwendeten Frequenzbereiche wurden bereits früher für andere Zwecke verwendet und sind gut erforscht. Eine neue Antennentechnik funkt bei Verwendung von 5G die Personen, die den Mobilfunk nutzen, direkter an. Wer gerade digitale Pause macht, bekommt dabei dann weniger Strahlung ab.
+Nach jetzigem Stand der Forschung bringt der neue Mobilfunkstandard 5G laut [Bundesamt für Strahlenschutz keine belegbaren neuen Gesundheitsrisiken mit sich](https://www.bfs.de/DE/themen/emf/mobilfunk/basiswissen/5g/5g_node.html). Alle aktuell für 5G verwendeten Frequenzbereiche wurden bereits früher für andere Zwecke verwendet und sind gut erforscht. Eine neue Antennentechnik funkt bei Verwendung von 5G die Personen, die den Mobilfunk nutzen, direkter an. Wer gerade digitale Pause macht, bekommt dabei dann weniger Strahlung ab.
 
 Die wichtigste Strahlungsquelle ist bei 5G, wie auch bei allen anderen Mobilfunkstandards, die Antenne im Handy selbst, da wir es nah bei uns tragen. Zur Reduktion der Strahlung hilft daher z.B. eine Freisprecheinrichtung oder die Verwendung von Kopfhörern beim Telefonieren, um Abstand zum Handy zu behalten.
 

@@ -1,3 +1,5 @@
+2026-12-11:
+  * Routine package updates
 2026-12-09:
   * agnostics - Fix zombie spawned processes
   * pplug-menu - Prevent zombie editor processes
@@ -16,13 +18,11 @@
 2026-12-04:
   * Routine package updates
 2026-12-03:
+  * pcmanfm-pi - Improve directory resolution when run with sudo
   * pipanel - Fix for non-transparent taskbar when in dock mode and dark theme set
   * rpcc - Modify memory test to handle boards with older firmware
   * rpi-connect updated to version 2.16.0
   * rpi-eeprom updated to version 28.41
-2026-12-02:
-  * pcmanfm-pi - Improve directory resolution when run with sudo
-  * rpi-eeprom updated to version 28.40
   * Linux kernel 6.18.65 - 5eafcb4f0fe5b158f2c91895d337cbe93bc55cdb
 2026-12-01:
   * Routine package updates and changes to how the image is built

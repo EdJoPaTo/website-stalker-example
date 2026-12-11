@@ -227,7 +227,7 @@ Für ein anderes Wirtschaften.
 
 ---
 
-Wir leben unsere Werte - jeden Tag.
+Wir leben unsere Werte – jeden Tag.
 ----------
 
 [Von Menschen für Menschen:Service für dich.](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken/#service_auf_augenhoehe)

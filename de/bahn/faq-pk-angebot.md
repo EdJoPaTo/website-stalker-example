@@ -682,7 +682,11 @@ Gegenüber einem Abo wird ein Rabatt von 5 Prozent (ab 100 Teilnehmern) oder 10 
 
 Ja. Sie können Ihr Abo nach einer Kündigung reaktivieren.
 
-Die Vertragspartnerin oder der Vertragspartner kann das Abo in der Aboverwaltung über die Funktion "Abo reaktivieren" weiterlaufen lassen. Das ist bis zum letzten Tag des Gültigkeitszeitraums möglich. Wählen Sie dazu in der Aboverwaltung das betreffende Abo aus.
+Die Vertragspartnerin oder der Vertragspartner kann das betreffende Abo in der Aboverwaltung auswählen und über die Funktion "Abo reaktivieren" weiterlaufen lassen.
+
+Beginnt Ihre Abonummer mit "AB", so ist dies bis zum 10. des Vormonats möglich.
+
+Für andere Abos ist die Reaktivierung bis zum letzten Tag des Gültigkeitszeitraums möglich.
 
 Wenn Sie das Kündigungsdatum ändern möchten, reaktivieren Sie zuerst das Abo. Kündigen Sie es dann innerhalb der Kündigungsfrist erneut.
 
@@ -4000,7 +4004,7 @@ Es gelten außerdem die Regeln der Landestarife, Verkehrsverbünde und Verkehrsu
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-hunde)
 
- Mein Deutschland-Ticket wird in der App DB Navigator nicht mehr angezeigt. Was kann ich tun?
+ Mein Deutschland-Ticket oder Abo wird in der App DB Navigator nicht mehr angezeigt. Was kann ich tun?
 ----------
 
 Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen. Ihre Abo-/Vertragsnummer finden Sie auch im Buchungstext auf Ihrem Kontoauszug oder in der Aboverwaltung, wenn Sie sich mit dem identischen DB Kundenkonto anmelden, das Sie für die Online-Bestellung genutzt haben.

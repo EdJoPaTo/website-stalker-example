@@ -59,7 +59,7 @@ Um ein bereits vorhandenes Deutschland-Ticket mit diesen neuen Bedingungen in 20
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-aenderungen)
 
-###  Mein Deutschland-Ticket wird in der App DB Navigator nicht mehr angezeigt. Was kann ich tun?  ###
+###  Mein Deutschland-Ticket oder Abo wird in der App DB Navigator nicht mehr angezeigt. Was kann ich tun?  ###
 
 Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen. Ihre Abo-/Vertragsnummer finden Sie auch im Buchungstext auf Ihrem Kontoauszug oder in der Aboverwaltung, wenn Sie sich mit dem identischen DB Kundenkonto anmelden, das Sie für die Online-Bestellung genutzt haben.
 
