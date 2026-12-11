@@ -592,67 +592,48 @@ Schließen
 
 [Mobilfunk](https://www.wetell.de/mobilfunk)
 
-[Optionen](https://www.wetell.de/mobilfunk/optionen)
-
+* [Optionen](https://www.wetell.de/mobilfunk/optionen)
 * [Tarif mit Handy](https://www.wetell.de/mobilfunk/tarif-mit-handy)
 * [Wechselservice](https://www.wetell.de/mobilfunk/wechselservice)
 * [Auslandskonditionen](https://www.wetell.de/mobilfunk/auslandskonditionen)
 
 [Warum WEtell](https://www.wetell.de/warum-wetell)
 
-[Wirtschaft aufmischen](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen)
-
-[Mobilfunk neu denken](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken)
-
-[Transparente Finanzen](https://www.wetell.de/warum-wetell/transparente-finanzen)
+* [Wirtschaft aufmischen](https://www.wetell.de/warum-wetell/wirtschaft-aufmischen)
+* [Mobilfunk neu denken](https://www.wetell.de/warum-wetell/mobilfunk-neu-denken)
+* [Transparente Finanzen](https://www.wetell.de/warum-wetell/transparente-finanzen)
 
 [Service](https://www.wetell.de/service)
 
-[Kontakt](https://www.wetell.de/service/kontakt)
-
-[FAQ](https://www.wetell.de/service/faq)
-
-[App](https://www.wetell.de/service/app)
-
-[Downloads](https://www.wetell.de/service/downloads)
+* [Kontakt](https://www.wetell.de/service/kontakt)
+* [FAQ](https://www.wetell.de/service/faq)
+* [App](https://www.wetell.de/service/app)
+* [Downloads](https://www.wetell.de/service/downloads)
 
 [Community](https://www.wetell.de/community)
 
-[youtell - Freund\*innen werben](https://www.wetell.de/community/youtell)
-
-[Newsblog](https://www.wetell.de/community/newsblog)
-
-[Spotlight](https://www.wetell.de/community/spotlight)
-
-[Whitepapers](https://www.wetell.de/community/whitepapers)
-
-[Medien & Podcast](https://www.wetell.de/community/medienbeitraege-podcasts)
-
-[Funksachen](https://funksachen.wetell.de/)
+* [youtell - Freund\*innen werben](https://www.wetell.de/community/youtell)
+* [Newsblog](https://www.wetell.de/community/newsblog)
+* [Spotlight](https://www.wetell.de/community/spotlight)
+* [Whitepapers](https://www.wetell.de/community/whitepapers)
+* [Medien & Podcast](https://www.wetell.de/community/medienbeitraege-podcasts)
+* [Funksachen](https://funksachen.wetell.de/)
 
 [Rechtliches](https://www.wetell.de/rechtliches)
 
-[Datenschutz](https://www.wetell.de/rechtliches/datenschutzerklaerung)
-
-[Impressum](https://www.wetell.de/rechtliches/impressum)
-
-[AGB](https://www.wetell.de/rechtliches/agb)
-
-[Kündigung](https://www.wetell.de/rechtliches/kuendigung)
-
-[Widerruf](https://www.wetell.de/rechtliches/widerruf)
-
-[Barrierefreiheit](https://www.wetell.de/rechtliches/barrierefreiheit)
-
-[Cookie Einstellungen](https://www.wetell.de/#open_cookie_punch_modal)
+* [Datenschutz](https://www.wetell.de/rechtliches/datenschutzerklaerung)
+* [Impressum](https://www.wetell.de/rechtliches/impressum)
+* [AGB](https://www.wetell.de/rechtliches/agb)
+* [Kündigung](https://www.wetell.de/rechtliches/kuendigung)
+* [Widerruf](https://www.wetell.de/rechtliches/widerruf)
+* [Barrierefreiheit](https://www.wetell.de/rechtliches/barrierefreiheit)
+* [Cookie Einstellungen](https://www.wetell.de/#open_cookie_punch_modal)
 
 Auch wichtig
 
-[Presse](https://www.wetell.de/rechtliches/presse)
-
-[Für Affiliatepartner\*innen](https://www.wetell.de/community/affiliatepartnerin-werden)
-
-[Providerliste](https://www.wetell.de/service/providerliste)
+* [Presse](https://www.wetell.de/rechtliches/presse)
+* [Für Affiliatepartner\*innen](https://www.wetell.de/community/affiliatepartnerin-werden)
+* [Providerliste](https://www.wetell.de/service/providerliste)
 
 [Leichte Sprache](https://www.wetell.de/rechtliches/leichte-sprache)
 

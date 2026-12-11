@@ -5,6 +5,11 @@ Unternehmen, die sich für Nachhaltigkeit engagieren, sich für sozialen Wohlsta
 
 Unser Interview-Blog lässt Menschen zu Wort kommen, die sich tagtäglich dafür einsetzen, unsere Welt besser zu machen. Lies dich einfach quer durch und lerne innovativen Unternehmen und die Köpfe dahinter kennen.
 
+* [Employers for Equality](https://www.wetell.de/community/spotlight/employers-for-equality)
+  ----------
+
+  Für ein gutes Miteinander: Employers for Equality unterstützt Unternehmen mit Wissen, Events und praxisnahen Impulsen rund um Gender Equality & Diversity.
+
 * [Bridge&Tunnel](https://www.wetell.de/community/spotlight/bridgetunnel)
   ----------
 

@@ -1,79 +1,4 @@
-Neuheiten
----
-
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
- Neuzugänge
----
-
- Limited Edition
----
-
- für Groß & Klein
----
-
- Winterkomfort
-zum Wohlfühlen
-----------
-
----
-
-für Herren
-
-für Damen
-
-[für Kinder](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/?sort=newest)
-
- Neuzugänge
----
-
- Limited Edition
----
-
- für Groß & Klein
----
-
- Winterkomfort
-zum Wohlfühlen
-----------
-
----
-
-für Herren
-
-für Damen
-
-[für Kinder](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/?sort=newest)
-
-[alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
-[alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Verlängertes Umtauschrecht
----
-
- innerhalb der EU bis zum 31.01.2027
-
-Alles für den Job:
-Profi-Arbeitskleidung vom Experten
-
-==========
-
----
-
-[Trustpilot](https://de.trustpilot.com/review/strauss.com/de)
-
- Highlight-Set
+Highlight-Set
 ---
 
  4 Artikel im Set
@@ -149,6 +74,81 @@ zu jedem Set
 [alle Sets entdecken](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
 
 [](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
+
+ Verlängertes Umtauschrecht
+---
+
+ innerhalb der EU bis zum 31.01.2027
+
+Alles für den Job:
+Profi-Arbeitskleidung vom Experten
+
+==========
+
+---
+
+[Trustpilot](https://de.trustpilot.com/review/strauss.com/de)
+
+ Neuheiten
+---
+
+[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+
+ Geschenkideen
+---
+
+[](https://www.strauss.com/de/de/geschenkideen/)
+
+ % Sale
+---
+
+[](https://www.strauss.com/de/de/sale/)
+
+ Neuzugänge
+---
+
+ Limited Edition
+---
+
+ für Groß & Klein
+---
+
+ Winterkomfort
+zum Wohlfühlen
+----------
+
+---
+
+für Herren
+
+für Damen
+
+[für Kinder](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/?sort=newest)
+
+ Neuzugänge
+---
+
+ Limited Edition
+---
+
+ für Groß & Klein
+---
+
+ Winterkomfort
+zum Wohlfühlen
+----------
+
+---
+
+für Herren
+
+für Damen
+
+[für Kinder](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/?sort=newest)
+
+[alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+
+[alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
 
  Heizartikel
 ----------

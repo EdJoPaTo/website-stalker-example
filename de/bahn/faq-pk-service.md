@@ -3030,26 +3030,6 @@ Es ist kein Login für das Hinzufügen oder Aktualisieren des Handy-Tickets erfo
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/handyticket-aktualisierung)
 
- Warum wird das Handy-Ticket für mein Abo (Deutschland-Ticket) nicht im DB Navigator angezeigt?
-----------
-
-Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen. Ihre Abo-/Vertragsnummer finden Sie auch im Buchungstext auf Ihrem Kontoauszug oder in der Aboverwaltung, wenn Sie sich mit dem identischen DB Kundenkonto anmelden, das Sie für die Online-Bestellung genutzt haben.
-
-Andere Deutschland-Tickets und Abos können Sie über den Link in der Aktivierungsmail, im Aboportal beziehungsweise unter "Meine Reisen" über das Plus-Symbol mit Ihren Daten hinzufügen.
-
-Prüfen Sie die Schreibweise Ihrer Angaben, mögliche Leerzeichen und die aktuelle App-Version.
-
-Chipkarten können nicht als Handy-Ticket hinzugefügt werden.
-
-Sollten Sie weiterhin Probleme mit der Anzeige haben, wenden Sie sich bitte über das Kontaktformular an den Kundensupport. Geben Sie hier die Version Ihrer App und hilfreiche Screenshots an.
-
-* [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
-* [Zum Kontaktformular](https://abo.bahn.de/kontakt/support_handyticket)
-* [Information zum begrenzten Gerätwechsel](https://www.bahn.de/faq/begrenzung-uebertragung)
-* [Digitales Abo - Fragen und Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/handyticket-wird-nicht-angezeigt)
-
  Ich kann das Abo nicht als Handy-Ticket hinzufügen. Was kann ich tun?
 ----------
 
@@ -4263,18 +4243,10 @@ Als Inhaberin oder Inhaber eines Schwerbehindertenausweises mit Beiblatt und Wer
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kosten-erstattung-nutzung-andere-zuege)
 
- Was kostet das Ticket und wo ist es gültig?
+ Wie viel kostet das Familienticket und wo kann ich es kaufen?
 ----------
 
-**Im Fernverkehr (ICE, IC und EC):**
-
-Einfache Fahrt Fernverkehr: 59,99 Euro
-Hin‑ und Rückfahrt Fernverkehr: 99,99 Euro
-
-**Im Fernverkehr (ICE, IC und EC) und Nahverkehr:**
-
-Einfache Fahrt im Fern- und Nahverkehr 81,99 Euro.
-Hin‑ und Rückfahrt im Fahrt im Fern- und Nahverkehr 143,99 Euro
+Das DB Familienticket kann auf bahn.de, im DB Navigator oder in personenbedienten Verkaufsstellen für 99,99 Euro erworben werden. Bei Verbindungen mit einer Teilstrecke im Nahverkehr (SPNV) liegt der Preis bei 143,99 Euro. Alternativ kann eine einfache Fahrt für 59,99 Euro erworben werden (mit Nahverkehr für 81,99 Euro).
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kosten-und-gueltigkeit)
 
@@ -4741,7 +4713,7 @@ Bitte beachten Sie auch unsere Hinweise zu "Phishing – gemeinsam gegen Betrug 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/nachricht-ueber-kontozugriff)
 
- Kann ich auch mit dem Nahverkehr das Ticket nutzen?
+ Kann ich das DB Familienticket auch in Verbindung mit Nahverkehr nutzen?
 ----------
 
 Das DB Familienticket kann auch für eine Strecke mit Nahverkehr (SPNV) genutzt werden, solange die Kernstrecke im Fernverkehr zurückgelegt wird.
@@ -5233,7 +5205,7 @@ Eine Stornierung einzelner Reisender ist nicht möglich.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/reisende-stornieren-super-sparpreis-gruppe)
 
- In welcher Reisendenkonstellation kann ich das Angebot buchen?
+ In welcher Reisendenkonstellation kann ich das Angebot DB Familienticket buchen?
 ----------
 
 Das DB Familienticket ist in der Kombination 1-2 Personen ab 15 Jahre plus 1-4 Kinder buchbar. Damit das Ticket in der Verbindungsauskunft angezeigt werden kann, ist mindestens 1 Person ab 15 Jahre mit einem Kind auszuwählen.
@@ -5634,7 +5606,7 @@ Informationen zu Umtausch und Stornierung finden Sie hier:
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/stornierung-eines-gebuchten-tickets)
 
- Kann ich das Ticket auch wieder stornieren?
+ Kann ich das DB Familienticket stornieren?
 ----------
 
 Das DB Familienticket ist bis 1 Tag vor dem 1. Geltungstag gegen ein Entgelt von 10 Euro in einen Gutschein stornierbar.
@@ -6748,8 +6720,6 @@ Das DB Familienticket ist ein Angebot, das sich gezielt an Familien richtet. Mit
 
 Das Angebot ist kontingentiert. Hoch ausgelastete Zügen können von der Buchbarkeit ausgeschlossen sein.
 
-Das DB Familienticket kann auf bahn.de, im DB Navigator oder in personenbedienten Verkaufsstellen für 99,99 Euro erworben werden. Bei Verbindungen mit einer Teilstrecke im Nahverkehr (SPNV) liegt der Preis bei 143,99 Euro. Alternativ kann eine einfache Fahrt für 59,99 Euro erworben werden (mit Nahverkehr für 81,99 Euro).
-
 Das Angebot ist jeweils bis zwei Tage vor Reisebeginn erhältlich.
 
 [Weitere Informationen zum Familienticket](https://www.bahn.de/angebot/kinder/familienticket)
@@ -7357,7 +7327,7 @@ Die Mitarbeiter:innen der DB Informationen und in den DB Reisezentren bestätige
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wer-darf-auf-dem-fahrgastrechte-formular-die-verspaetung-bestaetigen)
 
- Wer kann mit dem Ticket reisen?
+ Wer kann mit dem DB Familienticket reisen?
 ----------
 
 * Mindestens 1 Erwachsener und 1 Kind müssen zusammen reisen

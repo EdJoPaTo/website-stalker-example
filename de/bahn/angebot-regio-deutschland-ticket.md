@@ -145,25 +145,6 @@ Die Deutsche Bahn informiert Sie transparent darüber, dass Bund und Länder den
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-zustimmung-warum)
 
-###  Warum wird das Handy-Ticket für mein Abo nicht im DB Navigator angezeigt?  ###
-
-Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen. Ihre Abo-/Vertragsnummer finden Sie auch im Buchungstext auf Ihrem Kontoauszug oder in der Aboverwaltung, wenn Sie sich mit dem identischen DB Kundenkonto anmelden, das Sie für die Online-Bestellung genutzt haben.
-
-Andere Deutschland-Tickets und Abos können Sie über den Link in der Aktivierungsmail, im Aboportal beziehungsweise unter "Meine Reisen" über das Plus-Symbol mit Ihren Daten hinzufügen.
-
-Prüfen Sie die Schreibweise Ihrer Angaben, mögliche Leerzeichen und die aktuelle App-Version.
-
-Chipkarten können nicht als Handy-Ticket hinzugefügt werden.
-
-Sollten Sie weiterhin Probleme mit der Anzeige haben, wenden Sie sich bitte über das Kontaktformular an den Kundensupport. Geben Sie hier die Version Ihrer App und hilfreiche Screenshots an.
-
-* [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
-* [Zum Kontaktformular](https://abo.bahn.de/kontakt/support_handyticket)
-* [Information zum begrenzten Gerätwechsel](https://www.bahn.de/faq/begrenzung-uebertragung)
-* [Digitales Abo - Fragen und Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/handyticket-wird-nicht-angezeigt)
-
 ###  Wie kann ich der Vertragsänderung zustimmen?  ###
 
 Als bestellende Person (Vertragspartner oder Vertragspartnerin) finden Sie im Aboportal beim jeweiligen Deutschland-Ticket die Funktion **"Vertragsänderung zustimmen"**. Mit einem Klick können Sie der Vertragsänderung zustimmen oder diese ablehnen.

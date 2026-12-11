@@ -4958,19 +4958,15 @@ Sie wurden im Bestellprozess und in der Bestellbestätigung bereits über die Pr
  Wie viel kostet das Deutschland-Ticket Jobticket?
 ----------
 
-Der Ausgabepreis des Deutschland-Ticket Jobtickets ist ab 1. Januar 2026 der Preis des Deutschland-Tickets (63 Euro).
+Der Ausgabepreis des Deutschland-Ticket Jobtickets ist ab 1. Januar 2027 der Preis des Deutschland-Tickets: 66,80 Euro
 
-Der Abgabepreis des Deutschland-Ticket Jobtickets ergibt sich aus dem Ausgabepreis, der um den gegenwärtigen und gesetzlich beschlossenen Rabattsatz von 5 Prozent reduziert wird. Das sind ab 1. Januar 59,85 Euro.
-
-Ab dem 1. Januar 2027 beträgt der monatliche Preis für das Deutschland-Ticket 66,80 Euro. Das Deutschland-Ticket Jobticket kostet dann 63,46 Euro pro Monat bzw. nach Abzug des Arbeitgeberzuschusses 46,76 Euro.
+Der Abgabepreis des Deutschland-Ticket Jobtickets ergibt sich aus dem Ausgabepreis, der um den gegenwärtigen und gesetzlich beschlossenen Rabattsatz von 5 Prozent reduziert wird. Das sind ab 1. Januar 2027 63,46 Euro.
 
 Dieser Rabatt wird nur dann gewährt, wenn der Arbeitgebende einen Mindestzuschuss von 25 Prozent auf den Ausgabepreis an die Mitarbeitenden gewährt.
 
+Das Deutschland-Ticket Jobticket kostet für Mitarbeitende unter den gegenwärtigen Rahmenbedingungen ab 1. Januar 2027 maximal 46,76 Euro.
+
 * [Das Deutschland-Ticket wird teurer – was muss ich jetzt tun?](https://www.bahn.de/faq/dt-jobticket-neuer-preis)
-
-[Weitere Informationen zum Deutschland-Ticket Jobticket](https://www.bahn.de/angebot/pendler/deutschland-ticket-jobticket)
-
-[Abo auswählen](https://abo.bahn.de/bestellen/?tarifid=112)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/dt-jobticket-preis)
 
@@ -6305,26 +6301,6 @@ Es ist kein Login für das Hinzufügen oder Aktualisieren des Handy-Tickets erfo
 * [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/handyticket-aktualisierung)
-
- Warum wird das Handy-Ticket für mein Abo (Deutschland-Ticket) nicht im DB Navigator angezeigt?
-----------
-
-Beginnt Ihre Deutschland-Ticket-Abonummer mit "AB", wird das Ticket nach erfolgreicher Bestellung automatisch unter "Reisen" im DB Navigator angezeigt. Ist dies nicht der Fall, stellen Sie bitte sicher, dass Sie in Ihrem DB Kundenkonto eingeloggt sind. Sollte das Abonnement für Sie durch eine andere Person abgeschlossen worden sein, können Sie das Ticket über das Plus-Symbol mit Ihrer Abonummer und Ihrem Nachnamen hinzufügen. Ihre Abo-/Vertragsnummer finden Sie auch im Buchungstext auf Ihrem Kontoauszug oder in der Aboverwaltung, wenn Sie sich mit dem identischen DB Kundenkonto anmelden, das Sie für die Online-Bestellung genutzt haben.
-
-Andere Deutschland-Tickets und Abos können Sie über den Link in der Aktivierungsmail, im Aboportal beziehungsweise unter "Meine Reisen" über das Plus-Symbol mit Ihren Daten hinzufügen.
-
-Prüfen Sie die Schreibweise Ihrer Angaben, mögliche Leerzeichen und die aktuelle App-Version.
-
-Chipkarten können nicht als Handy-Ticket hinzugefügt werden.
-
-Sollten Sie weiterhin Probleme mit der Anzeige haben, wenden Sie sich bitte über das Kontaktformular an den Kundensupport. Geben Sie hier die Version Ihrer App und hilfreiche Screenshots an.
-
-* [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
-* [Zum Kontaktformular](https://abo.bahn.de/kontakt/support_handyticket)
-* [Information zum begrenzten Gerätwechsel](https://www.bahn.de/faq/begrenzung-uebertragung)
-* [Digitales Abo - Fragen und Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/handyticket-wird-nicht-angezeigt)
 
  Ich kann das Abo nicht als Handy-Ticket hinzufügen. Was kann ich tun?
 ----------

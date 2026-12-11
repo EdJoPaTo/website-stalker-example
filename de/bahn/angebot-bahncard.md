@@ -59,7 +59,7 @@ ab 1.459 Euro
 
 ### BahnCard 100 ###
 
-**1 Jahr flexibel** deutschlandweit reisen.
+**1 Jahr flexibel** deutschlandweit reisen
 
 [Weitere Informationen](https://www.bahn.de/angebot/bahncard/bahncard100/bahncard100)
 
