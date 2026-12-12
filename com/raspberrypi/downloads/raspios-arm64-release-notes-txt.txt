@@ -1,3 +1,5 @@
+2026-12-12:
+  * Routine package updates
 2026-12-11:
   * Routine package updates
 2026-12-09:
@@ -16,8 +18,6 @@
 2026-12-05:
   * Routine package updates
 2026-12-04:
-  * Routine package updates
-2026-12-03:
   * pcmanfm-pi - Improve directory resolution when run with sudo
   * pipanel - Fix for non-transparent taskbar when in dock mode and dark theme set
   * rpcc - Modify memory test to handle boards with older firmware
