@@ -850,17 +850,6 @@ Der Preis wird bei der Buchung automatisch berechnet.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/alleinreisendes-kind-flexpreis-europa)
 
- Kann ich für mein alleinreisendes Kind einen Flexpreis Young kaufen?
-----------
-
-Nein. **Das Angebot gilt nicht für alleinreisende Kinder.** Allein reisende Kinder erhalten 50 Prozent Rabatt auf Flexpreis- oder (Super) Sparpreis-Tickets. Die Kinderermäßigung gilt jedoch nicht für die „Young“-Angebote ((Super) Sparpreis Young, Flexpreis Young).
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/alleinreisendes-kind-flexpreis-young)
-
  Kann ich für mein alleinreisendes Kind einen Normalpreis kaufen?
 ----------
 
@@ -1070,17 +1059,6 @@ Sind Sie am 1. Reisetag 65 Jahre oder älter, dann können Sie den Super Sparpre
 [Günstigen Preis finden](https://www.bahn.de/buchung/intern/start#?R=12:16:KLASSENLOS:1&BP=true)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/altersangabe-ab-65-jahre)
-
- Was bedeutet die Altersangabe "Unter 27 Jahre"?
-----------
-
-Das Angebot "Flexpreis Young" richtet sich speziell an die **junge Zielgruppe zwischen 15 und 26 Jahren**. Ausschlaggebend ist das Alter am ersten Reisetag, nicht beim Kauf des Tickets. Bei einer Hin- und Rückfahrt ist das Alter bei der ersten Fahrt (Hinfahrt) entscheidend.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/altersangabe-flexpreis-young)
 
  An welchen Stationen kann ich in Bayern mit dem Regio120-Ticket aussteigen?
 ----------
@@ -1622,17 +1600,6 @@ Bitte prüfen Sie zunächst Ihre Internetverbindung. Vergewissern Sie sich bitte
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/ausleihe-kann-nicht-beendet-werden)
 
- Ich bin unter 16 Jahren und besitze noch keinen Personalausweis. Wie kann ich mein Alter nachweisen?
-----------
-
-Generell gilt in Deutschland eine **Ausweispflicht ab 16 Jahren.** Alternativ zum Personalausweis kann aber auch ein Schülerausweis, Reisepass oder Lichtbildausweis mitgeführt werden.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/ausweis-flexpreis-young)
-
  Welche Auswertung steckt hinter den Graphen auf der Startseite?
 ----------
 
@@ -1934,19 +1901,6 @@ Mit der BahnCard 100 erhalten Sie den deutschen Streckenanteil zu 100% rabattier
 [Strecke auswählen](https://www.bahn.de/buchung/intern/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bahncard-flexpreis-europa)
-
- Bekomme ich Rabatt auf den Flexpreis Young mit der BahnCard?
-----------
-
-Ja. **Mit der BahnCard 25** gibt es **25 %** und **mit der** **BahnCard 50 50 % Rabatt** auf den Flexpreis Young.
-
-* [Weitere Informationen zur BahnCard](https://www.bahn.de/angebot/bahncard)
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bahncard-flexpreis-young)
 
  Haben Sie schon ein SEPA-Lastschriftmandat eingerichtet und trotzdem eine Mahnung für Ihre BahnCard erhalten?
 ----------
@@ -2876,6 +2830,39 @@ Ja. Ihre Berechtigung wird anhand der vorliegenden Ticket- und DB Kundenkontodat
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/berechtigung-pruefung-db-benefits)
 
+ Wo gelten die BernsteinTickets?
+----------
+
+Die BernsteinTickets sind Tagestickets und gelten am Tag des Kaufs bis 3 Uhr am nächsten Tag.
+
+Die Bus- und Bahnlinien und die Bahnhöfe finden Sie auf der Karte unter
+
+* [bernsteinticket.com](https://www.bernsteinticket.com/service)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bernstein-tickets-geltungsbereich)
+
+ In welchen Zügen und Bussen gelten die BernsteinTickets?
+----------
+
+Sie können mit den BernsteinTickets in folgenden Zügen und Bussen fahren:
+
+* Busse der VVR im Stadtgebiet Stralsund (Tarifwabe 100) und auf Rügen
+* Züge der ODEG alle Verbindungen zwischen den DB Bahnhöfen im Stadtgebiet Stralsund und auf der Insel Rügen
+* In den Zügen der PRESS zwischen Bergen/Rügen und Lauterbach/Mole (nicht im „Rasenden Roland“ gültig)
+
+* [bernsteinticket.com](https://www.bernsteinticket.com/service)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bernstein-tickets-verkehrsmittel)
+
+ Wo finde ich weitere Informationen zu den BernsteinTickets?
+----------
+
+Weitere Informationen zu den BernsteinTickets, zum Beispiel Ausflugstipps oder Rabatte von Vertragspartnern finden Sie unter bernsteinticket.com.
+
+* [bernsteinticket.com](https://www.bernsteinticket.com/)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bernstein-tickets-weitere-infos)
+
  Muss ich mich mit einem IC/EC-Aufpreis an einen Zug/Abfahrtszeit binden?
 ----------
 
@@ -3123,23 +3110,6 @@ Wenn hingegen laut Buchungsanfrage ausschließlich Züge des DB Fernverkehrs ben
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/buchung-city-ticket-sp-ssp)
 
- Wo und wie kann ich den Flexpreis Young kaufen?
-----------
-
-Der Flexpreis Young kann über **bahn.de** oder unsere **App DB Navigator** gekauft werden.
-
-Bitte dazu **bei der Buchung** unter „Reisende, Fahrräder, BahnCards“ bzw. im DB Navigator unter „Reisende, Fahrräder, Ermäßigungen“ den **Reisendentyp „Person (15-26 Jahre)“** sowie die **2. Klasse** **auswählen**.
-
-Bei der gewünschten Fahrt muss mindestens eine **Teilstrecke in Zügen der Produktklassen ICE oder IC/EC** zurückgelegt werden.
-
-Darüber hinaus ist der Flexpreis Young auch in den DB Reisezentren sowie in DB Agenturen erhältlich.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/buchung-flexpreis-young)
-
  Ich habe Probleme bei der Buchung eines IC/EC-Abos. An wen kann ich mich wenden?
 ----------
 
@@ -3326,17 +3296,6 @@ Ja. In **140 Städten** ist für Sie das **City-Ticket kostenfrei** enthalten. 
 [Strecke auswählen](https://www.bahn.de/buchung/intern/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/city-ticket-flexpreis)
-
- Ist das City-Ticket im Flexpreis Young enthalten?
-----------
-
-Ja. In **140 Städten ist das City-Ticket kostenfrei** enthalten. Ob der jeweilige Start- oder Zielbahnhof dazugehört, erkennst man an dem Vermerk **„+City“** auf dem Ticket.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/city-ticket-flexpreis-young)
 
  Kann ich ein City-Ticket selbst hinzubuchen oder abwählen?
 ----------
@@ -5895,7 +5854,7 @@ Ja, Sie können Wochen- oder Monatskarten von vielen Verkehrsverbünden in der A
  Gibt es das Südostbayern-Ticket auch für die 1. Klasse?
 ----------
 
-Ja. In der 1. Klasse zahlen Einzelreisende für das Südostbayern-Ticket **40 Euro,** jede weitere Person (max. 4 Mitfahrer:innen) **je 21 Euro.**
+Ja. In der 1. Klasse zahlen Einzelreisende für das Südostbayern-Ticket **41 Euro,** jede weitere Person (max. 4 Mitfahrer:innen) **je 23 Euro.**
 
 [Weitere Informationen zum Südostbayern-Ticket](https://www.bahn.de/angebot/regio/bayern/suedostbayern-ticket)
 
@@ -6806,9 +6765,8 @@ Die Tickets gelten in allen Verkehrsmitteln des öffentlichen Nahverkehrs in der
  In welchen Zügen gilt das Ticket Prag Spezial?
 ----------
 
-* Das Ticket für die Strecke **Regensburg - Prag** gilt in der 2. Klasse in den Nahverkehrszügen der DB (RE/RB) und der Länderbahn (ALX, OPB) auf der Strecke Regensburg Hbf - Furth im Wald und auf dem Gebiet der tschechischen Bahnen (CD) auf der Strecke Furth im Wald - Prag.
-* Das Ticket für die Strecke **Nürnberg - Prag** gilt in der 2. Klasse in den Nahverkehrszügen der DB (RE/RB) und der Länderbahn (ALX, OPB) auf der Strecke Nürnberg Hbf - Amberg - Schwandorf - Furth im Wald bzw. Nürnberg - Pegnitz - Cheb (Gr) und auf dem Gebiet der tschechischen Bahnen (CD) auf den Strecken Cheb (Gr) - Pilsen sowie Furth im Wald - Prag.
-* Das Ticket für die Strecke **München - Prag** gilt in der 2. Klasse in den Nahverkehrszügen der DB (RE/RB), der Länderbahn (ALX, OPB) und agilis (ag, as) auf der Strecke München Hbf - Regensburg Hbf - Schwandorf - Furth im Wald und auf dem Gebiet der tschechischen Bahnen (CD) auf der Strecke Furth im Wald - Prag.
+* Das Ticket für die Strecke **Regensburg - Prag** gilt in der 2. Klasse in den Nahverkehrszügen der DB (RE/RB) und der Länderbahn (ALX, OPB) auf der Strecke Regensburg Hbf - Furth im Wald und auf dem Gebiet der tschechischen Bahnen (Leo Express s.r.o.) nur auf der Strecke Furth im Wald - Prag.
+* Das Ticket für die Strecke **München - Prag** gilt in der 2. Klasse in den Nahverkehrszügen der DB (RE/RB), der Länderbahn (ALX, OPB) und agilis (ag, as) auf der Strecke München Hbf - Regensburg Hbf - Schwandorf - Furth im Wald und auf dem Gebiet der tschechischen Bahnen (Leo Express s.r.o.) nur auf der Strecke Furth im Wald - Prag.
 
 [Weitere Informationen zum Prag Spezial](https://www.bahn.de/angebot/regio/bayern/prag-spezial)
 
@@ -6852,17 +6810,6 @@ Ja, der Flexpreis Europa ist auch für internationale Verbindungen buchbar.
 [Strecke auswählen](https://www.bahn.de/buchung/intern/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/international-flexpreis)
-
- Ist der Flexpreis Young auch für internationale Fahrten buchbar?
-----------
-
-Nein. Der Flexpreis Young gilt **nur für Reisen innerhalb Deutschlands**.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/international-flexpreis-young)
 
  Which journeys can I book a Dutch Railways ticket for?
 ----------
@@ -8434,18 +8381,6 @@ Bis zu 4 Kinder im Alter von 6 bis 14 Jahren fahren in Begleitung von Reisenden 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kinder-flexpreis)
 
- Können Kinder mit dem Flexpreis Young kostenfrei reisen?
-----------
-
-* **Kinder bis 5 Jahre** fahren immer kostenfrei und müssen nicht bei der Buchung angegeben werden.
-* **Kinder von 6 bis 14** **Jahren** fahren in Begleitung einer Person ab 15 Jahre kostenfrei. Sie müssen aber bei der Buchung angegeben werden. Es können insgesamt maximal 5 Personen mit einem Ticket reisen.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kinder-flexpreis-young)
-
  Können Kinder kostenfrei mit dem Flexpreis Europa reisen?
 ----------
 
@@ -8852,17 +8787,6 @@ Nein, eine Kindermitnahme ist bei Dienstantrittsreisen der Bundeswehr ausgeschlo
 [Zur Buchung 2. Klasse](https://www.bahn.de/buchung/intern/start#?ET=BW_DIENSTFAHRT)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kindermitnahme-bundeswehr-dienstantrittsreisen)
-
- Kann ich mit meinem Flexpreis Young-Ticket für die 2. Klasse in der 1. Klasse reisen?
-----------
-
-Nein. **Den** **Flexpreis Young gibt es nur für die 2. Klasse**. Entsprechend ist ein Upgrade in die 1. Klasse leider nicht möglich.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/klasse-flexpreis-young)
 
  Was kostet das Bundeswehr-Ticket?
 ----------
@@ -10620,17 +10544,6 @@ Die Preise variieren je nach Strecke, Buchungs- und Reisedatum und gelten für e
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/preis-flexpreis)
 
- Was kostet ein Flexpreis Young-Ticket?
-----------
-
-Die **Preise variieren je nach Strecke, Buchungs- und Reisedatum** und gelten für eine einfache Fahrt innerhalb Deutschlands.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/preis-flexpreis-young)
-
  Was kostet ein Normalpreis-Ticket?
 ----------
 
@@ -11032,11 +10945,21 @@ Ein Ticket für die einfache Fahrt mit dem **Sparpreis Young** kostet je nach 
  Wie viel kostet das Südostbayern-Ticket plus S-Bahn?
 ----------
 
-* Für die 1. Person **32 Euro** in der 2. Klasse
-* Pro Mitfahrer:in **10 Euro** mehr
+2. Klasse:
 
-* Für die 1. Person **43 Euro** in der 1. Klasse
-* Pro Mitfahrer:in **21 Euro** mehr
+* 1 Person: 33 Euro
+* 2 Personen: 45 Euro
+* 3 Personen: 57 Euro
+* 4 Personen: 69 Euro
+* 5 Personen: 81 Euro
+
+1. Klasse:
+
+* 1 Person: 44 Euro
+* 2 Personen: 67 Euro
+* 3 Personen: 90 Euro
+* 4 Personen: 113 Euro
+* 5 Personen: 136 Euro
 
 [Weitere Informationen zum Südostbayern-Ticket plus S-Bahn](https://www.bahn.de/angebot/regio/bayern/suedostbayern-ticket-plus-s-bahn)
 
@@ -11473,7 +11396,7 @@ Ein Ticket für die einfache Fahrt mit dem **Super Sparpreis Young** kostet j
  Wie viel kostet das waldbahn-Tagesticket?
 ----------
 
-Das Ticket kostet 13 Euro pro Person. Bis zu 3 Kinder zwischen 6 und 14 Jahren fahren kostenfrei mit, Kinder unter 6 Jahren fahren immer kostenfrei.
+Das Ticket kostet 13,50 Euro pro Person. Bis zu 3 Kinder zwischen 6 und 14 Jahren fahren kostenfrei mit, Kinder unter 6 Jahren fahren immer kostenfrei.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/preis-waldbahn-tagesticket)
 
@@ -12240,17 +12163,6 @@ Für die Rückerstattung des Reservierungsentgelts können Sie den Antrag formlo
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/sitzplatzreservierung-flexpreis)
 
- Ist beim Flexpreis Young eine Sitzplatzreservierung im Preis enthalten?
-----------
-
-Nein. Die Fahrkarte enthält **keine Sitzplatzreservierung**. Diese kann zusammen mit der Fahrkarte oder später separat gekauft werden.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/sitzplatzreservierung-flexpreis-young)
-
  Kann ich auch eine Sitzplatzreservierung ohne Ticket buchen?
 ----------
 
@@ -12536,26 +12448,6 @@ Unabhängig von den tariflichen Angebotskonditionen können Sie Ihr **Digitales 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/storno-flexpreis-europa)
 
- Kann ich mein Flexpreis Young-Ticket umbuchen oder stornieren?
-----------
-
-Ja.
-
-* **Bis 1 Tag vor dem 1. Geltungstag** der Hinfahrt: kostenfrei
-* **Ab dem 1. Geltungstag** der Hinfahrt: 30 Euro pro Fahrkarte
-
-Unabhängig von den Angebots-Bedingungen:
-
-* Das Digitale Ticket kann vor dem 1. Geltungstag innerhalb von 3 Stunden (180 Minuten) nach der Buchung kostenfrei storniert werden. Der komplette Betrag wird dann zurückerstattet.
-
-* [Mehr Informationen zur Sofortstornierung](https://www.bahn.de/service/informationen-buchung/umtausch-stornierung)
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/storno-flexpreis-young)
-
  Kann ich mein Normalpreis-Ticket umbuchen oder stornieren?
 ----------
 
@@ -12756,17 +12648,6 @@ Als Ausnahme gilt, wenn Sie aufgrund Ihrer Fahrgastrechte Anspruch auf eine Rüc
 * [Mehr Informationen zu Fahrgastrechten](https://www.bahn.de/service/informationen-buchung/fahrgastrechte)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/storno-umtausch)
-
- Warum finde ich auf meiner Strecke den Flexpreis Young nicht?
-----------
-
-Das Angebot "Flexpreis Young" ist **für Reisen im Zeitraum vom 1. September bis 12. Dezember 2026** buchbar. Eine **Teilstrecke** muss dabei **in Zügen der Produktklasse ICE oder IC/EC** zurückgelegt werden.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/strecke-flexpreis-young)
 
  Auf welchen Strecken gilt das waldbahn-Tagesticket?
 ----------
@@ -12987,7 +12868,7 @@ Bei Erstattung des Kaufpreises digitaler DB-Tickets sowie im Fahrgastrechtefall 
  Gibt es das Südostbayern-Ticket plus S-Bahn auch für die 1. Klasse?
 ----------
 
-Ja. In der 1. Klasse zahlen Einzelreisende für das Südostbayern-Ticket plus S-Bahn **43 Euro,** jede weitere Person (max. 4 Mitfahrer:innen) **je 21 Euro.**
+Ja. In der 1. Klasse zahlen Einzelreisende für das Südostbayern-Ticket plus S-Bahn **44 Euro,** jede weitere Person (max. 4 Mitfahrer:innen) **je 23 Euro.**
 
 [Weitere Informationen zum Südostbayern-Ticket plus S-Bahn](https://www.bahn.de/angebot/regio/bayern/suedostbayern-ticket-plus-s-bahn)
 
@@ -14312,17 +14193,6 @@ Wenn die Verbindungsauskunft keine Verbindungen anzeigt, liegt das Datum außerh
 [Strecke auswählen](https://www.bahn.de/buchung/intern/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorverkauf-flexpreis-europa)
-
- Wie lange im Voraus kann ich den Flexpreis Young kaufen?
-----------
-
-Beim Flexpreis Young handelt es sich um ein zeitlich begrenztes Angebot. **Es ist vom 1. September bis 12. Dezember 2026 buchbar** für **Reisen bis einschließlich 12. Dezember 2026.**
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorverkauf-flexpreis-young)
 
  Wie lange im Voraus kann ich das Normalpreis-Ticket kaufen?
 ----------
@@ -16090,13 +15960,6 @@ Die Buchung eines Bundeswehr-Tickets ist **nur für die eigene Person** zulässi
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/weitergabe-bundeswehr-ticket)
 
- Kann ich mein Flexpreis Young-Ticket weitergeben, wenn ich selbst nicht reisen kann?
-----------
-
-Nein. Personalisierte Fahrkarten dürfen nur von der Person genutzt werden, deren Name auf der Fahrkarte vermerkt ist. Zur **Identifikation im Zug** muss ein **amtlicher Lichtbildausweis** (z. B. Personalausweis) oder eine entsprechende BahnCard vorgezeigt werden.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/weitergabe-flexpreis-young)
-
  Welche Adressen sind für DB Gepäckservice zulässig?
 ----------
 
@@ -16944,7 +16807,7 @@ Mit der Tageskarte fahren Sie beliebig oft in allen Bussen und Nahverkehrszügen
 ----------
 
 * Alle Nahverkehrszüge (IRE, RE, RB und S-Bahn) in der 2. Klasse innerhalb Bayerns können genutzt werden.
-* Das Ticket gilt auch in Express- (EX), Schnell- (R), Eil- (Sp) und Personenzügen (Os) der Tschechischen Bahnen ( ČD) in Bayern sowie in Tschechien.
+* Auf tschechischem Gebiet gilt das Bayern-Böhmen-Ticket auf dem Streckenabschnitt Furth im Wald (Gr) – Pilsen.
 
 [Weitere Informationen zum Bayern-Böhmen-Ticket](https://www.bahn.de/angebot/regio/bayern/bayern-boehmen-ticket)
 
@@ -18482,11 +18345,11 @@ Das **24h Ticket Single** kostet in der **39,80 Euro**, das **24h Ticket NRW 
 
 **Baden-Württemberg-Ticket:**
 
-Der Preis richtet sich nach der Anzahl der Reisenden: Das Ticket für eine Person erhalten Sie für **27 Euro**, bis zu vier weitere Personen bezahlen jeweils **9 Euro** für die Mitfahrt.
+Der Preis richtet sich nach der Anzahl der Reisenden: Das Ticket für eine Person erhalten Sie für **28 Euro**, bis zu vier weitere Personen bezahlen jeweils **9 Euro** für die Mitfahrt.
 
 **Baden-Württemberg-Ticket 1. Klasse**
 
-Der Preis richtet sich nach der Anzahl der Reisenden: Das Ticket für eine Person erhalten Sie für **35 Euro**, bis zu vier weitere Personen bezahlen jeweils **17 Euro** für die Mitfahrt.
+Der Preis richtet sich nach der Anzahl der Reisenden: Das Ticket für eine Person erhalten Sie für **36 Euro**, bis zu vier weitere Personen bezahlen jeweils **17 Euro** für die Mitfahrt.
 
 * [Weitere Infos unter bwegt.de](https://www.bwegt.de/tickets-angebote/tickets-im-bwtarif/baden-wuerttemberg-ticket)
 
@@ -18497,42 +18360,68 @@ Der Preis richtet sich nach der Anzahl der Reisenden: Das Ticket für eine Perso
 
 **1 Person**
 
-* Bayern-Ticket 2. Klasse: 34 Euro
-* Bayern-Ticket 1. Klasse: 46,50 Euro
-* Bayern-Ticket Nacht 2. Klasse: 32 Euro
-* Bayern-Ticket Nacht 1. Klasse: 43,50 Euro
+* Bayern-Ticket 2. Klasse: 35 Euro
+* Bayern-Ticket 1. Klasse: 47,50 Euro
+* Bayern-Ticket Nacht 2. Klasse: 33 Euro
+* Bayern-Ticket Nacht 1. Klasse: 44,50 Euro
 
 **2 Personen**
 
-* Bayern-Ticket 2. Klasse: 44 Euro
-* Bayern-Ticket 1. Klasse: 68,50 Euro
-* Bayern-Ticket Nacht 2. Klasse: 39 Euro
-* Bayern-Ticket Nacht 1. Klasse: 61,50 Euro
+* Bayern-Ticket 2. Klasse: 47 Euro
+* Bayern-Ticket 1. Klasse: 71,50 Euro
+* Bayern-Ticket Nacht 2. Klasse: 42 Euro
+* Bayern-Ticket Nacht 1. Klasse: 67,50 Euro
 
 **3 Personen**
 
-* Bayern-Ticket 2. Klasse: 54 Euro
-* Bayern-Ticket 1. Klasse: 90,50 Euro
-* Bayern-Ticket Nacht 2. Klasse: 46 Euro
-* Bayern-Ticket Nacht 1. Klasse: 79,50 Euro
+* Bayern-Ticket 2. Klasse: 59 Euro
+* Bayern-Ticket 1. Klasse: 95,50 Euro
+* Bayern-Ticket Nacht 2. Klasse: 51 Euro
+* Bayern-Ticket Nacht 1. Klasse: 84,50 Euro
 
 **4 Personen**
 
-* Bayern-Ticket 2. Klasse: 64 Euro
-* Bayern-Ticket 1. Klasse: 112,50 Euro
-* Bayern-Ticket Nacht 2. Klasse: 53 Euro
-* Bayern-Ticket Nacht 1. Klasse: 97,50 Euro
+* Bayern-Ticket 2. Klasse: 71 Euro
+* Bayern-Ticket 1. Klasse: 119,50 Euro
+* Bayern-Ticket Nacht 2. Klasse: 60 Euro
+* Bayern-Ticket Nacht 1. Klasse: 104,50 Euro
 
 **5 Personen**
 
-* Bayern-Ticket 2. Klasse: 74 Euro
-* Bayern-Ticket 1. Klasse: 134,50 Euro
-* Bayern-Ticket Nacht 2. Klasse: 60 Euro
-* Bayern-Ticket Nacht 1. Klasse: 115,50 Euro
+* Bayern-Ticket 2. Klasse: 83 Euro
+* Bayern-Ticket 1. Klasse: 143,50 Euro
+* Bayern-Ticket Nacht 2. Klasse: 69 Euro
+* Bayern-Ticket Nacht 1. Klasse: 124,50 Euro
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kosten-die-bayerntickets)
+
+ Wie viel kosten die BernsteinTickets?
+----------
+
+* Erwachsener 23,50 Euro
+* Kind (6 bis 14 Jahre) 15 Euro
+* Minigruppe (max. 5 Personen, davon max. 2 Erwachsene) ​41 Euro
+
+[Jetzt auswählen](https://www.bahn.de/angebot/regio/mecklenburg-vorpommern/bernstein-ticket-einzelreisende)
+
+[Jetzt auswählen](https://www.bahn.de/buchung/katalog/REGIONALEANGEBOTE/REKSONH00004C204)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kosten-die-bernstein-tickets)
+
+ Wie viel kosten die BernsteinTickets?
+----------
+
+* Erwachsener 23,50 Euro
+* Kind (6 bis 14 Jahre) 15 Euro
+* Minigruppe (max. 5 Personen, davon max. 2 Erwachsene) ​41 Euro
+
+[Jetzt auswählen](https://www.bahn.de/angebot/regio/mecklenburg-vorpommern/bernstein-ticket-minigruppe)
+
+[Jetzt auswählen](https://www.bahn.de/buchung/katalog/REGIONALEANGEBOTE/REKSONH00004C205)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kosten-die-bernstein-tickets-minigruppe)
 
  Wie viel kosten die Brandenburg-Berlin-Tickets?
 ----------
@@ -18569,33 +18458,33 @@ Szczecin Główny - Grambow 12 PLN
 
 **1 Reisende:r**
 
-* 2. Klasse: 29 Euro
-* plus Groningen: 36 Euro
-* plus Ostharz: 41 Euro
+* 2. Klasse: 31 Euro
+* plus Groningen: 38 Euro
+* plus Ostharz: 44 Euro
 
 **2 Reisende**
 
-* 2. Klasse: 37 Euro
-* plus Groningen: 46,50 Euro
-* plus Ostharz: 53 Euro
+* 2. Klasse: 40 Euro
+* plus Groningen: 49,50 Euro
+* plus Ostharz: 57 Euro
 
 **3 Reisende**
 
-* 2. Klasse: 45 Euro
-* plus Groningen: 57 Euro
-* plus Ostharz: 66 Euro
+* 2. Klasse: 49 Euro
+* plus Groningen: 61 Euro
+* plus Ostharz: 70 Euro
 
 **4 Reisende**
 
-* 2. Klasse: 53 Euro
-* plus Groningen: 67,50 Euro
-* plus Ostharz: 77 Euro
+* 2. Klasse: 58 Euro
+* plus Groningen: 72,50 Euro
+* plus Ostharz: 83 Euro
 
 **5 Reisende**
 
-* 2. Klasse: 61 Euro
-* plus Groningen: 78 Euro
-* plus Ostharz: 89 Euro
+* 2. Klasse: 67 Euro
+* plus Groningen: 84 Euro
+* plus Ostharz: 96 Euro
 
 Das Niedersachsen-Ticket "plus Groningen" und "plus Ostharz" kann als Gesamtticket erworben werden. Zu einem bereits erworbenen Niedersachsen-Ticket kann die Erweiterung für Groningen ("plus Groningen") oder für Ostharz (plus Ostharz) auch separat und nachträglich erworben werden.
 
@@ -18606,23 +18495,23 @@ Das Niedersachsen-Ticket "plus Groningen" und "plus Ostharz" kann als Gesamttick
 
 **1 Reisende:r**
 
-* Rheinland-Pfalz-Ticket 2. Klasse: **30 Euro**
+* Rheinland-Pfalz-Ticket 2. Klasse: **32 Euro**
 
 **2 Reisende**
 
-* Rheinland-Pfalz-Ticket 2. Klasse: **40 Euro**
+* Rheinland-Pfalz-Ticket 2. Klasse: **42 Euro**
 
 **3 Reisende**
 
-* Rheinland-Pfalz-Ticket 2. Klasse: **50 Euro**
+* Rheinland-Pfalz-Ticket 2. Klasse: **52 Euro**
 
 **4 Reisende**
 
-* Rheinland-Pfalz-Ticket 2. Klasse: **60 Euro**
+* Rheinland-Pfalz-Ticket 2. Klasse: **62 Euro**
 
 **5 Reisende**
 
-* Rheinland-Pfalz-Ticket 2. Klasse: **70 Euro**
+* Rheinland-Pfalz-Ticket 2. Klasse: **72 Euro**
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -18637,18 +18526,19 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 
 **Sachsen-Anhalt-Ticket, 2. Klasse:**
 
-* 1. Person: 35 Euro
-* 2. Person: 43 Euro
-* 3. Person: 51 Euro
-* 4. Person: 59 Euro
-* 5. Person: 67 Euro
-* **Sachsen-Anhalt-Ticket Plus Westharz, 2. Klasse:**
+* 1. Person: 37 Euro
+* 2. Person: 46 Euro
+* 3. Person: 55 Euro
+* 4. Person: 64 Euro
+* 5. Person: 73 Euro
 
-* 1. Person: 47 Euro
-* 2. Person: 56 Euro
-* 3. Person: 65 Euro
-* 4. Person: 74 Euro
-* 5. Person: 83 Euro
+**Sachsen-Anhalt-Ticket Plus Westharz, 2. Klasse:**
+
+* 1. Person: 49,50 Euro
+* 2. Person: 59,50 Euro
+* 3. Person: 69,50 Euro
+* 4. Person: 79,50 Euro
+* 5. Person: 89,50 Euro
 
 Das Sachsen-Anhalt-Ticket plus Westharz gilt auch mit einem Aufpreis auf ausgewählten Strecken in Niedersachsen.
 
@@ -18661,19 +18551,19 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 
 **Sachsen-Ticket, 2. Klasse:**
 
-* 1. Person: 35 Euro
-* 2. Person: 43 Euro
-* 3. Person: 51 Euro
-* 4. Person: 59 Euro
-* 5. Person: 67 Euro
+* 1. Person: 37 Euro
+* 2. Person: 46 Euro
+* 3. Person: 55 Euro
+* 4. Person: 64 Euro
+* 5. Person: 73 Euro
 
 **Sachsen-Ticket Plus Westharz, 2. Klasse:**
 
-* 1. Person: 47 Euro
-* 2. Person: 56 Euro
-* 3. Person: 65 Euro
-* 4. Person: 74 Euro
-* 5. Person: 83 Euro
+* 1. Person: 49,50 Euro
+* 2. Person: 59,50 Euro
+* 3. Person: 69,50 Euro
+* 4. Person: 79,50 Euro
+* 5. Person: 89,50 Euro
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -18688,18 +18578,19 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 
 **Thüringen-Ticket 2. Klasse:**
 
-* 1. Person: 35 Euro
-* 2. Person: 43 Euro
-* 3. Person: 51 Euro
-* 4. Person: 59 Euro
-* 5. Person: 67 Euro
-* **Thüringen-Ticket Plus Westharz, 2. Klasse:**
+* 1. Person: 37 Euro
+* 2. Person: 46 Euro
+* 3. Person: 55 Euro
+* 4. Person: 64 Euro
+* 5. Person: 73 Euro
 
-* 1. Person: 47 Euro
-* 2. Person: 56 Euro
-* 3. Person: 65 Euro
-* 4. Person: 74 Euro
-* 5. Person: 83 Euro
+**Thüringen-Ticket Plus Westharz, 2. Klasse:**
+
+* 1. Person: 49,50 Euro
+* 2. Person: 59,50 Euro
+* 3. Person: 69,50 Euro
+* 4. Person: 79,50 Euro
+* 5. Person: 89,50 Euro
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -18715,13 +18606,13 @@ Der Preis des 1. Klasse Upgrade hängt von der gewählten Verbindung ab. Er ents
  Wie viel kostet das Bayern-Böhmen-Ticket?
 ----------
 
-Das Bayern-Böhmen-Ticket kostet 35 Euro für den ersten Reisenden, jede weitere Person zahlt 10,60 Euro.
+Das Bayern-Böhmen-Ticket kostet 47 Euro für den ersten Reisenden, jede weitere Person zahlt 16 Euro.
 
-**1 Reisender**: 37 Euro
-**2 Reisende:** 47,60 Euro
-**3 Reisende**: 58,20 Euro
-**4 Reisende**: 68,80 Euro
-**5 Reisende**: 79,40 Euro
+1 Reisender: 47 Euro
+2 Reisende: 63 Euro
+3 Reisende: 79 Euro
+4 Reisende: 95 Euro
+5 Reisende: 111 Euro
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -18734,7 +18625,7 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Bayern-Hopper-Ticket?
 ----------
 
-19,10 Euro für 1 Person
+20,20 Euro für 1 Person
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -18764,16 +18655,12 @@ Ausgewählte Agenturen erheben keinen Aufpreis in Höhe von 2 Euro. Eine Auflist
  Wie viel kosten die EgroNet-Tickets?
 ----------
 
-Für eine Person kostet das Ticket **32 Euro**, jede weitere Person zahlt plus **8 Euro** (max. 4 zusätzliche Personen). Im personenbedienten Verkauf wird ein Zuschlag von 2 Euro fällig.
+Für eine Person kostet das Ticket **33 Euro**, jede weitere Person zahlt plus **8 Euro** (max. 4 zusätzliche Personen). Im personenbedienten Verkauf wird ein Zuschlag von 2 Euro fällig.
 
 * Pro Ticket können bis zu **3 Kinder** zwischen 6 und 14 Jahren kostenfrei mitgenommen werden.
 * Pro Person ist außerdem die kostenfreie **Mitnahme eines Fahrrades** möglich.
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro
-
-[Weitere Informationen zum EgroNet-Ticket Bayern](https://www.bahn.de/angebot/regio/bayern/egronet-ticket-bayern)
-
-[Jetzt auswählen](https://www.bahn.de/buchung/katalog/REGIONALEANGEBOTE/REKSOND00008C208)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kostet-das-egro-net-ticket)
 
@@ -18807,11 +18694,11 @@ Im Preis für das Europa-Park Kombiticket sind die An- und Abreise mit allen Nah
  Wie viel kostet das Fahr&Spar Südpfalz-Ticket?
 ----------
 
-* Eine Person zahlt 18,90 Euro für eine Hin- und Rückfahrt
-* 2 Personen 24,10 Euro
-* 3 bis 5 Personen zahlen 36,50 Euro
+* Eine Person zahlt 20 Euro für eine Hin- und Rückfahrt
+* 2 Personen 25,50 Euro
+* 3 bis 5 Personen zahlen 40,70 Euro
 
-Im personenbedienten Verkauf 2 Euro mehr
+Im personenbedienten Verkauf 2 Euro mehr.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kostet-das-fahr-und-spar-suedpfalz)
 
@@ -18825,7 +18712,7 @@ Im personenbedienten Verkauf 2 Euro mehr
  Wie viel kostet das Gäubodenbahn-Ticket Bayern?
 ----------
 
-Das Ticket kostet für 1 Person **11,50 Euro** und gilt für beliebig viele Fahrten auf der Strecke Bogen - Straubing - Neufahrn in Niederbayern.
+Das Ticket kostet für 1 Person **13 Euro** und gilt für beliebig viele Fahrten auf der Strecke Bogen - Straubing - Neufahrn in Niederbayern.
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro
 
@@ -18858,8 +18745,8 @@ Das Hessenticket kostet 43,50 Euro.
 
 Das Ticket kostet für eine Person:
 
-* **Einzelfahrt:** 8,30 Euro
-* **Hin- und Rückfahrt**: 13 Euro
+* **Einzelfahrt:** 8,80 Euro
+* **Hin- und Rückfahrt**: 13,80 Euro
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -18868,7 +18755,7 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Hopper-Ticket Thüringen?
 ----------
 
-Mit dem Hopper-Ticket Thüringen kostet die Einzelfahrt **8,30 Euro**, die Hin- und Rückfahrt **13 Euro** für eine Person.
+Mit dem Hopper-Ticket Thüringen kostet die Einzelfahrt **8,80 Euro**, die Hin- und Rückfahrt **13,80 Euro** für eine Person.
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -18879,15 +18766,15 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 
 ​​​​Das Luxemburg-Spezial kostet in der **2. Klasse**:
 
-* **Für Erwachsene**: 6,80 Euro
-* **Für Kinder** (6 – 11 Jahre): 3,40 Euro
+* **Für Erwachsene**: 7,20 Euro
+* **Für Kinder** (6 – 11 Jahre): 3,60 Euro
 
 Und in der **1. Klasse**:
 
-* **Für Erwachsene**: 13,40 Euro
-* **Für Kinder** (6 – 11 Jahre): 6,70 Euro
+* **Für Erwachsene**: 17,60 Euro
+* **Für Kinder** (6 – 11 Jahre): 8,80 Euro
 
-Die angegebenen Preise sind für den Kauf am Automaten und im Internet gültig. An unseren Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
+Die angegebenen Preise sind für den Kauf am Automaten und im Internet gültig. An unseren Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kostet-das-luxemburg-spezial)
 
@@ -18924,23 +18811,23 @@ Das Oberallgäu-Ticket ist als Tageskarte erhältlich, hier die Varianten:
 
 **1 Reisender:**
 
-* 51 Euro
+* 53 Euro
 
 **2 Reisende:**
 
-* 63 Euro
+* 67 Euro
 
 **3 Reisende:**
 
-* 75 Euro
+* 81 Euro
 
 **4 Reisende:**
 
-* 87 Euro
+* 95 Euro
 
 **5 Reisende:**
 
-* 99 Euro
+* 109 Euro
 
 [Weitere Informationen zum Quer-Durchs-Land-Ticket](https://www.bahn.de/angebot/regio/quer-durchs-land-ticket)
 
@@ -18951,12 +18838,15 @@ Das Oberallgäu-Ticket ist als Tageskarte erhältlich, hier die Varianten:
  Wie viel kostet das Regio-Ticket Allgäu-Schwaben?
 ----------
 
-* Für die 1. Person 31 Euro
-* Für jede weitere Person 10 Euro
+* 1 Person: 32 Euro
+* 2 Personen: 44 Euro
+* 3 Personen: 56 Euro
+* 4 Personen: 68 Euro
+* 5 Personen: 80 Euro
 
 Das Ticket gilt für bis zu 5 Personen.
 
-Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro
+Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
 [Weitere Informationen zum Regio-Ticket Allgäu-Schwaben](https://www.bahn.de/angebot/regio/bayern/regio-ticket-allgaeu-schwaben)
 
@@ -18967,12 +18857,15 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Regio-Ticket Donau-Isar?
 ----------
 
-* Für die 1. Person 31 Euro
-* Für jede weitere Person 10 Euro
+* 1 Person: 32 Euro
+* 2 Personen: 44 Euro
+* 3 Personen: 56 Euro
+* 4 Personen: 68 Euro
+* 5 Personen: 80 Euro
 
 Das Ticket gilt für bis zu 5 Personen.
 
-Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro
+Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
 [Weitere Informationen zum Regio-Ticket Donau-Isar](https://www.bahn.de/angebot/regio/bayern/regio-ticket-donau-isar)
 
@@ -18983,12 +18876,15 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Regio-Ticket Franken-Thüringen?
 ----------
 
-* Für die 1. Person 31 Euro
-* Für jede weitere Person 10 Euro
+* 1 Person: 32 Euro
+* 2 Personen: 44 Euro
+* 3 Personen: 56 Euro
+* 4 Personen: 68 Euro
+* 5 Personen: 80 Euro
 
 Das Ticket gilt für bis zu 5 Personen.
 
-Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro
+Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
 [Weitere Informationen zum Regio-Ticket Franken-Thüringen](https://www.bahn.de/angebot/regio/bayern/regio-ticket-franken-thueringen)
 
@@ -18999,12 +18895,13 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Regio-Ticket Franken-Thüringen + Erfurt?
 ----------
 
-* Für die 1. Person 37 Euro
-* Für jede weitere Person 13 Euro
+* 1 Person: 38 Euro
+* 2 Personen: 53 Euro
+* 3 Personen: 68 Euro
+* 4 Personen: 83 Euro
+* 5 Personen: 98 Euro
 
-Das Ticket gilt für bis zu 5 Personen.
-
-Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro
+Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
 [Weitere Informationen zum Regio-Ticket Franken-Thüringen](https://www.bahn.de/angebot/regio/bayern/regio-ticket-franken-thueringen-plus-erfurt)
 
@@ -19015,12 +18912,15 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Regio-Ticket Main-Spessart?
 ----------
 
-* Für die 1. Person 31 Euro
-* Für jede weitere Person 10 Euro
+* 1 Person: 32 Euro
+* 2 Personen: 44 Euro
+* 3 Personen: 56 Euro
+* 4 Personen: 68 Euro
+* 5 Personen: 80 Euro
 
 Das Ticket gilt für bis zu 5 Personen.
 
-Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro
+Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
 [Weitere Informationen zum Regio-Ticket Main-Spessart](https://www.bahn.de/angebot/regio/bayern/regio-ticket-main-spessart)
 
@@ -19031,8 +18931,11 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Regio-Ticket Main-Spessart plus Frankfurt?
 ----------
 
-* Für die 1. Person 40 Euro
-* Für jede weitere Person 13 Euro
+* 1 Person: 41 Euro
+* 2 Personen: 56 Euro
+* 3 Personen: 71 Euro
+* 4 Personen: 86 Euro
+* 5 Personen: 101 Euro
 
 Das Ticket gilt für bis zu 5 Personen.
 
@@ -19047,8 +18950,11 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Regio-Ticket München-Nürnberg?
 ----------
 
-* Für die 1. Person 31 Euro
-* Für jede weitere Person 10 Euro
+* 1 Person: 32 Euro
+* 2 Personen: 44 Euro
+* 3 Personen: 56 Euro
+* 4 Personen: 68 Euro
+* 5 Personen: 80 Euro
 
 Das Ticket gilt für bis zu 5 Personen.
 
@@ -19063,10 +18969,11 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Regio-Ticket Werdenfels?
 ----------
 
-**Regio-Ticket Werdenfels**
-
-* Für die 1. Person **31 Euro**
-* Für jede weitere Person **10 Euro**
+* 1 Person: 32 Euro
+* 2 Personen: 44 Euro
+* 3 Personen: 56 Euro
+* 4 Personen: 68 Euro
+* 5 Personen: 80 Euro
 
 Die Tickets gelten für bis zu 5 Personen.
 
@@ -19081,8 +18988,11 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Regio-Ticket Werdenfels plus Innsbruck?
 ----------
 
-* Für die 1. Person **38 Euro**
-* Für jede weitere Person **17 Euro** bzw. 16,75 Euro (für 5 Mitfahrer:innen 105 Euro)
+* 1 Person: 39,50 Euro
+* 2 Personen: 58,50 Euro
+* 3 Personen: 78 Euro
+* 4 Personen: 97 Euro
+* 5 Personen. 115,50 Euro
 
 Die Tickets gelten für bis zu 5 Personen.
 
@@ -19097,15 +19007,15 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Regio120-Ticket?
 ----------
 
-* Mit dem Regio120-Ticket sind Sie für nur **23,10 Euro bis zu 120 Tarifilometer** unterwegs
-* **Ab 121 Tarifkilometern** fahren Sie mit dem Regio120plus-Ticket für **nur 30,70 Euro**, auch von und nach Berlin.
+* Mit dem Regio120-Ticket sind Sie für nur **24,50 Euro bis zu 120 Tarifilometer** unterwegs
+* **Ab 121 Tarifkilometern** fahren Sie mit dem Regio120plus-Ticket für **nur 32,50 Euro**, auch von und nach Berlin.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kostet-das-regio120-ticket)
 
  Wie viel kostet das Regio 70 Ticket?
 ----------
 
-Das Regio 70 Ticket kostet **15,80 Euro** für eine einfache Fahrt im Radius von 70 Tarifkilometern innerhalb von Sachsen-Anhalt.
+Das Regio 70 Ticket kostet **16,70 Euro** für eine einfache Fahrt im Radius von 70 Tarifkilometern innerhalb von Sachsen-Anhalt.
 
 **Wichtig:** Ihre Wunschstrecke sollte nicht über 70 Tarifkilometer lang sein, damit Sie das Regio 70 Ticket in der Reiseauskunft angezeigt bekommen.
 
@@ -19139,23 +19049,23 @@ Es kostet für die 1. Person **27 Euro** (im personenbedienten Verkauf 29 Euro
 
 **1 Reisende:r**
 
-* Saarland-Ticket 2. Klasse: **30 Euro**
+* Saarland-Ticket 2. Klasse: **32 Euro**
 
 **2 Reisende**
 
-* Saarland-Ticket 2. Klasse: **40 Euro**
+* Saarland-Ticket 2. Klasse: **42 Euro**
 
 **3 Reisende**
 
-* Saarland-Ticket 2. Klasse: **50 Euro**
+* Saarland-Ticket 2. Klasse: **52 Euro**
 
 **4 Reisende**
 
-* Saarland-Ticket 2. Klasse: **60 Euro**
+* Saarland-Ticket 2. Klasse: **62 Euro**
 
 **5 Reisende**
 
-* Saarland-Ticket 2. Klasse: **70 Euro**
+* Saarland-Ticket 2. Klasse: **72 Euro**
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -19168,9 +19078,9 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Sachsen-Böhmen-Ticket?
 ----------
 
-Das Tagesticket für **eine Person** kostet **37 Euro**, jede **weitere Person** in einer Gruppe bis 5 Personen zahlt **7,50 Euro**.
+Das Tagesticket für **eine Person** kostet **37 Euro**, jede **weitere Person** in einer Gruppe bis 5 Personen zahlt **8,50 Euro**.
 
-Beachten Sie bitte, dass das Ticket nur noch bis zum Fahrplanwechsel am 13. Dezember 2026 erhältlich ist.
+Beachten Sie bitte, dass das Ticket nur noch bis zum Fahrplanwechsel am 13. Dezember 2026 auf bahn.de erhältlich ist.
 
 [Ticket auswählen](https://www.next-bahn.de/buchung/katalog/REGIONALEANGEBOTE/REKLATD00015C215)
 
@@ -19201,11 +19111,15 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 **STADT-LAND-MEER-TICKET**
 
 * **2. Klasse**
-   Einfache Fahrt: 30 Euro
-   Hin- und Rückfahrt: 45 Euro
+  Einfache Fahrt: 31,10 Euro
+  Hin- und Rückfahrt: 46,70 Euro
 * **1. Klasse**
-   Einfache Fahrt: 44 Euro
-   Hin- und Rückfahrt: 69 Euro
+  Einfache Fahrt: 45,60 Euro
+  Hin- und Rückfahrt: 71,60 Euro
+
+[Weitere Informationen zum Stadt-Land-Meer-Ticket](https://www.bahn.de/angebot/regio/berlin-brandenburg/stadt-land-meer-ticket)
+
+[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?VM=03,04,05,06,07,08,09)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kostet-das-stadt-land-meer-ticket)
 
@@ -19215,23 +19129,32 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 **STADT-LAND-MEER-TICKET PLUS**
 
 * **2. Klasse**
-   Einfache Fahrt: 39 Euro
-   Hin- und Rückfahrt: 59 Euro
-
+  Einfache Fahrt: 40,50 Euro
+  Hin- und Rückfahrt: 61,20 Euro
 * **1. Klasse**
-   Einfache Fahrt: 51 Euro
-   Hin- und Rückfahrt: 84 Euro
+  Einfache Fahrt: 52,90 Euro
+  Hin- und Rückfahrt: 87,10 Euro
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kostet-das-stadt-land-meer-ticket-plus)
 
  Wie viel kostet das Südostbayern-Ticket?
 ----------
 
-* Für die 1. Person **29 Euro** in der 2. Klasse
-* Pro Mitfahrer:in **10 Euro** mehr
+2. Klasse:
 
-* Für die 1. Person **40 Euro** in der 1. Klasse
-* Pro Mitfahrer:in **21 Euro** mehr
+* 1 Person: 30 Euro
+* 2 Personen: 42 Euro
+* 3 Personen: 54 Euro
+* 4 Personen: 66 Euro
+* 5 Personen: 78 Euro
+
+1. Klasse:
+
+* 1 Person: 41 Euro
+* 2 Personen: 64 Euro
+* 3 Personen: 87 Euro
+* 4 Personen: 110 Euro
+* 5 Personen: 133 Euro
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -19246,11 +19169,10 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 
 Das Ticket gibt es einfach und hin und zurück und kostet pro Person in der 2. Klasse:
 
-* Ab **Regensburg**: 36,50 Euro (einfach), 65 Euro (hin und zurück)
-* Ab **Nürnberg**: 44,50 Euro (einfach), 81,50 Euro (hin und zurück)
-* Ab **München**: 55 Euro (einfach), 96 Euro (hin und zurück)
+* Ab **Regensburg** nach **Prag**: 52 Euro (einfach), 97 Euro (hin und zurück)
+* Ab **München** nach **Prag**: 68 Euro (einfach), 121,50 Euro (hin und zurück)
 
-Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro
+Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
 [Weitere Informationen zum Prag Spezial](https://www.bahn.de/angebot/regio/bayern/prag-spezial)
 
@@ -19276,8 +19198,11 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
  Wie viel kostet das Traun-Alz-Ticket?
 ----------
 
-* Für die 1. Person **8,50 Euro**
-* Pro Mitfahrer:in **4 Euro** mehr
+* 1 Person: 9 Euro
+* 2 Personen: 13 Euro
+* 3 Personen: 17 Euro
+* 4 Personen: 21 Euro
+* 5 Personen: 25 Euro
 
 Das Ticket gilt für bis zu 5 Personen.
 
@@ -19414,34 +19339,34 @@ Die Probe BahnCard 50 kostet
 ----------
 
 * **1 Reisender:**
-   25 Euro 2. Klasse - montags bis donnerstags
-   27 Euro 2. Klasse - freitags bis sonntags
-   43 Euro 1. Klasse - montags bis donnerstags
-   45 Euro 1. Klasse - freitags bis sonntags
+  26 Euro 2. Klasse - montags bis donnerstags
+  28 Euro 2. Klasse - freitags bis sonntags
+  44 Euro 1. Klasse - montags bis donnerstags
+  46 Euro 1. Klasse - freitags bis sonntags
 
 * **2 Reisende:**
-   30 Euro 2. Klasse - montags bis donnerstags
-   33 Euro 2. Klasse - freitags bis sonntags
-   48 Euro 1. Klasse - montags bis donnerstags
-   51 Euro 1. Klasse - freitags bis sonntags
+  32 Euro 2. Klasse - montags bis donnerstags
+  35 Euro 2. Klasse - freitags bis sonntags
+  50 Euro 1. Klasse - montags bis donnerstags
+  53 Euro 1. Klasse - freitags bis sonntags
 
 * **3 Reisende:**
-   39 Euro 2. Klasse - montags bis donnerstags
-   36 Euro 2. Klasse - freitags bis sonntags
-   53 Euro 1. Klasse - montags bis donnerstags
-   57 Euro 1. Klasse - freitags bis sonntags
+  38 Euro 2. Klasse - montags bis donnerstags
+  42 Euro 2. Klasse - freitags bis sonntags
+  56 Euro 1. Klasse - montags bis donnerstags
+  60 Euro 1. Klasse - freitags bis sonntags
 
 * **4 Reisende:**
-   40 Euro 2. Klasse - montags bis donnerstags
-   45 Euro 2. Klasse - freitags bis sonntags
-   58 Euro 1. Klasse - montags bis donnerstags
-   63 Euro 1. Klasse - freitags bis sonntags
+  44 Euro 2. Klasse - montags bis donnerstags
+  49 Euro 2. Klasse - freitags bis sonntags
+  62 Euro 1. Klasse - montags bis donnerstags
+  67 Euro 1. Klasse - freitags bis sonntags
 
 * **5 Reisende:**
-   45 Euro 2. Klasse - montags bis donnerstags
-   51 Euro 2. Klasse - freitags bis sonntags
-   63 Euro 1. Klasse - montags bis donnerstags
-   69 Euro 1. Klasse - freitags bis sonntags
+  50 Euro 2. Klasse - montags bis donnerstags
+  56 Euro 2. Klasse - freitags bis sonntags
+  68 Euro 1. Klasse - montags bis donnerstags
+  74 Euro 1. Klasse - freitags bis sonntags
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -20779,6 +20704,42 @@ Ihre Fahrkarten können Sie im Niedersachsentarif auf www.bahn.de und als Handy-
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wo-kann-ich-tickets-im-niedersachsentarif-kaufen)
 
+ Wo kann ich die BernsteinTickets Einzelreisende kaufen?
+----------
+
+Sie können die BernsteinTickets Einzelreisende an folgenden Stellen kaufen:
+
+* An Fahrkartenautomaten der Deutschen Bahn
+* In den Zügen von ODEG und PRESS
+* In den Bussen der VVR
+* In der Infothek der VVR am Busbahnhof Bergen auf Rügen
+* Bei [odeg.de](https://odeg.de/liniennetz-und-fahrplaene/reiseauskunft/)
+* Gleich hier auf bahn.de
+* In der App DB Navigator
+
+[Jetzt auswählen](https://www.bahn.de/buchung/katalog/REGIONALEANGEBOTE/REKSONH00004C204)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wo-kaufen-bernstein-tickets)
+
+ Wo kann ich die BernsteinTickets Minigruppe kaufen?
+----------
+
+Eine Minigruppe sind maximal 5 Personen mit maximal 2 Erwachsenen.
+
+Sie können die BernsteinTickets Minigruppe an folgenden Stellen kaufen:
+
+* An Fahrkartenautomaten der Deutschen Bahn
+* In den Zügen von ODEG und PRESS
+* In den Bussen der VVR
+* In der Infothek der VVR am Busbahnhof Bergen auf Rügen
+* Bei [odeg.de](https://odeg.de/liniennetz-und-fahrplaene/reiseauskunft/)
+* Gleich hier auf bahn.de
+* In der App DB Navigator
+
+[Jetzt auswählen](https://www.bahn.de/buchung/katalog/REGIONALEANGEBOTE/REKSONH00005C205)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wo-kaufen-bernstein-tickets-minigruppe)
+
  Wo kann ich das Luxemburg-Spezial kaufen?
 ----------
 
@@ -21134,7 +21095,7 @@ Einfach in unserer Reiseauskunft Start und Ziel eingeben. Es wird Ihnen automati
  Wohin kann ich mit dem Bayern-Böhmen-Ticket fahren?
 ----------
 
-Das Ticket bietet sich für einen Tagesausflug mit bis zu 5 Personen vom Bayern nach Tschechien an. Sie fahren von Liberec in der Nähe der Polnischen Grenze über Litomerice, Karlovy Vary, Marianske Lazne, Pilzen bis nahe der Österreichischen Grenze nach Ceske Budejovice.
+Das Ticket bietet sich für einen Tagesausflug mit bis zu 5 Personen in Bayern an. Auf tschechischem Gebiet gilt das Bayern-Böhmen-Ticket auf dem Streckenabschnitt Furth im Wald (Gr) – Pilsen.
 
 [Weitere Informationen zum Bayern-Böhmen-Ticket](https://www.bahn.de/angebot/regio/bayern/bayern-boehmen-ticket)
 
@@ -21587,17 +21548,6 @@ Ja. Die Zeitkarten für die jeweilige Strecke bleiben verfügbar. Es entfällt l
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/zeitkarten-welche-strecke)
 
- Wann kann ich den Flexpreis Young kaufen?
-----------
-
-Das Angebot ist vom **1. September bis 12. Dezember 2026** buchbar für Reisen zwischen dem 1. September und 12. Dezember 2026.
-
-[Weitere Informationen zum Flexpreis Young](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis-young)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?R=9:16:KLASSENLOS:1&BP=true)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/zeitraum-flexpreis-young)
-
  Mit welchen Zügen kann ich bei Dienstantrittsreisen fahren?
 ----------
 
@@ -21643,25 +21593,6 @@ Hinweis: Nutzen Sie mit einer IC/EC Fahrkarte einen ICE Zug, zahlen Sie einen Pr
 [Strecke auswählen](https://www.bahn.de/buchung/intern/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/zuege-flexpreis)
-
- Mit welchen Zügen kann ich mit dem Flexpreis Young reisen?
-----------
-
-Mit dem Flexpreis Young gibt es keine Zugbindung.
-
-**ICE oder anderer Fernverkehrszug (Produktklasse ICE):**
-
-* Es können alle Fernverkehrszüge (z. B. ICE, RJ, RJX, IC/EC, TGV - ausgenommen reservierungspflichtige Züge -, ECE) und Züge des Nahverkehrs (z. B. IRE, RE, RB, S-Bahn) auf der gebuchten Strecke und am gebuchten Tag genutzt werden.
-
-**IC/EC Fahrkarte (Produktklasse IC/EC):**
-
-* Es können alle IC/EC und Züge des Nahverkehrs (z. B. IRE, RE, RB, S-Bahn) auf der gebuchten Strecke und am gebuchten Tag genutzt werden.
-
-[Weitere Informationen zum Flexpreis](https://www.bahn.de/angebot/sparpreis-flexpreis/flexpreis)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/zuege-flexpreis-young)
 
  Mit welchen Zügen kann ich mit dem Normalpreis reisen?
 ----------

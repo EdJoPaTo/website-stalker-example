@@ -2395,7 +2395,7 @@ Ihr Ticket gilt an einem Tag Ihrer Wahl **von 0 bis 3 Uhr** **des Folgetages.**
  Was kostet die Fahrradtageskarte Niedersachsen?
 ----------
 
-Die Fahrradtageskarte Niedersachsen kostet 7 Euro pro Rad und Tag. Sie ist nur gültig in Kombination mit gültigem (Personen)Fahrschein.
+Die Fahrradtageskarte Niedersachsen kostet 7,50 Euro pro Rad und Tag. Sie ist nur gültig in Kombination mit gültigem (Personen)Fahrschein.
 
 [Weitere Informationen zur Fahrrad-Tageskarte Niedersachsen](https://www.bahn.de/angebot/zusatzticket/fahrrad/tageskarte-niedersachsen)
 
