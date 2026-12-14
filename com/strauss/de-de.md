@@ -456,6 +456,19 @@ Fanwear
 
 [alles entdecken](https://www.strauss.com/de/de/kollaborationen/)
 
+ Hallo München!
+
+###  Messe  ###
+
+---
+
+ 11.01. - 15.01.2027 | München
+---
+
+ Halle C6, Stand 221
+
+[mehr Informationen](https://bau-muenchen.com/de/messe/)
+
 [Arbeitskleidung](https://www.strauss.com/de/de/arbeitskleidung/)
 
  Von Workwear

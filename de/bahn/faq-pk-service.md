@@ -6482,7 +6482,7 @@ Die DB Bestpreissuche hilft Ihnen auf bahn.de und in der App DB Navigator, unser
 **Was Sie beachten sollten:**
 
 * Die DB Bestpreissuche zeigt unsere günstigsten, ermittelbaren Preise für den ausgewählten Tag an.
-* Für manche Verbindungen (z. B. bestimmte Verbundtickets) wird im ersten Schritt kein Preis angezeigt, obwohl diese verkauft werden. Deren Preis kann günstiger sein als die Preise über die DB Bestpreissuche. Der Preis kann im nächsten Schritt angezeigt werden.
+* Die Preise für Verbindungen anderer (nationaler oder internationaler) Anbieter können derzeit in der Option "Unsere Bestpreise anzeigen" nicht abgerufen werden. Wenn Sie die Option deaktivieren, können für diese Verbindungen weitere, gegebenenfalls günstigere Preise verfügbar sein.
 * Verbindungen ohne Ticketverkauf werden zur Information am Ende der Liste aufgeführt.
 * Die DB Bestpreissuche ist nur für zukünftige Verbindungen verfügbar, nicht für Reisen am selben Tag.
 
