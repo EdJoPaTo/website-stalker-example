@@ -2764,7 +2764,7 @@ Ob ein Kind alleine reisen kann, entscheiden Sie als Erziehungsberechtigte aufgr
 
 Das Fundsachenmanagement für Fundsachen aus Zügen wird von der DB InfraGO AG im Auftrag der hier genannten Eisenbahnverkehrsunternehmen durchgeführt:
 
-Züge der Abellio Rail Mitteldeutschland GmbH, agilis Verkehrsgesellschaft mbH & Co. KG, agilis Eisenbahngesellschaft mbH & Co.KG und Arverio Bayern, Arverio BW, DB Regio AG, DB Fernverkehr AG, DB RegioNetz Verkehrs-GmbH Erzgebirgsbahn, DB RegioNetz Verkehrs-GmbH Kurhessenbahn, DB RegioNetz Verkehrs-GmbH SüdostBayernBahn, DB RegioNetz Verkehrs-GmbH Westfrankenbahn,  Eurobahn – Keolis, Erfurter Bahn GmbH, Eurostar, HLB Hessenbahn GmbH (nur Teilnetz Südhessen-Untermain, Ländchesbahn, RE 98, RE 99, RB 24, RB 45, RB 46, RB 47, RB 48, RB 52 und Mittelhessenexpress), National Express Rail GmbH (NEX), NordBahn, NordWestBahn GmbH (NWB) – (nur Teilnetze Ostwestfalen, Weser Ems und Regio S-Bahn), RheinRuhrBahn (nur Linien RE 14; RB 31, RB 36; RE 44 und S 7), SNCF Voyages Deutschland GmbH, SWEG (Nur Bahnnetzen 8a (Ortenau-S-Bahn und Hermann-Hesse-Bahn), 8b (Europabahn) und 9b (Breisgau-S-Bahn Los 2, Freiburger Y)), trans regio Deutsche Regionalbahn GmbH, WestfalenBahn GmbH, TRI Train Rental GmbH, Vias Rail GmbH (nur RE 19, RE 35, RB 91, RE 16 und RB 10-Rheingaulinie), S-Bahn Dresden, S-Bahn Hamburg, S-Bahn Magdeburg, S-Bahn Mitteldeutschland, S-Bahn München, S-Bahn Rhein-Main, S-Bahn Rhein-Neckar, S-Bahn Rhein-Ruhr, S-Bahn Rostock und S-Bahn Stuttgart.
+Züge der Abellio Rail Mitteldeutschland GmbH, agilis Verkehrsgesellschaft mbH & Co. KG, agilis Eisenbahngesellschaft mbH & Co.KG und Arverio Bayern, Arverio BW, DB Regio AG, DB Fernverkehr AG, DB RegioNetz Verkehrs-GmbH Erzgebirgsbahn, DB RegioNetz Verkehrs-GmbH Kurhessenbahn, DB RegioNetz Verkehrs-GmbH SüdostBayernBahn, DB RegioNetz Verkehrs-GmbH Westfrankenbahn, Die Länderbahn GmbH**,** Eurobahn – Keolis, Erfurter Bahn GmbH, Eurostar, HLB Hessenbahn GmbH (nur Teilnetz Südhessen-Untermain, Ländchesbahn, RE 98, RE 99, RB 24, RB 45, RB 46, RB 47, RB 48, RB 52 und Mittelhessenexpress), National Express Rail GmbH (NEX), NordBahn, NordWestBahn GmbH (NWB) – (nur Teilnetze Ostwestfalen, Weser Ems und Regio S-Bahn), RheinRuhrBahn (nur Linien RE 14; RB 31, RB 36; RE 44 und S 7), SNCF Voyages Deutschland GmbH, SWEG (Nur Bahnnetzen 8a (Ortenau-S-Bahn und Hermann-Hesse-Bahn), 8b (Europabahn) und 9b (Breisgau-S-Bahn Los 2, Freiburger Y)), trans regio Deutsche Regionalbahn GmbH, WestfalenBahn GmbH, TRI Train Rental GmbH, Vias Rail GmbH (nur RE 19, RE 35, RB 91, RE 16 und RB 10-Rheingaulinie), S-Bahn Dresden, S-Bahn Hamburg, S-Bahn Magdeburg, S-Bahn Mitteldeutschland, S-Bahn München, S-Bahn Rhein-Main, S-Bahn Rhein-Neckar, S-Bahn Rhein-Ruhr, S-Bahn Rostock und S-Bahn Stuttgart.
 
 Wenn Sie Ihren Gegenstand in einem anderen Zug verloren haben, setzen Sie sich bitte mit der jeweiligen Bahn in Verbindung.
 
@@ -4639,9 +4639,9 @@ Ja, Sie zahlen ein Bearbeitungsentgelt, wenn Sie einen verlorenen Gegenstand aus
 
 * Sie zahlen 20 Euro Bearbeitungsentgelt plus die Versandkosten für das Zielland.
 
-**Versand per ic:kurier:**
+**Versand aus der Fundstelle per Sameday Rail (ehemals ic:kurier):**
 
-* Sie können in dringenden Fällen IC-Kurier wählen. Buchen Sie den Versand online unter [booking.time-matters.com](https://booking.time-matters.com/de/search). Die Gebühren richten sich nach den aktuellen Tarifen von IC-Kurier.
+* Sie können in dringenden Fällen Sameday Rail wählen. Buchen Sie den Versand online unter [booking.time-matters.com](https://booking.time-matters.com/de/search). Die Gebühren richten sich nach den aktuellen Tarifen von Sameday Rail.
 
 **Abweichende Regelungen für die Netze Elbe-Spree und Lausitz (DB Regio AG):**
 

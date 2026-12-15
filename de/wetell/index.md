@@ -225,6 +225,16 @@ Für ein anderes Wirtschaften.
 
 [Zu den Tarifen](https://www.wetell.de/#tarife)
 
+Hallo Freiburg.
+Wir machen jetzt auch Internet.
+==========
+
+Glasfaser-Internet, das zu deinen Werten passt.
+Mit Engagement für Klimaschutz und Gemeinwohl.
+Und Service von Mensch zu Mensch.
+
+[Glasfaser-Internet kennenlernen](https://glasfaser.wetell.de/#Glasfaser-Adresspruefung)
+
 ---
 
 Wir leben unsere Werte – jeden Tag.

@@ -93,11 +93,6 @@ Unser Interview-Blog lässt Menschen zu Wort kommen, die sich tagtäglich dafür
 
   Das französische Unternehmen Murena arbeitet ständig daran, Datenlöcher in deinem Android Betriebssystem für dich zu schließen. Also haben wir Gründer und Linux-Pionier Gaël Duval ins WEtell Spotlight gesetzt.
 
-* [WeDoSolar](https://www.wetell.de/community/spotlight/wedosolar)
-  ----------
-
-  „Haushalte sollen über 50 % ihres Energiebedarfs durch Solarenergie decken können, und das zu einem Bruchteil der Kosten, die Solarteure verlangen.“ Mit kostengünstigen Lösungen bringt WeDoSolar die Solarenergie in die Breite.
-
 * [iFixit](https://www.wetell.de/community/spotlight/ifixit)
   ----------
 

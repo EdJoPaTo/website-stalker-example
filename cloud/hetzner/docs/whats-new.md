@@ -3,6 +3,10 @@ What's New
 
 This page tracks major releases and incremental improvements for the Hetzner platform.
 
+### New Hetzner Inference model: Qwen4 35B ###
+
+To expand our model range, we have now introduced the model Qwen4 35B, which is suitable for a range of applications, including fast coding, tool calling, and large-document analysis.
+
 ### Hetzner Inference API now available ###
 
 The new Hetzner Inference API allows you to integrate various AI models into your own applications and projects with high flexibility.

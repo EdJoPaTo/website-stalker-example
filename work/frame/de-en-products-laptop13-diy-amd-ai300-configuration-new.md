@@ -181,7 +181,7 @@ Keyboard
 
 Power Adapter
 
-* Power Adapter, Power Adapter - 60W - EU +€49
+* Power Adapter, Power Adapter - 60W - EU +€49  Backordered - Ships in 2-3 weeks - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions.
 * Power Adapter, None (bring your own)
 
  Expansion Cards
