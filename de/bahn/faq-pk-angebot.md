@@ -4994,7 +4994,7 @@ Nein, um sich in der App des jeweiligen Sharing-Anbieters einloggen zu können, 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/einloggen-sharinganbieter-mit-dbkundenkonto)
 
- Warum müssen die Namen aller Reisenden eingetragen werden?
+ Müssen die Namen aller Reisenden bei den Länder-Tickets eingetragen werden?
 ----------
 
 Das Länder-Ticket oder das Quer-durchs-Land-Ticket ist ein Angebot für Einzelpersonen und Gruppen, die einen Tag lang günstig durch ein Bundesland reisen möchten. Der Weiterverkauf oder auch das Verschenken eines benutzten Tickets ist nicht gestattet.
@@ -5022,6 +5022,14 @@ Die Eintragungen können wie nachfolgend beschrieben vorgenommen werden:
 * Alle Reisenden an geeigneter Stelle auf der Vorder- oder Rückseite der Fahrkarte
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/eintrag-aller-reisenden)
+
+ Müssen bei den NRW 24h Tickets die Namen aller Reisenden eingetragen werden?
+----------
+
+Nein. Sofern das Ticket mit einem Namensfeld ausgegeben wird, sind dort vor Fahrtantritt Vor- und Nachname des Fahrgasts in Druckbuchstaben einzutragen. Reisen mehrere Personen gemeinsam, genügt die Angabe von Vor- und Nachname der Person mit der längsten Reisestrecke.
+Auf Nachfrage muss sich der Fahrgast durch einen amtlichen Lichtbildausweis ausweisen können.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/eintrag-aller-reisenden-nrw)
 
  Warum muss ich für die Nutzung von DB Benefits meine Einwilligung erteilen?
 ----------
@@ -12896,7 +12904,7 @@ Maximale Entleihdauer: Bikesharing soll schnelle und flexible Mobilität auf der
  Wo finde ich die Tarifbedingungen?
 ----------
 
-Die Beförderungsbedingungen und Geltungsbereiche der Schöner-Tag24h Tickets NRW finden Sie unter
+Die Beförderungsbedingungen und Geltungsbereiche der 24hTickets NRW finden Sie unter
 
 * [infoportal.mobil.nrw](https://infoportal.mobil.nrw/nrw-tarif/tarifbestimmungen.html)
 

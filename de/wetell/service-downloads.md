@@ -141,7 +141,7 @@ Hier findest du alle wichtigen Dokumente zu deinem Mobilfunktarif – von AGBs u
 
 #### GWÖ-BERICHT ####
 
-[GWÖ-Bilanz (PDF 11 MB)](https://www.wetell.de/web-assets/wetell/site//41d97794d5aa9690ed38835652d2b63bb7bd6f4e/WEtell_GWOe-Bilanz_2025.pdf)
+[GWÖ-Bilanz (PDF 11 MB)](https://www.wetell.de/web-assets/wetell/site//4a009ac53884edcd60d1ea983cb160e34191db36/WEtell_GWOe-Bilanz_2025.pdf)
 
 [GWÖ-Zertifikat (PDF 254 kB)](https://www.wetell.de/web-assets/wetell/site//3f91508144a1769b172d720d008fd3f1cc85504b/2026-wetell-zertifikat-gwoe.pdf)
 

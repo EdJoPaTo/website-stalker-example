@@ -323,8 +323,8 @@ USB-C quantity
 * Aluminum - Silver
 * Plastic - Orange
 * Plastic - Lavender
-* Plastic - Sage
-* Plastic - Bubblegum
+* Plastic - Sage (Out of stock)
+* Plastic - Bubblegum (Out of stock)
 * Plastic - Black
 * Plastic - Gray
 * Plastic - Translucent
