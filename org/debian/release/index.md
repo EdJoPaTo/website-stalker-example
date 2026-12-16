@@ -18,6 +18,7 @@ Recent stable release updates
 Recent release updates
 ----------
 
+* `[2026-12-15]` [Bits from the Release Team: forky freeze planning](https://lists.debian.org/debian-devel-announce/2026/12/msg00005.html)
 * `[2026-05-10]` [Bits from the Release Team](https://lists.debian.org/debian-devel-announce/2026/05/msg00001.html)
 * `[2025-08-09]` [Bits from the Release Team: checks, calendars, and cleanups](https://lists.debian.org/debian-devel-announce/2025/09/msg00001.html)
 * `[2025-08-09]` [Bits from the Stable Release Managers](https://lists.debian.org/debian-devel-announce/2025/08/msg00003.html)
@@ -27,7 +28,6 @@ Recent release updates
 * `[2025-03-29]` [Bits from the Release Team: trixie freeze started](https://lists.debian.org/debian-devel-announce/2025/03/msg00011.html)
 * `[2025-01-22]` [Bits from the Release Team: trixie freeze dates](https://lists.debian.org/debian-devel-announce/2025/01/msg00004.html)
 * `[2023-12-16]` [Bits from the Release Team: Cambridge sprint update](https://lists.debian.org/debian-devel-announce/2023/12/msg00003.html)
-* `[2023-06-10]` [Bits from the Release Team: a trixie customer](https://lists.debian.org/debian-devel-announce/2023/06/msg00001.html)
 
 Planned point releases
 ----------
@@ -45,7 +45,11 @@ These dates are subject to change and the confirmed date for each version will b
 Key release dates
 ----------
 
-Debian 13 "trixie" was released on 9 August 2025.
+* `2027-03-15` [Transition and Toolchain Freeze](https://release.debian.org/testing/freeze_policy.html#transition)
+* `2027-04-15` [Soft Freeze](https://release.debian.org/testing/freeze_policy.html#soft)
+* `2027-05-15` [Hard Freeze - for key packages and packages without autopkgtests](https://release.debian.org/testing/freeze_policy.html#hard)
+* `[TBA]` [Full Freeze](https://release.debian.org/testing/freeze_policy.html#full)
+* `[TBA]` Deadline for unblock requests
 
 Useful links
 ----------

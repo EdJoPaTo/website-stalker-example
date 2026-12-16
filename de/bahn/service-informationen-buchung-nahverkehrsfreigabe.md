@@ -83,7 +83,7 @@ Diese Tickets werden nicht anerkannt:
 
 #### Details zur Strecke Rostock – Schwerin – Hamburg ####
 
-Sie können mit bestimmten Tickets im Deutschlandtarif auf der Strecke Rostock Hauptbahnhof – Schwerin Hauptbahnhof – Hamburg Hauptbahnhof folgende ICE nutzen: **ICE 1521/1520**
+Sie können mit bestimmten Tickets im Deutschlandtarif auf der Strecke Rostock Hauptbahnhof – Schwerin Hauptbahnhof – Hamburg Hauptbahnhof folgende ICE nutzen: **ICE** **1031/1030**
 
 Folgende Tickets des Deutschlandtarifs werden anerkannt:
 

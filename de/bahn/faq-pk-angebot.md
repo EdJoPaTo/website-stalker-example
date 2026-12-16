@@ -5450,11 +5450,11 @@ Nein. Für die Mitnahme von Fahrrädern brauchen Sie eine Fahrradtageskarte pro 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fahrrad-mitnehmen-baden-wuerttemberg-ticket)
 
- FahrradTicket NRW - 1 Fahrrad, 24 Stunden
+ 24hFahrradTicket NRW - 1 Fahrrad, 24 Stunden
 ----------
 
 * Fahrradmitnahme bei beliebig vielen Fahrten innerhalb von 24 Stunden
-* Gilt für 1 Fahrrad; wenn mehrere Personen gemeinsam mit einem Ticket unterwegs sind, braucht jedes Fahrrad ein eigenes FahrradTagesTicket NRW
+* Gilt für 1 Fahrrad; wenn mehrere Personen gemeinsam mit einem Ticket unterwegs sind, braucht jedes Fahrrad ein eigenes 24hFahrradTicket NRW
 * Gilt nur in Zusammenhang mit einem Ticket des NRW-Tarifs, einem Verbundticket des AVV-, VRR-, VRS- oder WestfalenTarifs oder mit einem Deutschland-Ticket
 * Erhältlich an DB Automaten, in den DB Reisezentren, DB Agenturen, Reisebüros mit DB-Lizenz und hier online über die Verbindungsauskunft "Strecke auswählen" (Tipp: Geben Sie bei "Reisenden, Fahrräder, Ermäßigung" 1 Fahrrad an, damit Sie das Ticket angezeigt bekommen.)
 
@@ -5936,15 +5936,6 @@ Es gilt eine Zugbindung für die gebuchten Fernverkehrszüge (ICE, IC/EC) innerh
 [Infos zum Kauf](https://www.bahn.de/faq/wie-kann-ich-das-angebot-gruppeundspar-europa-buchen)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/gilt-die-zugbindung-fuers-gruppeundspar-europa-angebot)
-
- Gilt mein BahnCard Rabatt auch für das City-Ticket?
-----------
-
-Nein, der BahnCard Rabatt wird in den Spar- und Super Sparpreisen ausschließlich auf den Preisanteil der Fernverkehrsreise gewährt. Das zusätzliche City-Ticket beim Sparpreis und Super Sparpreis wird nicht rabattiert, da es nicht Teil des Spar- bzw. Super-Sparpreis ist, sondern der jeweilige Verbundpreis zur Anwendung kommt, so dass dessen Entgelt an den jeweiligen Verkehrsverbund fließt.
-
-In den Flexpreisen wird das City-Ticket kostenlos hinzugegeben. Hier übernimmt die DB die Kosten.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/gilt-mein-bahncard-rabatt-auch-fuer-city-ticket)
 
  Greift meine BahnCard bei Buchung des 1. Klasse Upgrades?
 ----------
@@ -13264,7 +13255,7 @@ Die Buchungsfunktion “Zum 1. Klasse-Upgrade via Meine Reisen” ist mit dem Bu
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/upgrade-fahrrad-monat)
 
- NRW-Tarif - Upgrade in die 1. Klasse
+ NRW-Tarif - NRWupgrade1.KlasseFahrt
 ----------
 
 * Gilt für **1 Fahrt** in Richtung auf ein Fahrtziel mit allen Verbundverkehrsmitteln, in denen ein nordrhein-westfälischer Verbundtarif angewendet wird, sowie auf den Strecken laut Anhang 1b der Tarifbestimmungen. Umstiege sind zugelassen, Rundfahrten oder Rückfahrten jedoch nicht gestattet.
@@ -13582,7 +13573,12 @@ Die Rückzahlung des Reservierungsentgelts können Sie (formlos) im Servicecente
 
 Nur der Vertragspartner oder die Vertragspartnerin darf einer Vertragsänderung zustimmen.
 
-Ist die Funktion nicht sichtbar, wurde das Abo möglicherweise mit den Daten der reisenden Person verknüpft. Fügen Sie es erneut mit Geburtsdatum und Postleitzahl der bestellenden Person hinzu.
+Sind die Antwortoptionen im Aboportal nicht sichtbar, wurde das Abo möglicherweise mit den Daten der reisenden Person verknüpft. Fügen Sie es erneut mit Geburtsdatum und Postleitzahl der bestellenden Person hinzu.
+
+Nach Ablauf der Reaktionsfrist und Kündigung des Abos, kann bis zum Kündigungsdatum noch eine Reaktivierung unter Zustimmung der neuen Tarifbedingungen erfolgen. Auch diese Funktion wird nur dem Vertragspartner angezeigt.
+
+* [Zum Aboportal](https://abo.bahn.de/)
+* [Was muss ich beachten, wenn ich den Abovertrag für eine andere Person verwalten möchte?](https://www.bahn.de/faq/abovertrag-fuer-andere-verwalten)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vertragsaenderung-anderer-reisender)
 

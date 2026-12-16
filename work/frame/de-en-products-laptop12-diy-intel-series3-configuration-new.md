@@ -93,7 +93,8 @@ Memory
 
 Storage
 
-* Storage, SANDISK SN770M PCIe® 4.0 M.2 2230 - 500GB +€150
+ Available
+
 * Storage, SANDISK SN770M PCIe® 4.0 M.2 2230 - 1TB +€285
 * Storage, SANDISK SN770M PCIe® 4.0 M.2 2230 - 2TB +€552
 * Storage, None (bring your own)
