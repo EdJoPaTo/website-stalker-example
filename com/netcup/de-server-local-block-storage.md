@@ -1,128 +1,310 @@
-Local Block Storage
+Mehr Platz & mehr Sicherheit
+----------
 
+Storage & Backup Lösungen
 ==========
 
-* Einfache und kostengünstige Speichererweiterung
-* Je nach Produkt bis zu 8 TB skalierbar
-* Schnelle Erweiterung bei Kapazitätsengpässen
-* Keine Mindestvertragslaufzeit
-* Hohe Performance in der Datensicherung
-* Skalierbare Infrastruktur
+Für deinen Server gibt es bei netcup vier Erweiterungen rund um Speicher und Datensicherung. Jede löst ein anderes Problem. Hier findest du heraus, welche du brauchst.
 
-ab
-
-0,01 €
-
- pro Monat
-
-[Im Kundenbereich bestellen\>](https://www.netcup.com/de/server/local-block-storage#details)
-
-**Local Block Storage**
+**Vier Optionen, unterschiedliche Use-Cases**
 ----------
 
-Local Block Storage bietet dir eine **einfache und kostengünstige Möglichkeit**, deiner bestehenden virtuellen Maschine **zusätzliche Festplatten** hinzuzufügen – ganz **ohne langfristige Bindung** oder Ausfallzeiten. Local Block Storage ist verfügbar für unsere Produkte Root-Server ab G9, [VPS x86 ab G10](https://www.netcup.com/de/server/vps) und [VPS ARM64 G11](https://www.netcup.com/de/server/arm-server) (erweiterbar bis max. 8 TB), [vGPU](https://www.netcup.com/de/server/vgpu) (erweiterbar bis max. 4 TB) sowie ausgewählte Angebote der VPS x86 G11s und Lite-Tarife (erweiterbar bis max. 4 TB).
+Zusätzlicher Speicher schützt deine Daten nicht automatisch, und ein Snapshot ersetzt kein Backup, weil er auf demselben System liegt wie dein Server. Die vier einzelnen Lösungen sind deshalb keine Alternativen, sondern ergänzen sich gegenseitig. Wichtig ist der Unterschied zwischen Speicherplatz und Sicherung: Viele nutzen eine Kombination, etwa Backup für die tägliche Sicherung und Snapshots vor größeren Änderungen.
 
-Was ist Local Block Storage?
+Die folgende Übersicht zeigt dir, was jede Lösung bei netcup kann, wofür sie gedacht ist und wo ihre Grenzen liegen.
+
+### Entscheidung in drei Fragen ###
+
+* #### Geht es dir um Sicherheit oder um reinen Platz?  ####
+
+* #### Soll alles automatisch laufen oder steuerst du selbst?  ####
+
+* #### Greift ein Server auf die Daten zu oder mehrere? ####
+
+* [](https://www.netcup.com/de/storage-und-backup-loesungen/snapshots)
+
+  ###  ###
+
+  Snapshots
+  ----------
+
+  #### Du willst Änderungen machen und bei Bedarf schnell zurück ####
+
+  Bevor du ein Update einspielst oder etwas umbaust, hältst du den aktuellen Stand deiner Disk fest. Läuft etwas schief, setzt du sie mit wenigen Klicks zurück. Snapshots liegen auf demselben System wie dein Server. Offline-Snapshots kannst du gegen Gebühr exportieren, herunterladen oder auf einen anderen deiner Server übertragen.
+
+  [Mehr erfahren](https://www.netcup.com/de/storage-und-backup-loesungen/snapshots)
+
+* [](https://www.netcup.com/de/storage-und-backup-loesungen/automatisches-backup)
+
+  ###  ###
+
+  Automatische Backups
+  ----------
+
+  #### Du willst deine Daten absichern, ohne dich darum zu kümmern ####
+
+  Einmal aktiviert, sichern wir deine Disk jeden Tag automatisch auf einem separaten physischen System. Die letzten 7 Backups stehen dir zur Verfügung, und die Wiederherstellung startest du selbst im Server Control Panel. Du musst nichts selbst einrichten oder planen. Du buchst das Backup pro Disk und kannst es jederzeit kündigen. Gegen Gebühr lassen sich Backups auch exportieren und herunterladen.
+
+  [Mehr erfahren](https://www.netcup.com/de/storage-und-backup-loesungen/automatisches-backup)
+
+* [](https://www.netcup.com/de/storage-und-backup-loesungen/local-block-storage)
+
+  ###  ###
+
+  Local Block Storage
+  ----------
+
+  #### Dir geht der Speicherplatz aus und du brauchst mehr ####
+
+  Du erweiterst deinen Server um zusätzliche Disks, ab 1 GB und ohne Mindestlaufzeit mit monatlicher Abrechnung. So wächst dein Server mit deinen Daten mit. Local Block Storage ist reiner Speicherplatz, keine automatische Sicherung und liegt auf demselben System wie dein Server.
+
+  [Mehr erfahren](https://www.netcup.com/de/storage-und-backup-loesungen/local-block-storage)
+
+* [](https://www.netcup.com/de/storage-und-backup-loesungen/storage-space)
+
+  ###  ###
+
+  Storage Space
+  ----------
+
+  #### Speicher für mehrere Server oder deine eigene Backup-Lösung ####
+
+  Storage Space ist dein Netzwerkspeicher auf einem redundanten Speichersystem außerhalb deines Servers. Du bindest ihn per NFS ein, nutzt ihn von mehreren Servern und externen Clients aus und bestimmst selbst, was, wann und wie lange du speicherst. Das ist ideal für Admins mit eigener Backup-Strategie.
+
+  [Mehr erfahren](https://www.netcup.com/de/storage-und-backup-loesungen/storage-space)
+
+Typische Use Cases & Kombinationen
 ----------
 
-**Local Block Storage** ist eine einfache und schnelle Möglichkeit **Speichererweiterung bei Kapazitätsengpässen** durchzuführen. Es können hierfür einfach weitere Block Storages in **Form von Festplatten** in die virtuellen Maschinen eingehängt werden. Diese Form der Technologie eignet sich ideal für [virtuelle Server](https://www.netcup.com/de/server/vps) und [Root-Server](https://www.netcup.com/de/server/root-server), die von der höheren Geschwindigkeit dieser Speichermethode profitieren. Die **Daten werden in Blöcken gespeichert**, wobei jeder Block eine feste Größe hat. Wählen Sie ab 1 GB und bis zu insgesamt 8 TB Speicherbedarf, je nach Produkt.
+Schon einzeln sind Snapshots, automatische Backups, LBS und Storage Space wichtige Tools, mit denen man seine Daten auf die eine oder andere Weise schützen kann. Doch erst in Kombination miteinander entfalten sie ihr volles Potenzial. Die hier genannten Use Cases sind nur der Anfang und können auf verschiedenste Weise erweitert und neu gedacht werden.
 
-Viele Anwendungsfälle finden mit Hilfe der **Local Block Storage** Produkte von [netcup](https://www.netcup.com/de/server) die passende Lösung bei Speicher-Upgrades. Einfach den gewünschten Speicherplatz online kaufen und von den **Top-Preisen** profitieren.
+* ### Website oder Shop auf einem Server ###
 
-Mehr über [Local Block Storage](https://www.netcup.com/de/helpcenter/dokumentation/server/local-block-storage).
+  Das Backup sichert täglich deine Disk, vor Updates setzt du zusätzlich einen Snapshot für den schnellen Rückweg.
 
-Wie bestelle ich mehr Speicherplatz?
+* ### Wachsende Datenbank ###
+
+  Mit Local Block Storage bekommt deine Datenbank mehr Platz, mit dem Backup für Local Block Storage sicherst du auch diese Disk täglich.
+
+* ### Server mit geteilten Daten ###
+
+  Uploads, Medien oder Konfigurationen liegen zentral auf Storage Space, die Systemdisks deiner Server sicherst du mit dem Backup.
+
+* ### Eigene Backup-Strategie  ###
+
+  Das Backup sorgt für eine schnelle Wiederherstellung bei netcup. Eine weitere Kopie legst du mit deinen eigenen Tools auf Storage Space ab oder lädst einen Backup-Export zu dir herunter.
+
+Dein Server, deine Daten, deine Entscheidung
 ----------
 
-1. Öffnen Sie das [Customer Control Panel (CCP)](https://www.customercontrolpanel.de/) und melden Sie sich mit Ihren Anmeldedaten an.
+Bei Root-Servern und VPS hast du die volle Kontrolle. Das heißt auch, dass du entscheidest, wie deine Daten gesichert werden. Wir stellen dir die Werkzeuge bereit: vom automatischen Backup, das ohne Aufwand täglich läuft, bis zum Netzwerkspeicher für deine eigene Strategie. Überleg dir am besten schon heute deine Strategie. Dann kannst du dich entspannt zurücklehnen.
 
-2. Navigieren Sie zum Menüpunkt "**Produkte**" und wählen Sie den Server aus, für den Sie zusätzlichen Speicherplatz bestellen möchten.
+Backup
 
-3. Klicken Sie auf den Tab "**Local Block Storage**". Dort können Sie die gewünschte Größe für Ihren Speicherplatz auswählen und den Bestellvorgang abschließen.
+Snapshot
 
-Vorteile von Local Block Storage als Datenspeicher
+Local Block Storage
+
+Storage Space
+
+Use Case
+
+Automatische Datensicherung
+
+Rückweg von Änderungen
+
+Mehr Speicher für einen Server
+
+Gemeinsamer Netzwerkspeicher
+
+Aufbewahrungsdauer
+
+automatisch, täglich
+
+manuell im SCP
+
+Selbstverwaltung
+
+Selbstverwaltung
+
+Speicherort
+
+externes Speichersystem
+
+ Es handelt sich hierbei um kein Offsite Backup. Garantiert ist ein anderer physischer Node, der sich am selben Standort befinden kann.
+
+selbes Server-System
+
+selbes Server-System
+
+externes Speichersystem
+
+Schutz bei Hardwareausfall
+
+enthalten
+
+nicht enthalten
+
+nicht enthalten
+
+enthalten
+
+Nutzbar von mehreren Servern
+
+nicht enthalten
+
+nicht enthalten
+
+nicht enthalten
+
+enthalten
+
+Einrichtung notwendig
+
+nein
+
+nein
+
+Disk partitionieren, formatieren
+
+NFS einbinden, IP-Freigabe
+
+Export möglich
+
+enthalten
+
+enthalten
+
+direkter Zugriff auf Disk
+
+direkter Zugriff auf Disk
+
+Bestellung
+
+CCP, Neubestellung im Shop
+
+CCP
+
+CCP
+
+CCP
+
+Verfügbar für
+
+alle Root-Server und VPS
+
+alle Root-Server und VPS
+
+ausgewählte RS und VPS
+
+ Root-Server ab G9, VPS x86 ab G10, VPS ARM64 G11, vGPU, ausgewählte G11s- und Lite-Tarife
+
+alle Root-Server und VPS
+
+Laufzeit & Kündigung
+
+keine Mindestlaufzeit
+
+ Abrechnung bis zum Kündigungstag
+
+nicht enthalten
+
+keine Mindestlaufzeit
+
+ Abrechnung bis zum Kündigungstag
+
+keine Mindestlaufzeit
+
+ Ein Storage Space ist Add-on eines vServers. Wenn also der vServer gekündigt wird, wird auch der Storage Space gelöscht.
+
+Abrechnung
+
+fester Monatspreis je Disk
+
+ab 1,00 € / Snapshot
+
+ Preis variiert je nachdem, wie viele Snapshots man auf einmal bestellt. Start bei 1,00 € / Snapshot.
+
+0,012 € / GB
+
+ pro GB tagesbasiert
+
+Fixer Tarifpreis
+\+ ab 0,024 € / GB mehr
+
+ ab 0,024 € pro GB
+
+[zu Backups](https://www.netcup.com/de/storage-und-backup-loesungen/automatisches-backup)
+
+[zu Snapshots](https://www.netcup.com/de/storage-und-backup-loesungen/snapshots)
+
+[zu Local Block Storage](https://www.netcup.com/de/storage-und-backup-loesungen/local-block-storage)
+
+[zu Storage Space](https://www.netcup.com/de/storage-und-backup-loesungen/storage-space)
+
+FAQs zu Storage und Backup Lösungen
 ----------
 
-### **Kostengünstig** ###
+* #### Was passiert mit meinen Snapshots, wenn ich ein Backup zurückspiele? ####
 
-Wählen Sie ab 1 GB und bis zu insgesamt 8 TB Speicherbedarf, je nach Produkt. So können neben kleinen Setups auch größere Data-Szenarien kostengünstig gesteuert werden.
+  Die Ziel-Disk wird vollständig überschrieben, vorhandene Snapshots dieser Disk werden dabei gelöscht. Willst du den aktuellen Stand behalten, spiel das Backup auf eine andere Disk oder einen Server zurück.
 
-### **Mehr Flexibilität** ###
+* #### Kann ich die Lösungen kombinieren? ####
 
-**Unabhängig von jeglicher Laufzeit** können Sie Ihre Speichererweiterung individuell konfigurieren. Das macht Sie unabhängig bei auftretenden Leistungsspitzen. Die gebuchte Speicherkapazität wird tagesbasiert abgerechnet.
+  Ja, sie ergänzen sich. Ein typisches Setup: LBS für mehr Platz, das Backup für die tägliche Sicherung und ein Snapshot vor jedem größeren Update.
 
-### **Skalierbarkeit** ###
+* #### Wann passt Storage Space besser als das Backup? ####
 
-Sollten Sie **kurz- oder längerfristig** auf **mehr Speicherkapazität** angewiesen sein, dann ist eine Skalierung bei Ihren Anwendungsfällen jederzeit möglich. Der individuelle Bedarf an erweiterbaren Speichermöglichkeiten macht Sie agiler - perfekt für jedes Start-up!
+  Das Backup passt, wenn du nichts einrichten willst: aktivieren, fertig.
 
-### **Hohe Performance** ###
+  Storage Space passt, wenn du eine eigene Backup-Strategie hast und selbst bestimmst, was, wann und wie lange du speicherst, zum Beispiel mit restic, borg oder rsync. Außerdem ist er die Wahl, wenn mehrere Server oder externe Clients auf denselben Speicher zugreifen sollen.
 
-Die Sicherheit von hoher Performance ist auch mit der Hinzunahme von Local Block Storage zu jeder Zeit gewährt. Ihre Anwendungen laufen **ohne jegliche Performance-Verluste** bei mehr Speicherkapazität.
+* #### Wie werden die Lösungen abgerechnet? ####
 
-Anwendungsfälle mit Local Block Storage
-----------
+  Backup: fester Monatspreis je Disk, keine Abrechnung nach Verbrauch. Jederzeit kündbar, abgerechnet wird anteilig. Local Block Storage: 0,012 € pro GB und Monat zzgl. MwSt., tagesgenau abgerechnet und ohne Mindestlaufzeit. Storage Space: Grundvolumen ab 250 GB inklusive, weiterer Speicher nach Verbrauch ab 0,024 € pro GB. Speicher und Traffic sind im Tarif inklusive. Snapshots: Verfügbar ab 1,00 € pro Snapshot im CCP.
 
-* **Datensicherung und Wiederherstellung**
-  Unerlässlich für jede Datensicherung sind Backups. Die Sicherung des Datenbestandes kann zu höheren Auslastungen des Speicherbedarfs führen, welche mittels Local Block Storage bei anderen virtuellen Maschinen einfach und effizient abgedeckt werden können.
+* #### Reicht ein Snapshot als Datensicherung? ####
 
-* **Skalierbare Datenbankinfrastruktur**
-  Local Block Storage ermöglicht eine einfache Skalierung der Speicherkapazität von Datenbanken, um mit stetig wachsenden Datenvolumen umzugehen, ohne die [gesamte Datenbankarchitektur](https://www.netcup.com/de/ueber-netcup/netzwerk-infrastruktur) umgestalten zu müssen.
+  Nein. Fällt die Hardware aus, ist auch der Snapshot weg. Für echte Sicherheit brauchst du Daten auf einem getrennten System, also ein Backup oder Storage Space.
 
-* **Betriebssysteme**
-  Wachsende Betriebssysteme benötigen einen höheren Speicheraufwand in deren Aufgaben, weshalb Local Block Storage als ideale Lösung zur Kapazitätserweiterung dient.
+* #### Brauche ich für Local Block Storage ein eigenes Backup? ####
 
-* **Schnelle Bereitstellung von Ressourcen**
-  Local Block Storage ermöglicht die schnelle Bereitstellung von zusätzlichem Speicherplatz, um auf unvorhergesehene Bedarfsspitzen oder auf exponentiell wachsende Datenmengen reagieren zu können.
+  Ja. Local Block Storage ist keine Backup-Lösung. Backups für Local Block Storage buchst du separat im CCP.
 
-FAQs zu Local Block Storage
-----------
+* #### Kann ich meine Daten herunterladen oder mitnehmen? ####
 
-* #### Wie erfolgt die Abrechnung von Local Block Storage? ####
+  Ja. Backups und Offline-Snapshots lassen sich gegen Gebühr exportieren und herunterladen. Offline-Snapshots kannst du außerdem auf einen anderen deiner Server übertragen. Auf Storage Space greifst du per NFS zu, auch von externen Clients. Ein Export liegt 48 Stunden lang zum Download bereit und kostet ab 1,00 € pro Export.
 
-  Die **Abrechnung erfolgt alle 30 Tage**. Wenn keine Kündigung oder ein Upgrade vorgenommen wurde, wird der Storage in die Warteschlange gestellt. Die Kosten für die Nutzung werden mit der nächsten Rechnung fällig, basierend auf der Menge an gebuchtem Speichervolumen (30 Tage x Preis pro GB).
+* #### Ist Local Block Storage eine Datensicherung? ####
 
-* #### Wie erfolgt die Abrechnung von Local Block Storage im Falle einer Kündigung oder eines Upgrades? ####
+  Nein. Local Block Storage (LBS) ist zusätzlicher Speicherplatz für deinen Server, ab 1 GB und je nach Produkt bis 8 TB. Für die Absicherung deiner Daten gibt es das Backup.
 
-  Bei einer Kündigung wird **nur die Nutzung bis zum Kündigungsdatum berechnet**. Das bedeutet, es wird der Zeitraum seit der letzten Abrechnung bis zur Kündigung (zB. 15 Tage mit 100 GB) erfasst und in die Warteschlange gestellt, um mit der nächsten Rechnung abgerechnet zu werden.
+* #### Wo finde ich weitere Infos? ####
 
-  Bei einem Upgrade wird die Nutzung ebenfalls bis zum Zeitpunkt des Upgrades zum alten Preis berechnet und in die Warteschlange aufgenommen. Danach wird der neue Preis abgerechnet, sofern 30 Tage ohne weitere Upgrades vergangen sind.
-
-* #### Gibt es bei Local Block Storage Limitierungen hinsichtlich Dateisysteme? ####
-
-  Nein, es bestehen **keine Einschränkungen** bei der Wahl des Dateisystems auf unseren Local Block Storages.
-
-* #### Können VPS der G10s sowie G11s ebenso um Speicherplatz erweitert werden? ####
-
-  Für VPS x86 der G10s ist eine **Speichererweiterung leider nicht möglich**. Bei den VPS x86 der G11s hingegen können ausgewählte Angebote bis max. 2 TB erweitert werden.
-
-* #### Gibt es ein Mindest- und Maximalvolumen an Speicherkapazität für Local Block Storage bei netcup? ####
-
-  Die **minimale Kapazität liegt bei 1 GB**. Local Block Storage ist verfügbar für unsere Produkte Root-Server ab Generation G9, VPS x86 ab Generation G10 und ARM64 ab Generation G11 (jeweils erweiterbar bis max. 8 TB) sowie für ausgewählte Angebote der VPS x86 ab Generation G11s (bis max. 2 TB erweiterbar). **vGPU-Produkte können bis insgesamt max. 4 TB** **erweitert werden**.
-
-* #### Ist es möglich die Disks zu verkleinern? ####
-
-  Nein, dies ist **nicht möglich**. Möchte man seine gewählte Speicherkapazität reduzieren, so ist hierzu eine **neue, kleinere Speichereinheit zu wählen**, die Dateien der bestehenden Einheit in die neue, kleinere Kapazitätsgröße zu **übertragen**, um im Anschluss die **bestehende**, größere Speichereinheit zu **kündigen**.
-
-* #### Meine Frage ist hier nicht aufgelistet. Wo finde ich eine Antwort? ####
-
-  Mehr Informationen in unserem Help Center unter: [Local Block Storage](https://www.netcup.com/de/helpcenter/dokumentation/server/local-block-storage)
+  Weitere Informationen sowie die Dokumentation findest du im [Help Center](https://www.netcup.com/de/helpcenter).
 
 ### Weitere Angebote ###
 
 [Root-Server](https://www.netcup.com/de/server/root-server)
 
-[Local Block Storage](https://www.netcup.com/de/server/local-block-storage)
+[Automatisches Backup](https://www.netcup.com/de/storage-und-backup-loesungen/automatisches-backup)
 
-[Storage Space](https://www.netcup.com/de/server/server-storage)
+[Details zu unseren vServern](https://www.netcup.com/de/server/vserver-guenstig-qualitaet)
 
 [VPS (x86)](https://www.netcup.com/de/server/vps)
 
-[vServer Lite](https://www.netcup.com/de/server/vps-lite)
+[Snapshots](https://www.netcup.com/de/storage-und-backup-loesungen/snapshots)
 
 [CD-ROMs / DVDs / Images](https://www.netcup.com/de/server/vserver-images)
 
 [VPS (ARM64)](https://www.netcup.com/de/server/arm-server)
 
-[Erweiterungen](https://www.netcup.com/de/server/kvm-server-erweiterungen)
+[Local Block Storage](https://www.netcup.com/de/storage-und-backup-loesungen/local-block-storage)
 
-[Details zu unseren vServern](https://www.netcup.com/de/server/vserver-guenstig-qualitaet)
+[Reseller-Angebote](https://www.netcup.com/de/vserver-reseller)
+
+[vServer Lite](https://www.netcup.com/de/server/vps-lite)
+
+[Storage Space](https://www.netcup.com/de/storage-und-backup-loesungen/storage-space)
+
+[Erweiterungen](https://www.netcup.com/de/server/kvm-server-erweiterungen)

@@ -109,18 +109,24 @@ Wir bieten dir Service Level an, die die regulären Garantien zur Verfügbarkeit
 
 [Root-Server](https://www.netcup.com/de/server/root-server)
 
-[Local Block Storage](https://www.netcup.com/de/server/local-block-storage)
+[Automatisches Backup](https://www.netcup.com/de/storage-und-backup-loesungen/automatisches-backup)
 
-[Storage Space](https://www.netcup.com/de/server/server-storage)
+[Details zu unseren vServern](https://www.netcup.com/de/server/vserver-guenstig-qualitaet)
 
 [VPS (x86)](https://www.netcup.com/de/server/vps)
 
-[vServer Lite](https://www.netcup.com/de/server/vps-lite)
+[Snapshots](https://www.netcup.com/de/storage-und-backup-loesungen/snapshots)
 
 [CD-ROMs / DVDs / Images](https://www.netcup.com/de/server/vserver-images)
 
 [VPS (ARM64)](https://www.netcup.com/de/server/arm-server)
 
-[Erweiterungen](https://www.netcup.com/de/server/kvm-server-erweiterungen)
+[Local Block Storage](https://www.netcup.com/de/storage-und-backup-loesungen/local-block-storage)
 
-[Details zu unseren vServern](https://www.netcup.com/de/server/vserver-guenstig-qualitaet)
+[Reseller-Angebote](https://www.netcup.com/de/vserver-reseller)
+
+[vServer Lite](https://www.netcup.com/de/server/vps-lite)
+
+[Storage Space](https://www.netcup.com/de/storage-und-backup-loesungen/storage-space)
+
+[Erweiterungen](https://www.netcup.com/de/server/kvm-server-erweiterungen)

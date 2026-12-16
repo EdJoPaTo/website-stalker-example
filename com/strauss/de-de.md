@@ -1,4 +1,180 @@
-Highlight-Set
+Neuheiten
+---
+
+[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+
+ Geschenkideen
+---
+
+[](https://www.strauss.com/de/de/geschenkideen/)
+
+ % Sale
+---
+
+[](https://www.strauss.com/de/de/sale/)
+
+ ab nach
+draussen
+----------
+
+---
+
+ Jetzt kräftig sparen: Starke
+Outdoor-Styles zum starken Preis
+---
+
+ Neuheiten
+---
+
+[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+
+ Geschenkideen
+---
+
+[](https://www.strauss.com/de/de/geschenkideen/)
+
+ % Sale
+---
+
+[](https://www.strauss.com/de/de/sale/)
+
+ ab nach
+draussen
+----------
+
+---
+
+ Jetzt kräftig sparen: Starke
+Outdoor-Styles zum starken Preis
+---
+
+ Neuheiten
+---
+
+[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+
+ Geschenkideen
+---
+
+[](https://www.strauss.com/de/de/geschenkideen/)
+
+ % Sale
+---
+
+[](https://www.strauss.com/de/de/sale/)
+
+ ab nach
+draussen
+----------
+
+---
+
+ Jetzt kräftig sparen: Starke
+Outdoor-Styles zum starken Preis
+---
+
+ Jacke oder Hose, Herren
+
+ je 39,26 € (m. MwSt.)
+
+ je 32,99 € (o. MwSt.)
+
+ Jacke, Kinder
+
+ je 32,12 € (m. MwSt.)
+
+ je 26,99 € (o. MwSt.)
+
+ Jacke oder Hose, Damen
+
+ je 39,26 € (m. MwSt.)
+
+ je 32,99 € (o. MwSt.)
+
+[](https://www.strauss.com/de/de/hybridjacken/hybrid-strickjacke-e-s-trail-3134210-71502-1621.html)
+
+[](https://www.strauss.com/de/de/bundhosen/hybrid-funktionshose-e-s-trail-3164240-96082-1621.html)
+
+[](https://www.strauss.com/de/de/hybridjacken-damen/hybrid-kapuzenstrickjacke-e-s-trail-damen-3134220-71513-1803.html)
+
+[](https://www.strauss.com/de/de/berufshosen-damen/hybrid-funktionshose-e-s-trail-damen-3164220-96092-1803.html)
+
+[](https://www.strauss.com/de/de/hybridjacken-kinder/hybrid-kapuzenstrickjacke-e-s-trail-kinder-3134240-71562-1621.html)
+
+[](https://www.strauss.com/de/de/kinderhosen/funktionshose-e-s-trail-kinder-3162300-96122-1621.html)
+
+[](https://www.strauss.com/de/de/hybridjacken/hybrid-strickjacke-e-s-trail-3134210-71502-1621.html)
+
+[](https://www.strauss.com/de/de/bundhosen/hybrid-funktionshose-e-s-trail-3164240-96082-1621.html)
+
+[](https://www.strauss.com/de/de/hybridjacken-damen/hybrid-kapuzenstrickjacke-e-s-trail-damen-3134220-71513-1803.html)
+
+[](https://www.strauss.com/de/de/berufshosen-damen/hybrid-funktionshose-e-s-trail-damen-3164220-96092-1803.html)
+
+[](https://www.strauss.com/de/de/hybridjacken-kinder/hybrid-kapuzenstrickjacke-e-s-trail-kinder-3134240-71562-1621.html)
+
+[](https://www.strauss.com/de/de/kinderhosen/funktionshose-e-s-trail-kinder-3162300-96122-1621.html)
+
+ Verlängertes Umtauschrecht
+---
+
+ innerhalb der EU bis zum 31.01.2027
+
+Alles für den Job:
+Profi-Arbeitskleidung vom Experten
+
+==========
+
+---
+
+[Trustpilot](https://de.trustpilot.com/review/strauss.com/de)
+
+ Engelbird X-MAS-Socke
+---
+
+ Da steckt
+Freude drin
+----------
+
+---
+
+ Spielspaß mit Engelbird
+---
+
+ exklusiv & limitiert
+---
+
+ e.s.Engelbird X-MAS-Socke
+
+ 9,98 €
+
+ (m. MwSt.)
+
+ 8,39 € (ohne MwSt.)
+
+[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
+
+[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
+
+ e.s.Engelbird X-MAS-Socke
+
+ 9,98 €
+
+ (m. MwSt.)
+
+ 8,39 € (ohne MwSt.)
+
+[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
+
+[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
+
+ NEU
+---
+
+ NEU
+---
+
+ Highlight-Set
 ---
 
  4 Artikel im Set
@@ -75,80 +251,6 @@ zu jedem Set
 
 [](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
 
- Verlängertes Umtauschrecht
----
-
- innerhalb der EU bis zum 31.01.2027
-
-Alles für den Job:
-Profi-Arbeitskleidung vom Experten
-
-==========
-
----
-
-[Trustpilot](https://de.trustpilot.com/review/strauss.com/de)
-
- Engelbird X-MAS-Socke
----
-
- Da steckt
-Freude drin
-----------
-
----
-
- Spielspaß mit Engelbird
----
-
- exklusiv & limitiert
----
-
- e.s.Engelbird X-MAS-Socke
-
- 9,98 €
-
- (m. MwSt.)
-
- 8,39 € (ohne MwSt.)
-
-[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
-
-[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
-
- e.s.Engelbird X-MAS-Socke
-
- 9,98 €
-
- (m. MwSt.)
-
- 8,39 € (ohne MwSt.)
-
-[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
-
-[](https://www.strauss.com/de/de/geschenkideen-kinder/e-s-engelbird-x-mas-socke-7903960-5576222-0.html)
-
- NEU
----
-
- NEU
----
-
- Neuheiten
----
-
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
  Neuzugänge
 ---
 
@@ -194,44 +296,6 @@ für Damen
 [alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
 
 [alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Heizartikel
-----------
-
----
-
- Wärme auf Knopfdruck
----
-
- schnell aufgeheizt in 3 Stufen
----
-
- Heizartikel
-----------
-
----
-
- Wärme auf Knopfdruck
----
-
- Perfekt für
-eisige Tage
-----------
-
----
-
-[alle Heizartikel entdecken](https://www.strauss.com/de/de/heizprodukte/)
-
-[alle Heizartikel entdecken](https://www.strauss.com/de/de/heizprodukte/)
-
- Lädt bis zu zwei
-Heizartikel gleichzeitig.
-
-[Power-Bank gleich mitbestellen](https://www.strauss.com/de/de/ladegeraete/power-bank-pd-10-000-mah-7100650-8371573-0.html)
-
- Kann bis zu zwei Heizartikel gleichzeitig betreiben.
-
-[Power-Bank](https://www.strauss.com/de/de/ladegeraete/power-bank-pd-10-000-mah-7100650-8371573-0.html)
 
 [](https://www.strauss.com/de/de/damenblusen-hemden/e-s-fleecehemd-damen-3110920-87370-702.html)
 

@@ -10,7 +10,7 @@
 [Help](https://help.repebble.com/)
 [Blog](https://repebble.com/blog)
 
-[Buy a Pebble](https://repebble.com/watch#buy)
+0[Buy a Pebble](https://repebble.com/watch#buy)
 
 Weeks between charges.
 ==========

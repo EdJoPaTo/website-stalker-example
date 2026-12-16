@@ -4003,7 +4003,7 @@ Bitte informieren Sie sich hierzu im Personalbereich Ihres Unternehmens.
 
 Ja, Sie können die Broschüre "Deutschland-Ticket als Jobticket" hier herunterladen.
 
-* [Flyer "Der beste Weg zur Arbeit" (PDF, 1002 KB)](https://assets.static-bahn.de/dam/jcr:a09f83cb-23cf-4be4-82d8-b00c4dc91c58/202602_Pr%C3%A4sentation_Der%20beste%20Weg%20zur%20Arbeit.2026-02-20-09-44-33.pdf)
+* [Flyer "Der beste Weg zur Arbeit" (PDF, 199 KB)](https://assets.static-bahn.de/dam/jcr:5e81af35-eb7e-41ad-83fb-8517e09eec10/2027_Der_beste_Weg_zur_Arbeit.50ff11fcb5d76c5ca29f2c548aa26650.pdf)
 
 [Weitere Informationen zum Deutschland-Ticket Jobticket](https://www.bahn.de/angebot/pendler/deutschland-ticket-jobticket)
 
@@ -4362,51 +4362,6 @@ Sie wurden im Bestellprozess und in der Bestellbestätigung bereits über die Pr
 [Jetzt buchen](https://www.bahn.de/buchung/katalog/DEUTSCHLANDTICKET/REKABOD00010C210)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-vertragsaenderung-nicht-zustimmen)
-
- Warum muss ich einer Fortsetzung meines Deutschland-Ticket Abos aktiv zustimmen?
-----------
-
-Die Deutsche Bahn informiert Sie transparent darüber, dass Bund und Länder den monatlichen Preis des Tickets auf **66,80 Euro** erhöht haben und dass wir ergänzende Tarifbedingungen einführen. Im Sinne des **Verbraucherschutzes** fragen wir Sie, ob Sie Ihr Deutschland-Ticket-Abonnement auch zu den neuen Konditionen mit uns als Partnerin fortsetzen möchten und holen Ihre aktive Zustimmung dazu ein.
-
-**Sie haben ab dem 15. Oktober 2026 bestellt?**
-
-Sie wurden im Bestellprozess und in der Bestellbestätigung bereits über die Preisänderung und die ergänzenden Tarifbedingungen informiert. **Eine gesonderte Zustimmung ist daher nicht mehr erforderlich.** Ihr Abonnement läuft im Jahr 2027 automatisch zu den neuen, geänderten Konditionen weiter, sofern Sie nicht selbst innerhalb der tariflichen Kündigungsfrist kündigen.
-
-[Weitere Informationen zum Deutschland-Ticket](https://www.bahn.de/angebot/regio/deutschland-ticket)
-
-[Jetzt buchen](https://www.bahn.de/buchung/katalog/DEUTSCHLANDTICKET/REKABOD00010C210)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-vertragsaenderung-warum)
-
- Das Deutschland-Ticket wird teurer – was muss ich jetzt tun?
-----------
-
-Bitte teilen Sie uns mit, ob Sie Ihr Deutschland-Ticket zum neuen Preis von 66,80 Euro/Monat behalten oder kündigen möchten. Weiterhin ist Ihre Zustimmung zu den ergänzenden Tarifbedingungen erforderlich, damit wir Ihr Abonnement fortsetzen können.
-
-**Wir benötigen Ihre Rückmeldung bis zum 30. November 2026**. Sie können uns Ihre
-Entscheidung über 2 Wege mitteilen:
-
-**1. Im Abo-Portal**
-Loggen Sie sich mit Ihrem bahn.de-Account ein und rufen Sie Ihr Deutschland-Ticket auf. Klicken Sie auf den Button "Vertragsänderung zustimmen", um alle Informationen zu den Änderungen nachzulesen. Hier können Sie der Fortführung Ihres Abonnements zum neuen Preis und den ergänzenden Tarifbedingungen entweder zustimmen oder die Fortführung ablehnen. Lehnen Sie ab, kündigen Sie Ihr Deutschland-Ticket automatisch zum 31. Dezember 2026.
-
-**2. Im DB Navigator**
-
-Öffnen Sie den DB Navigator und Ihr Deutschland-Ticket mit dem sichtbaren QR-Code.
-
-* Klicken Sie ganz unten auf der Seite auf die Menüauswahl mit den drei Punkten.
-* Wählen Sie "Vertragsänderungen zustimmen" aus.
-* Wenn Sie den Button nicht sehen können, wählen Sie bitte "zum Abo-Portal" aus. Sie werden direkt in das Abo-Portal weitergeleitet. Dort können Sie dem neuen Preis und den ergänzenden Tarifbedingungen zustimmen oder diese ablehnen.
-
-Bitte beachten Sie: Zustimmen kann nur die bestellende Person des Abos (Vertragspartnerin oder Vertragspartner). Wenn Sie das Deutschland-Ticket nutzen, aber jemand anderes es für Sie bestellt hat, machen Sie diese bestellende Person bitte darauf aufmerksam, dass sie bis zum 30. November 2026 der Preisanpassung und den ergänzenden Tarifbedingungen zustimmt, damit Sie Ihr Ticket auch 2027 weiter nutzen können.
-
-**Sie haben das Deutschland-Ticket ab dem 15. Oktober 2026 bestellt?**
-Sie wurden im Bestellprozess und in der Bestellbestätigung bereits über die Preisänderung und die ergänzenden Tarifbedingungen informiert. **Eine gesonderte Zustimmung ist daher nicht mehr erforderlich.** Ihr Abonnement läuft im Jahr 2027 automatisch zu den neuen, geänderten Konditionen weiter, sofern Sie nicht selbst innerhalb der tariflichen Kündigungsfrist kündigen.
-
-[Weitere Informationen zum Deutschland-Ticket](https://www.bahn.de/angebot/regio/deutschland-ticket)
-
-[Jetzt buchen](https://www.bahn.de/buchung/katalog/DEUTSCHLANDTICKET/REKABOD00010C210)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-vertragsaenderung-zustimmen)
 
  Wie kann ich vom Deutschland-Ticket in ein Verbund-Abo wechseln?
 ----------
@@ -4781,8 +4736,8 @@ Sie benötigen ein DB Kundenkonto für die Bestellung. Sie können ein neues Kon
 
 Bietet Ihr Arbeitgeber das Deutschland-Ticket Jobticket eines Verkehrsverbundes oder Landestarifs an, finden Sie das passende Jobticket-Produkt auf der Verbundseite.
 
-* [Alle wichtigen Infos zur Bestellstrecke des DB Deutschland-Ticket als Jobticket können Sie hier downloaden (PDF, 1 MB)](https://assets.static-bahn.de/dam/jcr:9dbab57f-688e-4728-9a1e-571ec2aba47e/202511_Pr%C3%A4sentation_Online%20Bestellung%20D-Ticket%20Jobticket.2026-02-11-14-10-05.pdf)
-* [Presentation Ordering Process (english version) (PDF, 1 MB)](https://assets.static-bahn.de/dam/jcr:36c27995-dca9-4b97-b6d1-c6a4b07e6296/202511_Presentation_Ordering%20Process.2026-02-12-07-45-36.pdf)
+* [Alle wichtigen Infos zur Bestellstrecke des DB Deutschland-Ticket als Jobticket können Sie hier downloaden (PDF, 535 KB)](https://assets.static-bahn.de/dam/jcr:14a979e7-f386-4320-86ae-16a613e5cfc8/2027_Online_Bestellung_Deutschlandticket_Jobticket.496187c350e76d7ee049c7f911d12c21.pdf)
+* [Presentation Ordering Process (english version) (PDF, 383 KB)](https://assets.static-bahn.de/dam/jcr:2d1dc896-6cc7-4ac0-a57c-71a9ffa7b10b/2027_Online_Order_Deutschland_Ticket_Job_Ticket_EN.b4fa5e89895e16c1f758d50cbb991fee.pdf)
 
 [Weitere Informationen zum Deutschland-Ticket Jobticket](https://www.bahn.de/angebot/pendler/deutschland-ticket-jobticket)
 
@@ -7237,6 +7192,52 @@ Außerdem können auch Fahrkarten für viele grenzüberschreitende Züge als SNC
 * Reisegepäck muss verpflichtend mit Namen und Mobiltelefonnummer gekennzeichnet werden. Gepäckanhänger erhalten Sie auch beim SNCF-Personal in französischen Bahnhöfen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/internationale-reise-sncf-was-beachten)
+
+ Welche Bestimmungen gelten bezüglich der Gepäckmitnahme bei Iryo?
+----------
+
+In den Tarifen Inicial, Inicial Superior und Espacio Silencio ist standardmäßig die Mitnahme eines Handgepäckstücks und einem persönlichen Gegenstand inklusive.
+
+Möchten Sie Gepäck mitnehmen, das die zulässigen Maße des Handgepäcks überschreitet, buchen Sie bitte einen Tarif inklusive Koffermitnahme bzw. den Tarif Infinita oder Infinita Bistró.
+
+Bitte beachten Sie die Angaben zu den Höchstmaßen bei der Buchung des gewünschten Tarifs.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/internationale-reise-spanische-bahn-bestimmungen-gepaeck)
+
+ Ich plane mehrere Fahrten im Ausland, gibt es hierfür spezielle Angebote?
+----------
+
+Wenn Sie mehrere Fahrten im Ausland planen, lohnt sich oft ein [Interrail Pass](https://www.bahn.de/angebot/international/interrail). Mit dem [Interrail One Country Pass](https://www.bahn.de/angebot/international/one-country-pass) können Sie für einen gewählten Reisezeitraum flexibel die Züge im jeweiligen Land nutzen.
+
+Sie werden in mehreren Ländern unterwegs sein? Hier lohnt sich oft der [Interrail Global Pass](https://www.bahn.de/angebot/international/global-pass), den Sie in insgesamt 33 europäischen Ländern nutzen können. Innerhalb von 2 Tagen der Geltungsdauer dürfen Sie den Pass auch in Ihrem Wohnsitzland nutzen.
+
+Hinweis: Für einige reservierungspflichtige Züge benötigen Sie einen separaten Aufpreis. Mehr Infos dazu auf [www.interrail.com](https://www.interrail.com/de/book-reservations/how-do-i-book-seats).
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/internationale-reise-spanische-bahn-spezielle-angebote)
+
+ Für welche Verbindungen kann ich ein Ticket von Iryo buchen?
+----------
+
+Iryo Züge verkehren auf Hochgeschwindigkeitsstrecken zwischen den großen Metropolen Spaniens, suchen Sie einfach in der Verbindungsauskunft Ihre gewünschte Verbindung.
+
+Reisen Sie z.B.
+
+* von Barcelona nach Madrid in rund 3 Stunden
+* von Madrid nach Valencia in rund 3 Stunden
+* von Madrid nach Sevilla in rund 2:40 Stunden
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/internationale-reise-spanische-bahn-verbindungen)
+
+ Was sollte ich bei Zugreisen in Spanien mit Iryo beachten?
+----------
+
+Bitte beachten Sie in Verbindung mit einer Fahrkarte von Iryo folgende Hinweise:
+
+* An spanischen Hochgeschwindigkeitsbahnhöfen finden Sicherheitskontrollen ähnlich denen an Flughäfen statt. Planen Sie dafür ausreichend Zeit ein.
+* Kinder unter 14 Jahren dürfen nur in Begleitung eines Erwachsenen (mind. 18 Jahre) reisen.
+* Es gelten spezielle Bestimmungen bezüglich der Gepäckmitnahme. Bitte beachten Sie die Angaben bei der Buchung des gewünschten Tarifs.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/internationale-reise-spanische-bahn-was-beachten)
 
  Auf welchen Strecken verkehren Nachtzüge ab Deutschland?
 ----------
@@ -10205,7 +10206,7 @@ Für eine unverbindliche Anfrage zum MVV Deutschland-Ticket Jobticket nutzen Sie
 **CityTourCard**
 
 * Rabatte von bis zu 50 Prozent bei über 100 Partnern - z.B. auf viele touristische Attraktionen, kulinarische Leckereien und Shopping
-* Beliebig viele Fahrten mit allen öffentlichen Verkehrsmitteln im MVV in der Zone M, Zone M-6 oder für den MVV-Gesamtraum (Zone M-12) - je nach Ticketvariante
+* Beliebig viele Fahrten mit allen öffentlichen Verkehrsmitteln im MVV in der Zone M, Zone M-6 oder im MVV-Gesamtnetz (Zone M-14) - je nach Ticketvariante
 * Die CityTourCard ist als Single (eine Person) - oder Gruppenkarte (bis zu 5 Personen) für 24 oder 48 Stunden erhältlich.
 * Für alle, die nicht genug von München bekommen: Tickets mit längeren Geltungszeiträumen - 3-, 4-, 5- und 6-Tage-Karten gültig bis 6 Uhr nach dem letzten Geltungstag
 * Spaß für alle: 2 Kinder (bis 14 Jahre) zählen als ein Erwachsener.
@@ -10241,7 +10242,7 @@ Für eine unverbindliche Anfrage zum MVV Deutschland-Ticket Jobticket nutzen Sie
 * Singe-Tageskarte
 * Gruppen-Tageskarte
 * Kinder-Tageskarte
-* Fahrrad-Tageskarte (Bitte die Sperrzeiten und Mitnahmeregelung des MVV beachten)
+* MVV-Fahrrad-Tageskarte (Bitte die Sperrzeiten und Mitnahmeregelung des MVV beachten)
 
 1. **Klasse Zuschlag**
 
@@ -10252,10 +10253,9 @@ Für eine unverbindliche Anfrage zum MVV Deutschland-Ticket Jobticket nutzen Sie
 
 * Wochenkarte
 * Monatskarte
-* Monatskarte 9 Uhr
 * Monatskarte 65
 
-Hinweis: Beim Kauf einer Fahrrad-Tageskarte bitte die Sperrzeiten und Mitnahmeregelungen des MVV beachten.
+Hinweis: Beim Kauf einer MVV-Fahrrad-Tageskarte bitte die Sperrzeiten und Mitnahmeregelungen des MVV beachten.
 
 * [Zu den Mitnahmeregelungen](https://www.mvv-muenchen.de/tickets-und-abos/rund-um-tickets/tarifsystem/mitnahmeregelungen/)
 
@@ -10273,28 +10273,14 @@ Ja, im MVV gibt es auch Wochen- und Monatskarten. Erhältlich sind sie als Handy
 **Wochen-/Monatskarte**
 
 * Grundsätzlich übertragbar, HandyTickets sind allerdings immer personalisiert.
-
 * Beliebig viele Fahrten in einem Monat oder an 7 aufeinanderfolgenden Tagen - jeweils bis 12 Uhr des Folgetages.
-
 * Sie können den Starttag frei wählen.
-
 * An Werktagen ab 9 Uhr dürfen Kinder zwischen 6 und 14 Jahren kostenfrei mitfahren – sonst rund um die Uhr. Eigene Kinder und Enkelkinder dürfen in beliebiger Anzahl mitfahren. Ansonsten liegt das Limit bei maximal 3 Kindern.
 
 **Monatskarte 65**
 
 * Übertragbare Monatskarte für beliebig viele Fahrten in dem gewählten Geltungsbereich. HandyTickets sind immer personalisiert.
-
 * Beliebig viele Fahrten in einem Monat - jeweils bis 12 Uhr des Folgetages
-
-**Monatskarte 9 Uhr**
-
-* Übertragbare Monatskarte für beliebig viele Fahrten in dem gewählten Geltungsbereich. HandyTickets sind immer personalisiert.
-
-* Sie gilt nicht zwischen 6 und 9 Uhr – ansonsten immer. Diese Sperrzeiten gelten nicht an Feiertagen.
-
-* Sie können den Starttag frei wählen**.** Die Monatskarte gilt einen Monat lang über den letzten Geltungstag hinaus bis 12 Uhr des folgenden Tages.
-
-* An Werktagen ab 9 Uhr dürfen Kinder zwischen 6 und 14 Jahren kostenfrei mitfahren – sonst rund um die Uhr. Eigene Kinder und Enkelkinder dürfen in beliebiger Anzahl mitfahren. Ansonsten liegt das Limit bei maximal 3 Kindern.
 
 [Weitere Informationen zu Abo-Angeboten im MVV](https://www.bahn.de/angebot/verbuende/mvv-abos)
 
@@ -16347,14 +16333,6 @@ Das SchülerFreizeitTicket ist ein Ergänzungsticket. Sie dehnt den Aktionsradiu
 * Das Alter muss durch Lichtbildausweis nachweisbar sein.
 * Auch erhältlich: **Abo 65 übertragbar**
 
-**Abo 9 Uhr**
-
-* Persönliches Abo
-* Nicht übertragbar
-* Gültigkeit: Mo.-Fr. bis 6 Uhr und ab 9 Uhr; Sa./So./Feiertag ganztags
-* Kindermitnahme (6-14 Jahre): max. 3 Kinder oder beliebig viele eigene Kinder/Enkelkinder
-* Auch erhältlich: **Abo 9 Uhr übertragbar**
-
 **Abo Job**
 
 * Deutlich günstiger als eine reguläre Zeitkarte
@@ -16375,20 +16353,6 @@ Das SchülerFreizeitTicket ist ein Ergänzungsticket. Sie dehnt den Aktionsradiu
 * Nicht übertragbar
 * Gültig im gesamten MVV-Verbundgebiet
 * 10 Monate zahlen, 12 Monate fahren
-
-**Schule I SEPA**
-
-* Gilt für Schüler **bis 14 Jahre** in den gewählten MVV-Zonen zwischen Wohn- und Schulort für beliebig viele Fahrten rund um die Uhr, auch am Wochenende.
-* Die monatlichen Beträge werden bequem und bargeldlos vom Konto abgebucht.
-* Kann monatlich gekündigt oder geändert werden.
-* Eine Erweiterung der gekauften MVV-Zonen ist mit der grünen Jugendkarte monatlich möglich.
-* Mit dem Kauf eines Schüler-Abos werden Kundenkarte und Fahrkarte zusammen versendet.
-* Bei Verlust erhältst du gegen eine kleine Gebühr von 5 Euro eine Ersatzkarte. Für jede weitere Ersatzausstellung innerhalb eines Ausbildungsjahres werden jeweils 10 Euro erhoben.
-
-**Schule II SEPA**
-
-* Gilt für Schüler **ab 15 Jahren** in den gewählten MVV-Zonen zwischen Wohn- und Schulort für beliebig viele Fahrten rund um die Uhr, auch am Wochenende.
-* Weitere Konditionen s.o.
 
 [Weitere Informationen zu Abo-Angeboten im MVV](https://www.bahn.de/angebot/verbuende/mvv-abos)
 
@@ -19219,11 +19183,11 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 
 **Das trilex-Tagesticket kostet in der 2. Klasse:**
 
-1 Person: 33 Euro
-2 Personen: 41 Euro
-3 Personen: 49 Euro
-4 Personen: 57 Euro
-5 Personen: 65 Euro
+1 Person: 35 Euro
+2 Personen: 44 Euro
+3 Personen: 53 Euro
+4 Personen: 62 Euro
+5 Personen: 71 Euro
 
 [Ticket auswählen](https://www.next-bahn.de/buchung/katalog/REGIONALEANGEBOTE/RREKSONH00028C228)
 

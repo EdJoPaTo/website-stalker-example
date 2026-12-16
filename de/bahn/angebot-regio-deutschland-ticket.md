@@ -109,16 +109,6 @@ Sie wurden im Bestellprozess und in der Bestellbestätigung bereits über die Pr
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-vertragsaenderung-nicht-zustimmen)
 
-###  Warum muss ich einer Fortsetzung meines Deutschland-Ticket Abos aktiv zustimmen?  ###
-
-Die Deutsche Bahn informiert Sie transparent darüber, dass Bund und Länder den monatlichen Preis des Tickets auf **66,80 Euro** erhöht haben und dass wir ergänzende Tarifbedingungen einführen. Im Sinne des **Verbraucherschutzes** fragen wir Sie, ob Sie Ihr Deutschland-Ticket-Abonnement auch zu den neuen Konditionen mit uns als Partnerin fortsetzen möchten und holen Ihre aktive Zustimmung dazu ein.
-
-**Sie haben ab dem 15. Oktober 2026 bestellt?**
-
-Sie wurden im Bestellprozess und in der Bestellbestätigung bereits über die Preisänderung und die ergänzenden Tarifbedingungen informiert. **Eine gesonderte Zustimmung ist daher nicht mehr erforderlich.** Ihr Abonnement läuft im Jahr 2027 automatisch zu den neuen, geänderten Konditionen weiter, sofern Sie nicht selbst innerhalb der tariflichen Kündigungsfrist kündigen.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-vertragsaenderung-warum)
-
 ###  Wie kann ich vom Deutschland-Ticket in ein Verbund-Abo wechseln?  ###
 
 Wenn Sie vom Deutschland-Ticket in ein klassisches Verbund-Abo wechseln möchten, kündigen Sie fristgerecht Ihr bestehendes Abo. Nutzen Sie dafür die Aboverwaltung oder im DB Navigator den entsprechenden Menüpunkt direkt im Ticket.
@@ -144,17 +134,6 @@ Weitere Fragen und Antworten zum Deutschland-Ticket finden Sie in unseren FAQ.
 Die Deutsche Bahn informiert Sie transparent darüber, dass Bund und Länder den monatlichen Preis des Tickets auf **66,80 Euro** erhöht haben und dass wir ergänzende Tarifbedingungen einführen. Im Sinne des **Verbraucherschutzes** fragen wir Sie, ob Sie Ihr Deutschland-Ticket-Abonnement auch zu den neuen Konditionen mit uns als Partnerin fortsetzen möchten und holen Ihre aktive Zustimmung dazu ein. Zum Vorgehen anderer Unternehmen wenden Sie sich bitte an diese.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-zustimmung-warum)
-
-###  Wie kann ich der Vertragsänderung zustimmen?  ###
-
-Als bestellende Person (Vertragspartner oder Vertragspartnerin) finden Sie im Aboportal beim jeweiligen Deutschland-Ticket die Funktion **"Vertragsänderung zustimmen"**. Mit einem Klick können Sie der Vertragsänderung zustimmen oder diese ablehnen.
-
-Bei einem Handy-Ticket steht die Funktion auch direkt beim Ticket zur Verfügung. Im DB Navigator finden Sie die Funktion "Vertragsänderung zustimmen" über den QR-Code oder im Menü unterhalb des Tickets.
-
-* [Was ändert sich zum 1. Januar 2027?](https://www.bahn.de/faq/dt-tarifaenderungen-uebersicht)
-* [Zum Aboportal](https://abo.bahn.de/portal/#/)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vertragsaenderung-zustimmen)
 
 ###  Wo finde ich meine Abonummer?  ###
 

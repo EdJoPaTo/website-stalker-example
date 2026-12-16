@@ -30,10 +30,6 @@ Rhasspy is an open source, fully offline, private voice assistant. It can be use
 
 [Learn more](https://community.rhasspy.org/)
 
-WLED is an ESP-based webserver to control digital LEDs over Wi-Fi. It supports over a dozen light control interfaces, including standalone apps for Android and iOS. It is a feature-rich project, with a modern user interface, over-the-air updates, and support for addressable RGBW strips. The Open Home Foundation owns ESP Web Tools, which powers the WLED web installer, making the project more accessible for more people.
-
-[Learn more](https://kno.wled.ge/)
-
 Zigbee2MQTT is a bridge that allows you to control Zigbee devices without the vendor’s proprietary bridge or gateway. It is an open system that allows users to integrate devices with any smart home infrastructure they want, as long as it supports the lightweight MQTT messaging protocol.
 
 [Learn more](https://www.zigbee2mqtt.io/)
@@ -43,13 +39,15 @@ Standards, drivers, and libraries
 
 The Open Home Foundation owns and governs over 250 open standards, drivers, and libraries that support the realization of the open home. Some are small projects to solve simple problems. Others represent major efforts to create open standards, prevent vendor lock-in, and protect privacy. Many are being used well beyond the smart home space. And we’re pretty proud of that.
 
-[### ESP Web Tools ### User friendly tools to manage ESP8266 and ESP32 devices in a web browser. LibraryESP32](https://esphome.github.io/esp-web-tools/)
-
-[### Improv Wi-Fi ### Open standard for connecting devices to Wi-Fi using Bluetooth LE or Serial. Open standardWi-Fi](https://www.improv-wifi.com/)
-
 [### Sendspin ### An open standard for whole-home audio that plays in sync across every speaker. Open standardAudio](https://www.sendspin-audio.com/)
 
 [### OpenDisplay ### An open standard for wireless e-paper displays that allows them to work with any app or smart home platform. Open standardE-paper](https://opendisplay.org/)
+
+[### WLED ### An ESP-based webserver to control digital LEDs over Wi-Fi. FirmwareLighting](https://kno.wled.ge/)
+
+[### ESP Web Tools ### User friendly tools to manage ESP8266 and ESP32 devices in a web browser. LibraryESP32](https://esphome.github.io/esp-web-tools/)
+
+[### Improv Wi-Fi ### Open standard for connecting devices to Wi-Fi using Bluetooth LE or Serial. Open standardWi-Fi](https://www.improv-wifi.com/)
 
 [### Zigpy ### Hardware independent Zigbee integration that implements Zigbee as a Python library. DriverZigbee](https://github.com/zigpy/zigpy)
 

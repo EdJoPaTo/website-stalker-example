@@ -312,19 +312,23 @@ In diesem Fall wählen Sie die 2-Faktor-Authentifizierung via Authentifizierungs
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/2-faktor-authentifizierung-sms-vorwahl-nicht-akzeptiert)
 
- Welche Voraussetzungen müssen erfüllt sein, dass ich per Lastschrift bezahlen kann?
+ Welche Voraussetzungen müssen erfüllt sein, damit ich per Lastschrift bezahlen kann?
 ----------
 
-Um per Lastschriftverfahren bezahlen zu können, müssen Sie folgende Voraussetzungen erfüllen:
+Um per Lastschriftverfahren bezahlen zu können, müssen Sie folgende Voraussetzungen erfüllen:​
 
-* Sie müssen volljährig sein.
-* Der Sitz Ihrer angegebenen Bank muss im SEPA-Raum liegen.
-* Sie besitzen bereits ein Kundenkonto bei uns und haben dort die Anmeldedaten zur SEPA-Lastschrift hinterlegt.
-* Sie müssen während der Buchung mit Ihrem Kundenkonto eingeloggt sein.
+* Sie müssen volljährig sein​
+* Der Sitz Ihrer angegebenen Bank muss im SEPA-Raum liegen​
+* Sie besitzen bereits ein Kundenkonto bei uns und haben dort die Anmeldedaten zur SEPA-Lastschrift hinterlegt​
+* Sie müssen während der Buchung mit Ihrem Kundenkonto eingeloggt sein​
 
-Gegebenenfalls werden Sie aufgefordert, Ihre Bankdaten mit Ihrem Online-Banking Login zu bestätigen. Dazu stehen die Verfahren von Tink und Verimi zur Verfügung. Falls Sie über kein Online-Banking verfügen, bietet Ihnen Verimi eine alternative Verifizierung mit Foto-Ident oder eID an.
+​Gegebenenfalls werden Sie aufgefordert, Ihre Bankdaten mit Ihrem Online-Banking Login zu bestätigen. Dazu steht Ihnen das Bank-Ident-Verfahren von Tink zur Verfügung. ​
 
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/2-welche-voraussetzungen-muessen-erfuellt-sein-dass-ich-auf-bahn-de-per-lastschrift-bezahlen-kann)
+Falls Sie über kein Online-Banking verfügen, bietet Ihnen IDENTT eine alternative Verifizierung mit Video-Selfie an. ​
+
+Eine Freischaltung über Ihren Personalausweis oder elektronischen Aufenthaltstitel mit aktivierter Online-Ausweisfunktion ist über die d-you-App ebenfalls möglich.​
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/2-welche-voraussetzungen-muessen-erfuellt-sein-damit-ich-auf-bahn-de-per-lastschrift-bezahlen-kann)
 
  Warum muss ich mich oder meine Bankdaten bestätigen?
 ----------
@@ -2115,19 +2119,19 @@ Der Kunde hat einen Entschädigungsanspruch für die gesamte Reisekette. Sobald 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/entschaedigungsanspruch-nahverkehrszug-spaet-anschluss-fernverkehr-verpasst)
 
+ Erhält Tink einen dauerhaften Login oder Zugriff auf mein Bankkonto?
+----------
+
+​Nein. Tink fragt nur den erfolgreichen Login im Online-Bankingsystem Ihrer Bank ab und den Namen der kontoführenden Person.​
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/erhaelt-tink-dauerhaften-zugriff-login-auf-mein-bankkonto)
+
  Erhalte ich BahnBonus Punkte beim Kauf einer BahnCard 100 für Geschäftsreisende?
 ----------
 
 Ja, Sie erhalten eine Gutschrift über die Summe der Jahresgebühr der BahnCard 100 für Geschäftsreisende in Form von Prämien- und Statuspunkten auf Ihr BahnBonus Punktekonto.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/erhalt-von-bahnbonus-punkten-bei-kauf-einer-bc100)
-
- Erhalten Tink und Verimi einen dauerhaften Login oder Zugriff auf mein Bankkonto?
-----------
-
-Nein. Tink und Verimi fragen nur den erfolgreichen Login im Online-Bankingsystem ab und den Namen der kontoführenden Person.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/erhalten-tink-und-verimi-dauerhaften-zugriff-login-auf-mein-bankkonto)
 
  Erhalte ich mit meinem deutschen Schwerbehindertenausweis auch Ermäßigungen bei Auslandsreisen?
 ----------
@@ -4488,12 +4492,12 @@ Wichtig: Wenn Sie eine alternative Verbindung auswählen, behalten Sie Ihr urspr
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/mein-zug-ist-verspaetet-wie-kann-ich-in-der-app-eine-alternative-verbindung-auswaehlen)
 
- Was mache ich, wenn ich meine Bank über TINK oder Verimi nicht finde?
+ Was kann ich tun, wenn meine Bank bei Tink nicht verfügbar ist?
 ----------
 
-Wenn Sie Ihre Bank über Online-Banking nicht finden, wählen Sie "Ohne Online Banking" und im nächsten Schritt eine der angebotenen Bestätigungsmethoden.
+​Nutzen Sie alternativ eines der angebotenen Verifikationsverfahren über IDENTT oder die d-you-App.​
 
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/meine-bank-findet-mich-nicht-ueber-tink-oder-verimi)
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/meine-bank-findet-mich-nicht-ueber-tink)
 
  Meine Benachrichtigungen zur Reise sind nicht mehr da. Warum?
 ----------
@@ -7181,10 +7185,10 @@ Die Browser funktionieren am besten ab Windows 8.1 und MacOS 12. Wir empfehlen m
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/welche-browser-werden-beim-streamen-unterstuetzt)
 
- Welche Daten erhält die Deutsche Bahn?
+ Welche Daten erhält die Deutsche Bahn, wenn ich via Tink mein Bankkonto verifiziere?
 ----------
 
-Die Deutsche Bahn erhält nur eine Information über den erfolgreichen Bankkonto-Login oder die erfolgreiche Identitätsbestätigung bei Verimi.
+Die Deutsche Bahn erhält nur eine Information über den erfolgreichen Bank-Login.​
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/welche-daten-erhaelt-die-deutsche-bahn)
 
@@ -7231,12 +7235,12 @@ Für Nahverkehrszüge zeigt die aktuelle Wagenreihung
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/welche-informationen-zeigt-die-wagenreihungs-anzeige-fuer-nahverkehrszuege)
 
- Welche Kosten fallen bei der Nutzung von Tink oder Verimi an?
+ Welche Kosten fallen bei der Nutzung der Verifikationsverfahren von Tink, IDENTT oder der d-you-App an?​ ​
 ----------
 
-Keine. Das Verifizierungsverfahren ist für unsere Kundinnen und Kunden kostenlos.
+Keine. Die Verifikationsverfahren sind für unsere Kundinnen und Kunden kostenlos.​
 
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/welche-kosten-fallen-bei-der-nutzung-von-tink-oder-verimi-an)
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/welche-kosten-fallen-bei-der-nutzung-von-tink-identt-dyou-an)
 
  Welche Kreditkarten werden akzeptiert?
 ----------
