@@ -9029,7 +9029,7 @@ Im Angebot enthalten sind:
  Wo finde ich weitere Informationen zum ICE-Kostümticket?
 ----------
 
-Weitere Informationen finden sich unter [kostuempalast.de](https://kostuempalast.de/products/ice-kostuemticket).
+Weitere Informationen finden sich unter [kostuempalast.de](https://kostuempalast.de/products/ice-kostuemticket?utm_source=deutschebahn&utm_medium=kooperation&utm_campaign=db-ice-kostuem-2026).
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-weitere-informationen)
 
@@ -9057,7 +9057,7 @@ Die Codes können im eingeloggten DB Kundenkonto auf [bahn.de](https://www.bahn.
  Wo kann ich das ICE-Kostümticket kaufen?
 ----------
 
-Das ICE-Kostümticket ist über den Online-Shop [kostuempalast.de](https://kostuempalast.de/products/ice-kostuemticket) erhältlich.
+Das ICE-Kostümticket ist über den Online-Shop [kostuempalast.de](https://kostuempalast.de/products/ice-kostuemticket?utm_source=deutschebahn&utm_medium=kooperation&utm_campaign=db-ice-kostuem-2026) erhältlich.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kostuemticket-wo-kaufen)
 
