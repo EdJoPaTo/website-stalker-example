@@ -73,7 +73,7 @@ draussen
 Outdoor-Styles zum starken Preis
 ---
 
- Jacke oder Hose, Herren
+ Hose, Herren
 
  je 39,26 € (m. MwSt.)
 
@@ -91,8 +91,6 @@ Outdoor-Styles zum starken Preis
 
  je 32,99 € (o. MwSt.)
 
-[](https://www.strauss.com/de/de/hybridjacken/hybrid-strickjacke-e-s-trail-3134210-71503-1587.html)
-
 [](https://www.strauss.com/de/de/bundhosen/hybrid-funktionshose-e-s-trail-3164240-96082-1621.html)
 
 [](https://www.strauss.com/de/de/hybridjacken-damen/hybrid-kapuzenstrickjacke-e-s-trail-damen-3134220-71513-1803.html)
@@ -102,8 +100,6 @@ Outdoor-Styles zum starken Preis
 [](https://www.strauss.com/de/de/hybridjacken-kinder/hybrid-kapuzenstrickjacke-e-s-trail-kinder-3134240-71562-1621.html)
 
 [](https://www.strauss.com/de/de/kinderhosen/funktionshose-e-s-trail-kinder-3162300-96122-1621.html)
-
-[](https://www.strauss.com/de/de/hybridjacken/hybrid-strickjacke-e-s-trail-3134210-71503-1587.html)
 
 [](https://www.strauss.com/de/de/bundhosen/hybrid-funktionshose-e-s-trail-3164240-96082-1621.html)
 
