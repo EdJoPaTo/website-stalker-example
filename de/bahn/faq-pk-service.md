@@ -1227,9 +1227,11 @@ Die Bodycam-Aufnahmen werden verschlüsselt gespeichert und auf einen geschützt
  Zeichnet die Bodycam auch Gespräche oder Töne auf?
 ----------
 
-Nein. Die Bodycam zeichnet derzeit nur Videos auf. Gespräche oder Töne nimmt sie zunächst nicht auf.
+Ja, ab dem 17. Dezember zeichnen unsere Bodycams neben dem Bild auch Töne und Gespräche auf.
 
-Die DB plant, Audioaufzeichnungen im dritten Quartal 2026 zu testen. Diese können die deeskalierende Schutzwirkung der Bodycams und die Beweissicherung erweitern. Die DB klärt dafür aktuell rechtliche Fragen mit den zuständigen Behörden.
+Das kann helfen, Konflikte zu entschärfen und Vorfälle besser aufzuklären.
+
+Die rechtlichen Voraussetzungen dafür hat die DB mit den zuständigen Behörden abgestimmt.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bodycams-tonaufzeichnung)
 
