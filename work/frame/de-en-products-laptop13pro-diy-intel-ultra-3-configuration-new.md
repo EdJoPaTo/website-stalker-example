@@ -260,14 +260,6 @@ HDMI (3rd Gen) quantity
 * Aluminum - Graphite
 * Aluminum - Silver
 
- Ethernet
-
-[Details](https://frame.work/de/en/products/laptop13pro-diy-intel-ultra-3/help?helpable_id=163&helpable_type=variant)
-
-Ethernet quantity
-
- \+€45
-
  WisdPi 10G Ethernet
 
 [Details](https://frame.work/de/en/products/laptop13pro-diy-intel-ultra-3/help?helpable_id=1439&helpable_type=variant)

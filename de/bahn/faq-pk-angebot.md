@@ -3447,7 +3447,7 @@ Ihre Abonummer finden Sie folgendermaßen:
  Was passiert mit meiner Berechtigung für DB Benefits, wenn mein Deutschland-Ticket endet oder gekündigt wird?
 ----------
 
-Wenn Ihr Deutschland-Ticket-Abonnement der Deutschen Bahn im DTV-Tarif endet, gekündigt wurde oder nicht mehr gültig ist, entfällt auch Ihre Berechtigung für DB Benefits. Eine Nutzung von DB Benefits ist dann nicht mehr möglich.
+Sobald Ihr Deutschland-Ticket nicht mehr gültig ist, entfällt die darauf beruhende Teilnahmeberechtigung. Falls Sie eine andere gültige Teilnahmeberechtigung haben, können Sie DB Benefits weiterhin nutzen. Für die weitere Nutzung müssen auch die übrigen Teilnahmevoraussetzungen erfüllt sein: [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256), Mindestalter von 16 Jahren und Wohnsitz im Europäischen Wirtschaftsraum.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/d-ticket-gekuendigt-db-benefits)
 
@@ -4964,7 +4964,7 @@ Ab 1. Januar 2027 kostet das Deutschland-Ticket 66,80 Euro pro Monat. Zudem füh
  Muss mein Deutschland-Ticket für die Teilnahme an DB Benefits gültig sein?
 ----------
 
-Für die Nutzung von DB Benefits benötigen Sie ein gültiges "Deutschland-Ticket DTV" oder "Deutschland-Ticket Jobticket" der Deutschen Bahn im DTV-Tarif *("DTV" steht für "Deutschlandtarifverbund")*. Wenn Ihr Ticket noch nicht oder nicht mehr gültig ist, können Sie DB Benefits nicht nutzen.
+Ja. Ihre Teilnahmeberechtigung muss zum Zeitpunkt der Nutzung gültig sein.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/dticket-gueltig-db-benefits)
 
@@ -8275,6 +8275,13 @@ Beachten Sie die allgemeinen Konditionen des Bayern-Tickets.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kann-man-mit-dem-bayern-ticket-bis-salzburg-reisen)
 
+ Teilnahme möglich bei Kaut des Tickets bei einem anderen Anbieter?
+----------
+
+Aktuell können Sie DB Benefits mit einem gültigen Deutschland-Ticket oder Deutschland-Ticket-Jobticket der Deutschen Bahn im DTV-Tarif nutzen. Deutschland-Tickets anderer Anbieter sind derzeit nicht teilnahmeberechtigt. Für die Teilnahme benötigen Sie außerdem ein [DB Kundenkontos](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256), müssen mindestens 16 Jahre alt sein und Ihren Wohnsitz im Europäischen Wirtschaftsraum haben.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kauf-anderer-anbieter-db-benefits)
+
  Wie erhalte ich eine Rechnung für mein Verbundticket?
 ----------
 
@@ -8335,14 +8342,9 @@ Bitte prüfen Sie zunächst den Spam-Ordner Ihres E-Mail-Postfachs. Sollte die E
  Warum kann ich trotz Deutschland-Ticket nicht an DB Benefits teilnehmen?
 ----------
 
-Der Zugang zu DB Benefits ist aktuell für Kundinnen und -Kundenmöglich, die zum Zeitpunkt der Nutzung der Vorteilswelt über ein gültiges Deutschland-Ticket-Abonnement der Deutschen Bahn im DTV-Tarif verfügen.
+Möglicherweise wird Ihr Abonnement nicht als teilnahmeberechtigt erkannt. Prüfen Sie, ob Ihr Ticket gültig ist und von der Deutschen Bahn im DTV-Tarif angeboten wird. Andere Anbieter, Verbundangebote und noch nicht freigeschaltete Ticketarten sind derzeit ausgeschlossen. Sie benötigen außerdem ein [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256). Teilnahmeberechtigt sind ein gültiges Deutschland-Ticket oder Deutschland-Ticket-Jobticket der Deutschen Bahn im DTV-Tarif sowie eine gültige BahnCard 100 mit einer Nummer, die mit 708146 beginnt. Sie müssen außerdem mindestens 16 Jahre alt sein und Ihren Wohnsitz im Europäischen Wirtschaftsraum haben.
 
-Wenn Ihr Ticket nicht erkannt wird, liegt das zum Beispiel daran:
-
-* Ihr "Deutschland-Ticket DTV" oder "Deutschland-Ticket Jobticket" wird nicht im DTV-Tarif geführt
-* Ihr Deutschland-Ticket läuft über einen anderen Anbieter oder Verbund
-* Ihr Deutschland-Ticket gehört derzeit noch nicht zu den freigeschalteten Ticketarten
-* Sie haben kein [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256).
+Wird Ihr Abonnement nicht erkannt, kann es daran liegen, dass es nicht im DTV-Tarif geführt wird, über einen anderen Anbieter oder Verbund läuft oder die Ticketart noch nicht freigeschaltet ist. Für DB Benefits benötigen Sie außerdem ein [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256).
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/keine-teilnahme-trotz-dticket-db-benefits)
 
@@ -8808,8 +8810,7 @@ Sitzplatzreservierungen und Upgrades in 1. Klasse sind selbst zu zahlen.
  Was kostet die Nutzung von DB Benefits?
 ----------
 
-Die Nutzung von DB Benefits ist für berechtigte Kundinnen und Kunden kostenfrei.
-Kosten können nur entstehen, wenn Sie ein Angebot eines Drittanbieters nutzen oder dort eine Bestellung aufgeben. Es gelten dann die Preise und Bedingungen des jeweiligen Drittanbieters.
+Die Nutzung von DB Benefits ist für berechtigte Kund:innen kostenfrei. Kosten können nur entstehen, wenn Sie ein Angebot eines Drittanbieters nutzen oder dort eine Bestellung aufgeben. Es gelten dann die Preise und Bedingungen des jeweiligen Drittanbieters.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kosten-db-benefits)
 
@@ -10419,7 +10420,7 @@ Tickets für Dienstantrittsreisen der Bundeswehr dürfen nur auf den eigenen Nam
  Wie lange kann ich DB Benefits nutzen?
 ----------
 
-Sie können DB Benefits nutzen, solange Ihre Berechtigung besteht. Voraussetzung ist insbesondere ein gültiges Deutschland-Ticket-Abonnement der Deutschen Bahn im DTV-Tarif sowie ein aktives [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256).
+Sie können DB Benefits nutzen, solange Sie die Teilnahmevoraussetzungen erfüllen und über eine gültige Teilnahmeberechtigung verfügen. Dazu gehören ein [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256) , ein Mindestalter von 16 Jahren und ein Wohnsitz im Europäischen Wirtschaftsraum. Als Berechtigungsgrundlage gelten ein gültiges Deutschland-Ticket- oder Deutschland-Ticket-Jobticket-Abonnement der Deutschen Bahn im DTV-Tarif oder eine gültige BahnCard 100 mit einer Nummer, die mit 708146 beginnt.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/nutzung-db-benefits)
 
@@ -13050,9 +13051,9 @@ Wenn die Seite nicht lädt oder nicht richtig funktioniert, versuchen Sie bitte 
  Wer darf am Vorteilsangebot DB Benefits teilnehmen?
 ----------
 
-Teilnehmen können aktuell Kundinnen und Kunden, die zum Zeitpunkt der Nutzung der Vorteilswelt über ein gültiges Deutschland-Ticket-Abonnement der Deutschen Bahn im DTV-Tarif verfügen *("DTV" steht für Deutschlandtarifverbund**)*. Ein entsprechendes Abonnement ist insbesondere an der Bezeichnung "Deutschland-Ticket DTV" oder "Deutschland-Ticket Jobticket" im DB Navigator, in der Bestellbestätigung oder im DB Aboportal erkennbar.
+Sie können teilnehmen, wenn Sie bei der Nutzung ein gültiges Deutschland-Ticket- oder Deutschland-Ticket-Jobticket-Abonnement der Deutschen Bahn im DTV-Tarif haben. Auch eine gültige BahnCard 100 berechtigtzur Teilnahme. Dafür muss Ihre BahnCard-Nummer mit 708146 beginnen. Ein berechtigtes Abonnement erkennen Sie insbesondere an der Bezeichnung „Deutschland-Ticket DTV“ oder „Deutschland-Ticket Jobticket“ im DB Navigator, in der Bestellbestätigung, auf dem Kontoauszug ihres Lastschrifteinzugs, oder im DB Aboportal.
 
-Voraussetzung ist die Nutzung eines [DB Kundenkontos](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256). Andere Varianten des Deutschland-Tickets, zum Beispiel Studierenden- und Auszubildenden-Tickets, Verbundangebote oder weitere Sonderformen, sind im aktuellen Pilotumfang noch nicht freigeschaltet. Eine spätere Erweiterung des berechtigten Kundenkreises ist vorgesehen.
+Weitere Voraussetzungen sind ein Mindestalter von 16 Jahren, ein Wohnsitz im Europäischen Wirtschaftsraum und die Nutzung eines [DB Kundenkontos](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256). Andere Varianten des Deutschland-Tickets, zum Beispiel Studierenden- und Auszubildendentickets, Verbundangebote oder weitere Sonderformen, sind im aktuellen Pilotumfang noch nicht freigeschaltet. Eine spätere Erweiterung des berechtigten Kundenkreises ist vorgesehen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/teilnehmen-db-benefits)
 
@@ -15531,9 +15532,8 @@ Bitte beachten Sie:
  Was ist die Vorteilswelt DB Benefits?
 ----------
 
-DB Benefits ist die Vorteilswelt für Kundinnen und Kunden, die zum Zeitpunkt der Nutzung der Vorteilswelt über ein gültiges Deutschland-Ticket-Abonnement der Deutschen Bahn im DTV-Tarif verfügen *("DTV" steht für Deutschlandtarifverbund)*.
-
-In DB Benefits finden Sie ausgewählte Angebote, Rabatte, Gutscheine und Aktionen von Drittanbietern sowie Angebote aus der DB-Welt. Die Angebote werden regelmäßig aktualisiert und können je nach Verfügbarkeit, Anbieter und Einlösebedingungen variieren.
+DB Benefits ist die Vorteilswelt für berechtigte Kund:innen der Deutschen Bahn. In DB Benefits finden Sie ausgewählte Angebote, Rabatte, Gutscheine und Aktionen von Drittanbietern sowie Angebote aus der DB-Welt.
+Die Angebote werden regelmäßig aktualisiert und können je nach Verfügbarkeit, Anbieter und Einlösebedingungen variieren.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/was-ist-db-benefits)
 

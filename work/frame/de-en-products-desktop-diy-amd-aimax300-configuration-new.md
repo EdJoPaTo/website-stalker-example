@@ -358,14 +358,6 @@ MicroSD (2nd Gen) quantity
 
  \+€20
 
- Ethernet
-
-[Details](https://frame.work/de/en/products/desktop-diy-amd-aimax300/help?helpable_id=163&helpable_type=variant)
-
-Ethernet quantity
-
- \+€45
-
  WisdPi 10G Ethernet
 
 [Details](https://frame.work/de/en/products/desktop-diy-amd-aimax300/help?helpable_id=1439&helpable_type=variant)
