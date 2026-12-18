@@ -5,20 +5,27 @@ Hi, how can we help you?
 [Submit a ticket ---------- Describe your issue by filling out the support ticket form](https://support.shelly.cloud/en/support/tickets/new)
 [Community ---------- Join our exclusive customer community](https://community.shelly.cloud/)
 
-⚠ Known Issues
+Service Notice
 
-Firmware Update & Integration Service Disruption
+⚠️ Service Notice: Security Updates and Cloud API Integrations
 ----------
 
-We are experiencing technical issues affecting firmware update services and voice assistant integrations. These services are currently not functioning as expected.
+**Dear Shelly Users,**
 
-Firmware Updates Google Home Amazon Alexa Samsung SmartThings
+ As part of our ongoing **security maintenance and infrastructure updates**, Shelly Cloud users will be prompted to **change their account password** following the latest update (**version 4.1.15**).
 
-**Our development team is actively working to resolve these issues and restore normal service functionality with the highest priority.**
+ Changing your password will generate a **new API key**, resulting in the **disconnection of existing Cloud API integrations**, including **Amazon Alexa, Google Home, SmartThings, and other third-party services**.
 
-**Please avoid submitting support tickets regarding these known issues.** Additional reports increase the workload on our teams and may slow down the resolution process.
+ Once you have successfully changed your password, you can **restore these integrations by re-linking your Shelly Cloud account** with the respective services.
 
-We apologize for the inconvenience and appreciate your patience, understanding, and cooperation.
+ If you do not remember your current password, you can **request a password reset link via email** and follow the instructions to set a new password. If you do not receive the password reset email, please **check your SPAM or Junk folder**. If you still cannot locate the email, please **contact our Support Team for further assistance**.
+
+ These updates are part of our ongoing efforts to enhance the **security and reliability of our services**.
+
+ We sincerely apologize for any inconvenience this may cause and thank you for your **patience and understanding**.
+
+**Best regards,
+Shelly Support Team**
 
 Knowledge base
 ----------
