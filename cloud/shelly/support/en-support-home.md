@@ -5,6 +5,21 @@ Hi, how can we help you?
 [Submit a ticket ---------- Describe your issue by filling out the support ticket form](https://support.shelly.cloud/en/support/tickets/new)
 [Community ---------- Join our exclusive customer community](https://community.shelly.cloud/)
 
+⚠ Known Issues
+
+Firmware Update & Integration Service Disruption
+----------
+
+We are experiencing technical issues affecting firmware update services and voice assistant integrations. These services are currently not functioning as expected.
+
+Firmware Updates Google Home Amazon Alexa Samsung SmartThings
+
+**Our development team is actively working to resolve these issues and restore normal service functionality with the highest priority.**
+
+**Please avoid submitting support tickets regarding these known issues.** Additional reports increase the workload on our teams and may slow down the resolution process.
+
+We apologize for the inconvenience and appreciate your patience, understanding, and cooperation.
+
 Knowledge base
 ----------
 

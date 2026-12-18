@@ -711,14 +711,16 @@ Eine Reaktivierung ist ausgeschlossen, wenn die Voraussetzungen für das Abo ent
  Meine Deutschland-Ticket Abonummer für die Nutzung von DB Benefits wird nicht erkannt oder akzeptiert.
 ----------
 
-Bitte prüfen Sie zuerst, ob Sie Ihre Abonummer korrekt eingegeben haben und ob Ihr Deutschland-Ticket zur aktuell berechtigten Kundengruppe gehört.
+Prüfen Sie zuerst, ob Sie die richtige Nummer eingegeben haben. Bei einem Deutschland-Ticket- oder Deutschland-Ticket-Jobticket-Abonnement der Deutschen Bahn im DTV-Tarif benötigen Sie die Abonummer. Prüfen Sie auch, ob Ihr Abonnement gültig ist. Ihre Abonummer finden Sie an folgenden Stellen: Für die Teilnahme sind außerdem ein [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=W6TiP9Xncp&scope=openid%20vendo&corid=bf7dcb5f-c7a3-4407-87e4-4ac3eb54a983_b0bb057c-193e-4d55-89f7-663be79f4062&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=mYpSYDknPhbJ5apKb5QtwHoxAQeJB22i4m6uu7gCE3o&code_challenge_method=S256), ein Mindestalter von 16 Jahren und ein Wohnsitz im Europäischen Wirtschaftsraum erforderlich.
 
-Ihre Abonummer finden Sie:
+* in Ihrem Handyticket im DB Navigator unterhalb des QR-Codes oder direkt am oberen Bildschirmrand
+* im Verwendungszweck der Lastschrift auf Ihrem Kontoauszug
+* in der Willkommensmail zu Ihrer Deutschland-Ticket Bestellung
 
-* in der Aktivierungs-E-Mail als "Abonummer"
-* auf Ihrem Handyticket unterhalb des QR-Codes in der Zeile "Auftrags-Nr." oder "Auftrags-/Abonummer"
-* auf Ihrem Kontoauszug im Verwendungszweck der Lastschrift
-* im Aboportal: Melden Sie sich auf [bahn.de/aboportal](https://bahn.de/aboportal) über Ihr DB Kundenkonto an, mit dem Sie bei der Bestellung des Abos angemeldet waren.
+Nutzen Sie eine BahnCard 100 als Berechtigungsgrundlage? Dann geben Sie statt der Abonummer Ihre BahnCard-Nummer ein.
+
+* Sie können teilnehmen, wenn Ihre BahnCard 100 gültig ist und Ihre BahnCard-Nummer mit 708146 beginnt.
+* Beginnt Ihre BahnCard-Nummer mit anderen Ziffern, ist die Teilnahme an DB Benefits erst nach der nächsten Verlängerung mit einer gültigen BahnCard 100 möglich.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/abonummer-nicht-erkannt-db-benefits)
 
@@ -1233,13 +1235,8 @@ Für die Multi-Faktor-Authentifizierung zur Anmeldung im DB Jobticketportal kann
  Wie melde ich mich bei DB Benefits an?
 ----------
 
-Melden Sie sich in Ihrem [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256) an. Sobald Sie ein Angebot ausgesucht haben, werden die notwendigen Angaben und Einwilligungen abgefragt.
-
-Damit Ihr Deutschland-Ticket zugeordnet werden kann, benötigen wir
-
-* Ihre Abonummer
-* Ihr Geburtsdatum
-* Ihre Postleitzahl.
+Melden Sie sich mit Ihrem [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256) an. Für die Nutzung stimmen Sie den Nutzungsbedingungen zu. Sobald Sie ein Angebot ausgewählt haben, fragen wir die Angaben zur Berechtigungsprüfung ab.
+Um das Angebot abzurufen, geben Sie Ihr Geburtsdatum, Ihre Postleitzahl und Ihre Abonummer ein. Nutzen Sie eine gültige BahnCard 100, geben Sie statt der Abonummer Ihre BahnCard-Nummer ein. Damit Sie teilnehmen können, muss diese mit 708146 beginnen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/anmeldung-db-benefits)
 
@@ -1610,7 +1607,7 @@ Die Graphen zeigen Ihnen, wie sich die Zahl der aktiven Abos sowie Zu- und Abgä
  Hat DB Benefits Auswirkungen auf mein Deutschland-Ticket?
 ----------
 
-Nein. DB Benefits ist ein zusätzliches Vorteilsangebot für berechtigte Kundinnen und Kunden. Ihr Deutschland-Ticket bleibt davon unabhängig bestehen. Fragen zu Preis, Gültigkeit, Kündigung, Rechnung oder Abbuchung Ihres Deutschland-Tickets werden nicht in DB Benefits bearbeitet.
+Nein. DB Benefits ist ein zusätzliches Vorteilsangebot für berechtigte Kund:innen. Ihr Deutschland-Ticket bleibt davon unabhängig bestehen. Fragen zu Preis, Gültigkeit, Kündigung, Rechnung oder Abbuchung Ihres Deutschland-Tickets werden nicht in DB Benefits bearbeitet.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/auswirkungen-deutschland-ticket-db-benefits)
 
@@ -2158,6 +2155,15 @@ Sie erhalten keinen BahnCard-Rabatt.
 Ja. Mit einer BahnCard 25/50/100 erhalten Sie auf grenzüberschreitenden Verbindungen mit Start oder Ziel in Deutschland eine Ermäßigung.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bc-ungarischer-nachtzug)
+
+ Ich habe eine BahnCard 100. Warum kann ich mich nicht bei DB Benefits anmelden?
+----------
+
+Wenn Ihre BahnCard 100 gültig ist und Ihre BahnCard-Nummer mit 708146 beginnt, geben Sie die BahnCard-Nummer statt der Abonummer ein. Dann können Sie an DB Benefits teilnehmen. Zusätzlich benötigen Sie ein [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=W6TiP9Xncp&scope=openid%20vendo&corid=bf7dcb5f-c7a3-4407-87e4-4ac3eb54a983_b0bb057c-193e-4d55-89f7-663be79f4062&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=mYpSYDknPhbJ5apKb5QtwHoxAQeJB22i4m6uu7gCE3o&code_challenge_method=S256), müssen mindestens 16 Jahre alt sein und Ihren Wohnsitz im Europäischen Wirtschaftsraum haben.
+
+Beginnt die Nummer Ihrer BahnCard 100 mit anderen Ziffern, können Sie erst nach der nächsten Verlängerung mit einer gültigen BahnCard 100 und einer Nummer, die mit 708146 beginnt, an DB Benefits teilnehmen.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bc100-dbbenefits-anmelden)
 
  Wie lange im Voraus kann ich eine BahnCard 100 kaufen?
 ----------
@@ -3435,12 +3441,16 @@ Wenn der Code weiterhin nicht funktioniert, wenden Sie sich bitte an den in der 
  Wo kann ich für die Nutzung von DB Benefits meine Deutschland-Ticket Abonummer finden?
 ----------
 
-Ihre Abonummer finden Sie folgendermaßen:
+Ihre Abonummer können Sie folgendermaßen finden:
 
-* in der Aktivierungs-E-Mail als "Abonummer"
-* auf Ihrem Handyticket unterhalb des QR-Codes in der Zeile "Auftrags-Nr." oder "Auftrags-/Abonummer"
-* auf Ihrem Kontoauszug im Verwendungszweck der Lastschrift
-* im Aboportal: Melden Sie sich auf [bahn.de/aboportal](https://bahn.de/aboportal) mit dem DB Kundenkonto an, mit dem Sie bei der Bestellung des Abos angemeldet waren.
+* in Ihrem Handyticket im DB Navigator unterhalb des QR-Codes oder direkt am oberen Bildschirmrand
+* im Verwendungszweck der Lastschrift auf Ihrem Kontoauszug
+* in der Willkommensmail zu Ihrer Deutschland-Ticket Bestellung
+
+Nutzen Sie eine BahnCard 100 als Berechtigungsgrundlage? Dann geben Sie statt der Abonummer Ihre BahnCard-Nummer ein.
+
+* Sie können teilnehmen, wenn Ihre BahnCard 100 gültig ist und Ihre BahnCard-Nummer mit 708146 beginnt.
+* Beginnt Ihre BahnCard-Nummer mit anderen Ziffern, ist die Teilnahme an DB Benefits erst nach der nächsten Verlängerung mit einer gültigen BahnCard 100 möglich.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/d-ticket-abonummer-db-benefits)
 
@@ -5594,10 +5604,11 @@ Bitte kontaktieren Sie uns über das Kontaktformular auf [www.jobticket-bahn.de]
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/ferien-ticket-nrw)
 
- Fragen zu Rechnung oder Abbuchung des Deutschland-Tickets bei Nutzung von DB Benefits?
+ An wen kann ich mich bei Fragen zu meinem Deutschland-Ticket-Abonnement wenden?
 ----------
 
-Bei Fragen zu Rechnung oder Abbuchung Ihres Deutschland-Tickets nutzen Sie bitte den Deutschland-Ticket-Self-Service [Aboportal](https://abo.bahn.de/portal/#/) oder die Informationen unter [Hilfe und Kontakt](https://www.bahn.de/hilfe#/abos-dticket).
+Bei Fragen zu Vertrag, Tarif, Rechnung, Abbuchung, Kündigung oder Ticketstatus nutzen Sie bitte das DB [Aboportal](https://abo.bahn.de/portal/#/) oder die Rubrik [Hilfe und Kontakt](https://www.bahn.de/hilfe#/abos-dticket). auf bahn.de.
+DB Benefits bearbeitet diese Anliegen nicht.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fragen-deutschland-ticket-db-benefits)
 
@@ -5643,26 +5654,6 @@ Reiseschutz besteht für alle Bahn- und Busreisen innerhalb Deutschlands, für d
 [Jetzt bei ERGO buchen](https://www.ergo-reiseversicherung.de/ba4/landingPage.html?appname=ba-bahn&partnerid=040000000111)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fuer-welche-fahrten-gilt-der-reiseschutz)
-
- Für welche Reisen gilt das Angebot Gruppe&Spar Europa?
-----------
-
-Das Angebot Gruppe&Spar Europa ist buchbar für folgende Länder: Bosnien-Herzegowina, Bulgarien, Estland, Finnland, Griechenland, Irland (inkl. Nordirland), Italien, Kasachstan, Lettland, Litauen, Mazedonien, Moldawien, Montenegro, Norwegen, Portugal, Rumänien, Russland, Schweden, Serbien, Türkei, Ukraine, Weißrussland.
-
-Gilt auch für Fahrten nach Frankreich und Italien, mit Ausnahme:
-
-* nach Frankreich in den Zügen von/nach Paris Est und von/nach Marseille.
-* nach Italien in den Zügen der ÖBB-DB EuroCity-Zügen oder dem EuroCityExpress zwischen Frankfurt und Mailand
-
-Erfolgt der Grenzübertritt im Nahverkehr (IRE, RE, RB, S-Bahn) oder handelt es sich bei der Reise um eine reine Auslandsverbindung, gilt ebenfalls das Angebot Gruppe&Spar Europa.
-
-Für alle anderen Gruppenreisen ins Ausland ab 6 Personen gilt das Angebot Sparpreis Europa Gruppe.
-
-[Weitere Informationen zu Gruppe&Spar Europa](https://www.bahn.de/angebot/gruppen/gruppe-spar-europa)
-
-[Infos zum Kauf](https://www.bahn.de/faq/wie-kann-ich-das-angebot-gruppeundspar-europa-buchen)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/fuer-welche-reisen-gilt-das-angebot-gruppeundspar-europa)
 
  Für welche Strecke gilt meine neue Sitzplatzreservierung im Ersatzzug?
 ----------
@@ -5934,17 +5925,6 @@ Ja, es gibt das Hopper-Ticket Thüringen zu gleichen Konditionen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/gilt-das-hopper-ticket-sachsen-anhalt-auch-in-thueringen)
 
- Gilt die Zugbindung fürs Gruppe&Spar Europa Angebot?
-----------
-
-Es gilt eine Zugbindung für die gebuchten Fernverkehrszüge (ICE, IC/EC) innerhalb Deutschlands, jedoch keine Zugbindung für Nahverkehrszüge.
-
-[Weitere Informationen zu Gruppe&Spar Europa](https://www.bahn.de/angebot/gruppen/gruppe-spar-europa)
-
-[Infos zum Kauf](https://www.bahn.de/faq/wie-kann-ich-das-angebot-gruppeundspar-europa-buchen)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/gilt-die-zugbindung-fuers-gruppeundspar-europa-angebot)
-
  Greift meine BahnCard bei Buchung des 1. Klasse Upgrades?
 ----------
 
@@ -6073,6 +6053,16 @@ Anschließend können Sie neu bestellen.
 
  Warum wurde mein DB Benefits Gutschein abgelehnt?
 ----------
+
+Ein Gutschein kann beispielsweise abgelehnt werden, wenn
+
+* die Voraussetzungen seiner Einlösung nicht erfüllt sind
+* der Gutschein abgelaufen ist
+* der Gutschein bereits genutzt wurde
+* der Gutschein nicht für die gewählten Produkte gilt
+* echnische Probleme beim Anbieter vorliegen.
+
+Bitte prüfen Sie die Bedingungen des Angebots und wenden Sie sich bei Bedarf an den Drittanbieter.
 
 Ein Gutschein kann abgelehnt werden, wenn
 
@@ -6266,6 +6256,13 @@ Hilfe zu einem Angebot finden Sie auf der jeweiligen Angebotsdetailseite unter "
 Hilfe zum Deutschlandticket erhalten sie im [Aboportal](https://abo.bahn.de/portal/#/) oder unter [Hilfe und Kontakt](https://www.bahn.de/hilfe#/abos-dticket).
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/hilfe-deutschland-ticket-db-benefits)
+
+ An wen kann ich mich bei Fragen zu einem Angebot wenden?
+----------
+
+Hilfe zu einem Angebot finden Sie auf der jeweiligen Angebotsdetailseite unter Kontakt. Dort ist angegeben, an wen Sie sich bei Fragen zum Deal, Gutschein oder Rabatt wenden können.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/hilfe-zu-angeboten-db-benefits)
 
  Gilt der Aktionsgutscheincode für die Hin- und Rückfahrt der Dienstantrittsreise?
 ----------
@@ -7777,19 +7774,6 @@ Nein. Im Niedersachsentarif können keine BahnBonus-Punkte gesammelt werden
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kann-ich-bahnbonus-punkte-im-niedersachsentarif-sammeln)
 
- Kann ich das Gruppe&Spar Europa-Ticket ändern, umbuchen oder stornieren?
-----------
-
-Sie können gegen ein Entgelt von 19 Euro ihr Gruppenticket bis 7 Tage vor Reiseantritt stornieren; die Stornierung der gesamten Fahrt bis 7 Tage vor Reiseantritt kostet 36 Euro für das Gruppenticket.
-
-Sie können einzelne Teilnehmer:innen bis 7 Tage vor Reiseantritt gegen ein Entgelt von 19 Euro je Vorgang und Ticket stornieren oder das Ticket umtauschen, unabhängig von der zu reduzierenden Teilnehmerzahl.
-
-[Weitere Informationen zu Gruppe&Spar Europa](https://www.bahn.de/angebot/gruppen/gruppe-spar-europa)
-
-[Infos zum Kauf](https://www.bahn.de/faq/wie-kann-ich-das-angebot-gruppeundspar-europa-buchen)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kann-ich-das-gruppeundspar-europa-ticket-aendern-umbuchen-oder-stornieren)
-
  Kann ich das MVV-Online-Ticket auch auf meinem Smartphone anzeigen?
 ----------
 
@@ -8790,6 +8774,13 @@ Nein, eine Kindermitnahme ist bei Dienstantrittsreisen der Bundeswehr ausgeschlo
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kindermitnahme-bundeswehr-dienstantrittsreisen)
 
+ Wie lösche ich mein DB Kundenkonto?
+----------
+
+Im [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256) können Sie den Dienst unter "Digitale DB Dienste" entfernen, dann wird eine Kündigung angestoßen. Bitte beachten Sie, dass sich dies auf die Nutzung einzelner digitaler DB-Angebote auswirken kann.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/konto-loeschen-db-benefits)
+
  Was kostet das Bundeswehr-Ticket?
 ----------
 
@@ -9127,11 +9118,10 @@ Ja. Für den Zugang zu DB Benefits benötigen Sie ein [DB Kundenkonto](https://a
  Mein DB Konto ist gesperrt. Was kann ich tun?
 ----------
 
-Wenn Ihr Zugang gesperrt wurde, weil Sie Ihre Login-Daten mehrfach falsch eingegeben haben, handelt es sich um eine temporäre Sicherheitsmaßnahme. Der Zugang wird nach ca. 30 Minuten automatisch wieder freigeschaltet. Eine manuelle Entsperrung ist in diesem Fall nicht möglich. Bitte warten Sie daher etwas und versuchen Sie es anschließend erneut.
+Wenn Ihr Zugang gesperrt wurde, weil Sie Ihre Login-Daten mehrfach falsch eingegeben haben, handelt es sich um eine temporäre Sicherheitsmaßnahme. Der Zugang wird nach ca. 30 Minuten automatisch wieder freigeschaltet.
+Eine manuelle Entsperrung ist in diesem Fall nicht möglich. Bitte warten Sie daher etwas und versuchen Sie es anschließend erneut.
 
-Wenn Sie Ihr Passwort nicht mehr wissen, nutzen Sie bitte die Funktion "Passwort vergessen".
-
-Bei anderen Hinweisen zur Kontosperrung oder zu offenen Forderungen folgen Sie bitte den Informationen, die Sie ggf. per E-Mail oder Brief von der Deutschen Bahn erhalten haben.
+Wenn Sie Ihr Passwort nicht mehr wissen, nutzen Sie bitte die Funktion „Passwort vergessen“. Bei anderen Hinweisen zur Kontosperrung oder zu offenen Forderungen folgen Sie bitte den Informationen, die Sie ggf. per E-Mail oder Brief von der Deutschen Bahn erhalten haben.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kundenkonto-gesperrt-db-benefits)
 
@@ -10022,7 +10012,7 @@ Das Jahresticket soll günstige Mobilität für Schüler:innen und Auszubildende
  Wo gilt das 365-Euro-Ticket MVV?
 ----------
 
-Das 365-Euro-Ticket MVV gilt im gesamten MVV-Gebiet Zonen M-12.
+Das 365-Euro-Ticket MVV gilt im gesamten MVV-Gebiet.
 
 [Weitere Informationen zum 365-Euro-Ticket MVV](https://www.bahn.de/angebot/verbuende/mvv-365-euro-ticket)
 
@@ -11497,6 +11487,14 @@ Der Rabatt des Gutscheins wird erst bei der finalen Abrechnung nach der beendete
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/rabatt-gutscheincode-db-navigator)
 
+ Muss ich mich für DB Benefits gesondert registrieren?
+----------
+
+**Nein.** Sie benötigen lediglich ein[DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256). Nach der Anmeldung und Zustimmung zu den Nutzungsbedingungen können Sie die Vorteilswelt aufrufen.
+Um ein Angebot zu nutzen, muss Ihre Teilnahmeberechtigung erfolgreich geprüft werden. Die Teilnahme setzt außerdem ein gültiges Deutschland-Ticket- oder Deutschland-Ticket-Jobticket-Abonnement der Deutschen Bahn im DTV-Tarif oder eine gültige BahnCard 100 mit Nummernbeginn 708146 sowie ein Mindestalter von 16 Jahren und einen Wohnsitz im Europäischen Wirtschaftsraum voraus.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/registrierung-db-benefits)
+
  Was ist eine reisebegründende Unterlage für Dienstantrittsreisen?
 ----------
 
@@ -12065,17 +12063,6 @@ Für den Fernverkehr (ICE, IC/EC) sind ausschließlich personalisierte Zeitkarte
 [Preise vergleichen und bestellen](https://www.bahn.de/buchung/intern/start#?et=STRECKENZEITKARTE)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/sind-monatskarten-im-abo-uebertragbar)
-
- Sitzen wir mit Gruppe&Spar Europa im Zug zusammen?
-----------
-
-Das Angebot Gruppe&Spar Europa buchen Sie immer in Verbindung mit einer kostenlosen Sitzplatzreservierung. Wenn möglich, buchen wir die Sitzplätze für Ihre Gruppe immer zusammenhängend.
-
-[Weitere Informationen zu Gruppe&Spar Europa](https://www.bahn.de/angebot/gruppen/gruppe-spar-europa)
-
-[Infos zum Kauf](https://www.bahn.de/faq/wie-kann-ich-das-angebot-gruppeundspar-europa-buchen)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/sitzen-wir-mit-gruppeundspar-europa-im-zug-zusammen)
 
  Wie kann ich eine Sitzplatzreservierung oder weitere Zusatzleistungen buchen?
 ----------
@@ -13056,6 +13043,23 @@ Sie können teilnehmen, wenn Sie bei der Nutzung ein gültiges Deutschland-Ticke
 Weitere Voraussetzungen sind ein Mindestalter von 16 Jahren, ein Wohnsitz im Europäischen Wirtschaftsraum und die Nutzung eines [DB Kundenkontos](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256). Andere Varianten des Deutschland-Tickets, zum Beispiel Studierenden- und Auszubildendentickets, Verbundangebote oder weitere Sonderformen, sind im aktuellen Pilotumfang noch nicht freigeschaltet. Eine spätere Erweiterung des berechtigten Kundenkreises ist vorgesehen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/teilnehmen-db-benefits)
+
+ Können DB Mitarbeitende an DB Benefits teilnehmen?
+----------
+
+Ja. DB Mitarbeitende können DB Benefits zu denselben Voraussetzungen wie andere berechtigte Kund:innen nutzen. Voraussetzung ist ein gültiges Deutschland-Ticket-Abonnement der Deutschen Bahn im DTV-Tarif oder eine gültige BahnCard 100, deren Nummer mit 708146 beginnt. Außerdem müssen die weiteren Teilnahmevoraussetzungen erfüllt sein. Für die Nutzung einzelner Angebote gelten die jeweiligen Angebots- und Einlösebedingungen.
+Voraussetzung sind außerdem ein [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=W6TiP9Xncp&scope=openid%20vendo&corid=bf7dcb5f-c7a3-4407-87e4-4ac3eb54a983_b0bb057c-193e-4d55-89f7-663be79f4062&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=mYpSYDknPhbJ5apKb5QtwHoxAQeJB22i4m6uu7gCE3o&code_challenge_method=S256), ein Mindestalter von 16 Jahren und ein Wohnsitz im Europäischen Wirtschaftsraum.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/teilnehmen-db-benefits-db-mitarbeitende)
+
+ Wie wird geprüft, ob ich DB Benefits nutzen darf?
+----------
+
+ Die Prüfung erfolgt automatisch anhand Ihrer Abo- oder BahnCard-Nummer sowie Ihres Geburtsdatums und Ihrer Postleitzahl. Im Pilotbetrieb kann die Bestätigung etwas Zeit in Anspruch nehmen.
+
+Im Pilotbetrieb kann die Prüfung etwas Zeit in Anspruch nehmen. Deshalb kann es vorkommen, dass Ihre Berechtigung nicht sofort bestätigt oder nachträglich angepasst wird.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/teilnehmen-db-benefits-pruefen)
 
  Welche Tickets des TGO sind online oder in der App DB Navigator erhältlich?
 ----------
@@ -14157,7 +14161,7 @@ Bitte stellen Sie Ihr Gepäck am Abreisetag bis 8 Uhr an der Rezeption der Rehab
  Wo finde ich DB Benefits bzw. wie rufe ich die Vorteilswelt auf?
 ----------
 
-Die Vorteilswelt DB Benefits finden Sie auf [www.bahn.de/dbbenefits](https://www.dbbenefits.de/). Dort können Sie sich über Ihr [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256) anmelden. Nach erfolgreicher Berechtigungsprüfung können Sie die Vorteilswelt nutzen.
+DB Benefits erreichen Sie über die dafür vorgesehene Einstiegsseite [www.bahn.de/dbbenefits](https://www.dbbenefits.de/).. Dort melden Sie sich mit Ihrem [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256) an und können nach erfolgreicher Berechtigungsprüfung die Vorteilswelt nutzen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorteilswelt-aufrufen-db-benefits)
 
@@ -15691,19 +15695,6 @@ Umtausch und Stornierung sind vor dem 1. Geltungstag kostenfrei.
 [Strecke auswählen](https://www.bahn.de/buchung/intern/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/was-kosten-umtausch-oder-rueckgabe-meiner-zeitkarte)
-
- Was kostet das Gruppe&Spar Europa Ticket?
-----------
-
-Mit dem Angebot Gruppe&Spar Europa bekommen Sie einen Rabatt von bis zu 70% auf den Flexpreis auf den Streckenanteil innerhalb Deutschlands, je nach Verfügbarkeit. Für den ausländischen Streckenanteil erhalten Sie eine Ermäßigung von bis zu 40%, abhängig von Ihrem Zielland.
-
-Mitreisende Kinder zahlen die Hälfte des Fahrpreises. Kleinkinder reisen kostenlos und ohne Fahrkarte und kostenlosen Sitzplatz. Die Kinderaltersgrenzen legen jeweils die ausländischen Bahnen fest und sind damit abhängig von Ihrem Reiseziel.
-
-[Weitere Informationen zu Gruppe&Spar Europa](https://www.bahn.de/angebot/gruppen/gruppe-spar-europa)
-
-[Infos zum Kauf](https://www.bahn.de/faq/wie-kann-ich-das-angebot-gruppeundspar-europa-buchen)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/was-kostet-das-gruppeundspar-europa-ticket)
 
  Was kostet der Bahn&Bus-Jahresschutz Deutschland?
 ----------
@@ -17688,24 +17679,6 @@ Alle Wagen sind mit sogenannten RFID-Chips (Radio Frequency Identification) ausg
 [Buchung ab Husum](https://www.adler-schiffe.de/buchen/?relation=adler-6185-15-15&date=&ref=#booknow)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-ist-der-reiseverlauf-mit-dem-kombiticket-bahnspass-ab-husum)
-
- Wie kann ich das Angebot Gruppe&Spar Europa buchen?
-----------
-
-Das Angebot Gruppe&Spar Europa können Sie hier buchen:
-
-* Verkaufsstelle vor Ort, im DB Reisezentrum oder DB Agentur
-* **telefonisch** unter [030 2970](tel:+49302970%C2%A0)(20 ct/Anruf aus dem Festnetz, Tarif bei Mobilfunk max. 60 ct/Anruf)
-
-Das Angebot ist buchbar, sofern die ausreichende Anzahl an Sitzplätzen verfügbar ist.
-
-Online können Sie für das Angebot Gruppe&Spar Europa nach Preisen und Verfügbarkeiten schauen. Eine Onlinebuchung ist nicht möglich, stattdessen leiten wir Sie direkt zu einem Onlineformular für eine unverbindliche Buchungsanfrage weiter. Ein Kundenberater meldet sich innerhalb von 24 Stunden bei Ihnen.
-
-Am Automaten ist Gruppe&Spar Europa nicht buchbar.
-
-Die gesamte Reisegruppe erhält nach der Buchung je Richtung ein gemeinsames Ticket.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-kann-ich-das-angebot-gruppeundspar-europa-buchen)
 
  Wie kann ich das Kleinkindabteil reservieren?
 ----------

@@ -4224,6 +4224,13 @@ Informationen zu unseren DB Regio Bus Gesellschaften finden Sie auf der Website 
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/kontakt-dbregiobus-gesellschaften)
 
+ Wie lösche ich mein DB Kundenkonto?
+----------
+
+Im [DB Kundenkonto](https://accounts.bahn.de/auth/realms/db/protocol/openid-connect/auth?redirect_uri=https%3A%2F%2Fwww.bahn.de%2Fpost-login-redirect&client_id=kf_web&response_type=code&state=3YE8cv0fzy&scope=openid%20vendo&corid=57e99384-d77b-4a86-b532-c68395b8a449_4439ac24-7832-488d-ab20-f19af08e5b72&response_mode=fragment&kc_locale=de&showRegisterWithBahnCard=true&code_challenge=sYr4yBNLoLTfqX_d52s4MxBkqfJjiBFX-UPxeGRxWos&code_challenge_method=S256) können Sie den Dienst unter "Digitale DB Dienste" entfernen, dann wird eine Kündigung angestoßen. Bitte beachten Sie, dass sich dies auf die Nutzung einzelner digitaler DB-Angebote auswirken kann.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/konto-loeschen-db-benefits)
+
  Warum werde ich trotz Komfort Check-in vom Zugpersonal kontrolliert?
 ----------
 
@@ -5381,11 +5388,10 @@ Nein. DB Junior Express richtet sich an allein reisende Kinder im Alter von 6 bi
  Sind die von der Deutschen Bahn beauftragten Unternehmen für die Sicherheit beim Lastschriftverfahren zuverlässig?
 ----------
 
-* Über die Zulassung der **Bundesanstalt für Finanzwesen (BaFin)** der Tink Germany GmbH und der Verimi GmbH können Sie sich in der Datenbank der BaFin unter den folgenden Verlinkungen vergewissern:
+* Über die Zulassung der **Bundesanstalt für Finanzwesen (BaFin)** der Tink Germany GmbH können Sie sich in der Datenbank der BaFin unter den folgenden Verlinkungen vergewissern:
   * [Tink Germany GmbH](https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=152149)
-  * [Verimi GmbH](https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=150296)
 
-* Beide Anbieter sind zugelassene Zahlungsinstitute, die sogenannte „fachfremde Dienstleistungen“ anbieten dürfen. Dazu gehören die angebotenen Verfahren für die Lastschrift-Verifizierung.
+* Der Anbieter ist zugelassenes Zahlungsinstitut, das sogenannte "fachfremde Dienstleistungen" anbieten darf. Dazu gehören die angebotenen Verfahren für die Lastschrift-Verifizierung.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/sicherheit-beim-lastschrift-verfahren)
 

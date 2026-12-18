@@ -84,6 +84,7 @@ Learn everything you need about Shelly devices – features, applications and sp
 * [Shelly 1L Gen4](https://kb.shelly.cloud/knowledge-base/shelly-1l-gen4)
 * [Shelly 2L Gen4](https://kb.shelly.cloud/knowledge-base/shelly-2l-gen4)
 * [Shelly i4 Gen4](https://kb.shelly.cloud/knowledge-base/shelly-i4-gen4)
+* [Shelly Fil Pilote Gen4](https://kb.shelly.cloud/knowledge-base/shelly-fil-pilote-gen4)
 * [Shelly Power Strip 4 Gen4](https://kb.shelly.cloud/knowledge-base/shelly-power-strip-gen4)
 * [Shelly Plug US Gen4](https://kb.shelly.cloud/knowledge-base/shelly-plug-us-gen4)
 * [Shelly Flood Gen4](https://kb.shelly.cloud/knowledge-base/shelly-flood-gen4)

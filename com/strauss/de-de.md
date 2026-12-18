@@ -13,103 +13,39 @@ Neuheiten
 
 [](https://www.strauss.com/de/de/sale/)
 
- ab nach
-draussen
+ Last Minute Geschenk
+---
+
+ sofort ausdrucken
+---
+
+ direkt verschenken
+---
+
+ Gutscheine
+verschenken
 ----------
 
 ---
 
- Jetzt kräftig sparen: Starke
-Outdoor-Styles zum starken Preis
+[Gutscheine kaufen](https://gutschein.strauss.de/F6161)
+
+ Last Minute Geschenk
 ---
 
- Neuheiten
+ sofort ausdrucken
 ---
 
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
+ direkt verschenken
 ---
 
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
- ab nach
-draussen
+ Gutscheine
+verschenken
 ----------
 
 ---
 
- Jetzt kräftig sparen: Starke
-Outdoor-Styles zum starken Preis
----
-
- Neuheiten
----
-
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
- ab nach
-draussen
-----------
-
----
-
- Jetzt kräftig sparen: Starke
-Outdoor-Styles zum starken Preis
----
-
- Hose, Herren
-
- je 39,26 € (m. MwSt.)
-
- je 32,99 € (o. MwSt.)
-
- Jacke, Kinder
-
- je 32,12 € (m. MwSt.)
-
- je 26,99 € (o. MwSt.)
-
- Jacke oder Hose, Damen
-
- je 39,26 € (m. MwSt.)
-
- je 32,99 € (o. MwSt.)
-
-[](https://www.strauss.com/de/de/bundhosen/hybrid-funktionshose-e-s-trail-3164240-96082-1621.html)
-
-[](https://www.strauss.com/de/de/hybridjacken-damen/hybrid-kapuzenstrickjacke-e-s-trail-damen-3134220-71513-1803.html)
-
-[](https://www.strauss.com/de/de/berufshosen-damen/hybrid-funktionshose-e-s-trail-damen-3164220-96092-1803.html)
-
-[](https://www.strauss.com/de/de/hybridjacken-kinder/hybrid-kapuzenstrickjacke-e-s-trail-kinder-3134240-71562-1621.html)
-
-[](https://www.strauss.com/de/de/kinderhosen/funktionshose-e-s-trail-kinder-3162300-96122-1621.html)
-
-[](https://www.strauss.com/de/de/bundhosen/hybrid-funktionshose-e-s-trail-3164240-96082-1621.html)
-
-[](https://www.strauss.com/de/de/hybridjacken-damen/hybrid-kapuzenstrickjacke-e-s-trail-damen-3134220-71513-1803.html)
-
-[](https://www.strauss.com/de/de/berufshosen-damen/hybrid-funktionshose-e-s-trail-damen-3164220-96092-1803.html)
-
-[](https://www.strauss.com/de/de/hybridjacken-kinder/hybrid-kapuzenstrickjacke-e-s-trail-kinder-3134240-71562-1621.html)
-
-[](https://www.strauss.com/de/de/kinderhosen/funktionshose-e-s-trail-kinder-3162300-96122-1621.html)
+[Gutscheine kaufen](https://gutschein.strauss.de/F6161)
 
  Verlängertes Umtauschrecht
 ---
@@ -202,52 +138,6 @@ zu jedem Set
 
 [](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
 
- Neuzugänge
----
-
- Limited Edition
----
-
- für Groß & Klein
----
-
- Winterkomfort
-zum Wohlfühlen
-----------
-
----
-
-für Herren
-
-für Damen
-
-[für Kinder](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/?sort=newest)
-
- Neuzugänge
----
-
- Limited Edition
----
-
- für Groß & Klein
----
-
- Winterkomfort
-zum Wohlfühlen
-----------
-
----
-
-für Herren
-
-für Damen
-
-[für Kinder](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/?sort=newest)
-
-[alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
-[alle Neuheiten entdecken](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
 [](https://www.strauss.com/de/de/damenblusen-hemden/e-s-fleecehemd-damen-3110920-87370-702.html)
 
 [](https://www.strauss.com/de/de/arbeitshemden/e-s-fleecehemd-3110910-87360-702.html)
@@ -283,7 +173,7 @@ für Damen
 
 [jetzt entdecken](https://www.strauss.com/de/de/geschenkideen-accessoires/)
 
-[](https://www.strauss.com/de/de/socken/e-s-faserpelzsocke-1501090-7915812-1987.html)
+[](https://www.strauss.com/de/de/bekleidungszubehoer/straussdecke-7073160-1517209-1990.html)
 
  Geschenke
 
@@ -363,27 +253,6 @@ für Damen
  Winter Bundhose e.s.line core
 
 [](https://www.strauss.com/de/de/bundhosen/winter-bundhose-e-s-line-core-3165130-64345-1957.html)
-
- Gutschein
-verschenken
-----------
-
----
-
- Ein Strauss Gutschein passt immer! Digital zum Ausdrucken oder als
-Gutscheinkarte per Post – mit passender Box je nach Wert.
-
- Ein Strauss Gutschein passt immer! Digital zum Ausdrucken oder als Gutscheinkarte per Post – mit passender Box je nach Wert.
-
- Ein Strauss Gutschein passt immer! Digital zum Ausdrucken oder als Gutscheinkarte per Post – mit passender Box je nach Wert.
-
-[Sofort ausdrucken](https://gutschein.strauss.de/F6161)
-
-[per Post bestellen](https://www.strauss.com/de/de/arbeitskleidung-herren/warengutschein-111110-1499911-0.html)
-
-[Sofort ausdrucken](https://gutschein.strauss.de/F6161)
-
-[per Post bestellen](https://www.strauss.com/de/de/arbeitskleidung-herren/warengutschein-111110-1499911-0.html)
 
 [Strauss x LFC](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
 
