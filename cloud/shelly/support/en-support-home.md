@@ -18,7 +18,7 @@ Service Notice
 
  Once you have successfully changed your password, you can **restore these integrations by re-linking your Shelly Cloud account** with the respective services.
 
- If you do not remember your current password, you can **request a password reset link via email** and follow the instructions to set a new password. If you do not receive the password reset email, please **check your SPAM or Junk folder**. If you still cannot locate the email, please **contact our Support Team for further assistance**.
+ If you do not remember your current password, you can **request a password reset link via email** and follow the instructions to set a new password. If you do not receive the password reset email, please **check your SPAM or Junk folder** and allow **30–40 minutes** for the email to arrive. If you still have not received the email after this period, please **contact our Support Team for further assistance**.
 
  These updates are part of our ongoing efforts to enhance the **security and reliability of our services**.
 

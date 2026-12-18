@@ -9,7 +9,7 @@ Framework Laptop 13 Pro
 
 [DIY Edition Build it yourself and bring your OS, including Linux.](https://frame.work/de/en/products/laptop13pro-diy-intel-ultra-3/configuration/new)
 
-[Pre-built Ready to use with Windows or Ubuntu pre-installed.](https://frame.work/de/en/products/laptop13pro-intel-ultra-3/configuration/new)
+[Pre-built Ready to use with OS pre-installed.](https://frame.work/de/en/products/laptop13pro-amd-ai300/configuration/new)
 
 [Pre-order Intel Core™ Ultra Series 3 Starting at €1,349.00](https://frame.work/de/en/products/laptop13pro-diy-intel-ultra-3/configuration/new)
 
@@ -71,8 +71,8 @@ System
 
 Memory
 
-* Memory, LPCAMM2 - LPDDR5X - 16GB +€269
-* Memory, LPCAMM2 - LPDDR5X - 32GB +€670
+ Available
+
 * Memory, LPCAMM2 - LPDDR5X - 64GB +€1,340
 * Memory, None (bring your own)
 
