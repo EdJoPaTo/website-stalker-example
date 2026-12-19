@@ -130,7 +130,7 @@ Operating System
 
 Bezel
 
-* Bezel, Black
+* Bezel, Black  Backordered - Ships in 2-3 weeks - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions.
 * Bezel, Red
 * Bezel, Translucent
 * Bezel, Orange +€10
@@ -149,7 +149,7 @@ Bezel
 
 Keyboard
 
-* Keyboard, German (2nd Gen)
+* Keyboard, German (2nd Gen)  Backordered - Ships in 2-3 weeks - Deliveries to Europe are currently delayed by up to 7 days due to global freight disruptions.
 
 * Keyboard, US English (2nd Gen)
 * Keyboard, International English (2nd Gen)
