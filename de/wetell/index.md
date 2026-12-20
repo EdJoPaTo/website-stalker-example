@@ -644,6 +644,7 @@ Auch wichtig
 * [Presse](https://www.wetell.de/rechtliches/presse)
 * [Für Affiliatepartner\*innen](https://www.wetell.de/community/affiliatepartnerin-werden)
 * [Providerliste](https://www.wetell.de/service/providerliste)
+* [Glasfaser-Internet für Freiburg](https://www.wetell.de/zuhause)
 
 [Leichte Sprache](https://www.wetell.de/rechtliches/leichte-sprache)
 
