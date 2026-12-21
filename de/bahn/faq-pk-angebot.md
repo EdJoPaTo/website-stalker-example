@@ -1421,20 +1421,6 @@ KBS 766: Tübingen - Sigmaringen (HzL)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/auf-welchen-strecken-gilt-das-europa-park-kombiticket)
 
- Auf welchen Strecken gilt das Sachsen-Böhmen-Ticket noch?
-----------
-
-Ab dem letzten Bahnhof in Sachsen auf folgenden Strecken
-
-* **Thüringen:**
-  * Regis-Breitingen und Crimmitschau (KBS 530)
-  * Gößnitz / Crimmitschau – Meerane (KBS 540)
-
-* **Brandenburg:**
-  * Lauta – Lampertswalde (KBS 225)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/auf-welchen-strecken-gilt-das-sachsen-boehmen-ticket)
-
  Auf welchen Strecken gilt das Traun-Alz-Ticket?
 ----------
 
@@ -13476,6 +13462,19 @@ Informationen zum Streckennetz der ÖBB Nightjet Züge sowie weiterer Nachtzüge
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/verbindungen-oebb-nightjet)
 
+ Was ändert sich für mich durch die Verbundfusion VPE und KVV?
+----------
+
+Ab 1. Januar 2027 gilt der KVV-Tarif auch im Gebiet des Verkehrsverbunds Pforzheim-Enzkreis. Bereits erworbene VPE-Tickets können noch bis zum Ende ihrer Gültigkeit eingelöst werden.
+
+VPE Einzel- und Tageskarten sind noch bis **31. Dezember 2026** erwerbbar, VPE Monatskarten werden bis einschließlich **31. Dezember 2026** verkauft und sind bis längstens **31. Januar 2027** nutzbar.
+
+Das Stadtticket Mühlacker ist ab 1. Januar 2027 über den Katalogverkauf des KVVs erwerbbar.
+
+* [Weitere Informationen zum Verbundübergang unter kvv.de](https://www.kvv.de/service/vpe-wird-kvv-faq.html#c69360)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/verbundfusion-kvv-vpe)
+
  Was umfasst das Verbundgebiet des MDV?
 ----------
 
@@ -15062,19 +15061,6 @@ Die Tickets gelten von **Montag bis Freitag ab 9 Uhr bis 3 Uhr** des nächsten T
 Es gilt samstags, sonntags oder an Feiertagen im Dreiländereck Saarland/ Lothringen/Luxemburg jeweils ab 0:00 Uhr des angegebenen Geltungstages bis 3:00 Uhr des Folgetages.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wann-gilt-das-saar-lor-lux-ticket)
-
- Wann gilt das Sachsen-Böhmen-Ticket?
-----------
-
-Das Sachsen-Böhmen-Ticket gilt von **Montag bis Freitag ab 9 Uhr bis 3 Uhr des Folgetages** sowie an **Wochenenden und gesetzlichen Feiertagen von 0 Uhr bis 3 Uhr des Folgetages.**
-
-**Es gilt auch vor 9 Uhr auf folgenden Linien:**
-
-* Linie S 1 Dresden in Fahrtrichtung Bad Schandau/Schöna,
-* Linie U 28 Děčín - Bad Schandau - Rumburk,
-* TLX 5251 Dresden - Liberec
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wann-gilt-das-sachsen-boehmen-ticket)
 
  Wann gilt das Südostbayern-Ticket?
 ----------
@@ -16922,22 +16908,6 @@ Das Saar-Lor-Lux-Ticket gilt:
 * fast alle Linienbusse in Thüringen, Sachsen und Sachsen-Anhalt außer Sonderverkehrsmittel
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/welche-verkehrsmittel-kann-ich-nutzen-sachsen-anhalt-ticket)
-
- Welche Verkehrsmittel kann ich mit dem Sachsen-Böhmen-Ticket nutzen?
-----------
-
-Das Sachsen-Böhmen-Ticket gilt in der 2. Klasse folgender Züge:
-
-* In unseren Nahverkehrszügen (IRE, RE, RB, S-Bahn)
-* in der Vogtlandbahn /Länderbahn (VBG einschl. Trilex)
-* in der Ostdeutschen Eisenbahn (ODEG)
-* in der Mitteldeutschen Regiobahn (MRB)
-* in Eil- (Sp) und Personenzügen (Os) der Tschechischen Bahnen (CD)
-* In den Nahverkehrszügen der City-Bahn Chemnitz GmbH (CBC)
-
-Das Sachsen-Böhmen-Ticket gilt ausschließlich innerhalb Tschechiens auch in Zügen des Fernverkehrs der ČD (R, EX, IC, EC, EN).
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/welche-verkehrsmittel-kann-ich-nutzen-sachsen-boehmen-ticket)
 
  Welche Verkehrsmittel kann ich mit dem Sachsen-Ticket nutzen?
 ----------
@@ -19015,17 +18985,6 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 [Jetzt auswählen](https://www.bahn.de/buchung/katalog/REGIONALEANGEBOTE/REKLATD00010C210)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kostet-das-saarland-ticket)
-
- Wie viel kostet das Sachsen-Böhmen-Ticket?
-----------
-
-Das Tagesticket für **eine Person** kostet **37 Euro**, jede **weitere Person** in einer Gruppe bis 5 Personen zahlt **8,50 Euro**.
-
-Beachten Sie bitte, dass das Ticket nur noch bis zum Fahrplanwechsel am 13. Dezember 2026 auf bahn.de erhältlich ist.
-
-[Ticket auswählen](https://www.next-bahn.de/buchung/katalog/REGIONALEANGEBOTE/REKLATD00015C215)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kostet-das-sachsen-boehmen-ticket)
 
  Wie viel kostet das Schleswig-Holstein-Ticket?
 ----------
@@ -21939,7 +21898,7 @@ Sie können Ihr Abo aber im Aboportal oder in Ihrem Handy-Ticket jederzeit selbs
 
 Alternativ können Sie über unser Kündigungsformular zum nächstmöglichen Zeitpunkt kündigen. Bitte beachten Sie dabei die tarifliche Kündigungsfrist. Ein Deutschland-Ticket-Abonnement kann **bis zum 10. Kalendertag eines Monats noch zum jeweiligen Monatsende** gekündigt werden.
 
-* [Zurm Aboportal](https://abo.bahn.de/)
+* [Zum Aboportal](https://abo.bahn.de/)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/zustimmung-zurueckziehen)
 

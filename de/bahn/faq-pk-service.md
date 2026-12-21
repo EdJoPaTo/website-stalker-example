@@ -6509,10 +6509,10 @@ Die Anzeige "Reservierung vorübergehend nicht möglich" bedeutet, dass der Zug
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/was-bedeutet-es-wenn-eine-reservierung-voruebergehend-nicht-moeglich-ist)
 
- Was bedeutet "Partneranteil"?
+ Was bedeutet "Partneranteil" auf meiner Fahrkarte?
 ----------
 
-“Partneranteile” sind Fahrpreisbestandteile ausländischer Bahnunternehmen, zu denen keine Mehrwertsteuerangaben ausgewiesen werden können. Auf der Fahrkarte wird der Gesamtpreis des Tickets und der davon deutsche Anteil inkl. der Mehrwertsteuer ausgewiesen. Der nicht ausgewiesene Anteil ist der Partneranteil der ausländischen Bahn.
+Der Partneranteil ist der Teil des Fahrpreises, der auf ein anderes Bahnunternehmen entfällt, zum Beispiel auf ein ausländisches Bahnunternehmen. Für diesen Anteil können wir keine Mehrwertsteuer ausweisen. Auf Ihrer Fahrkarte sehen Sie den Gesamtpreis und den Anteil, für den wir die Mehrwertsteuer ausweisen können. Die Differenz ist der Partneranteil.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/was-bedeutet-partneranteil)
 
