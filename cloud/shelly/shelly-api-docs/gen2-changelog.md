@@ -18,6 +18,33 @@ Not all Shelly devices receive the same firmware updates. See [Firmware Update P
 Unreleased
 ----------
 
+**Available as `2.2.2-beta2`**
+
+### Fixed ###
+
+* [BLU Gateway Gen3](/gen2/Devices/Gen3/ShellyBluGwG3): Fix `BluTrv.SetConfig` rewriting the letters "meta" inside config values
+* [BTHome](/gen2/DynamicComponents/BTHome/): Fix requests to BLU devices failing with `504 Timeout (queue)` when the connection succeeds at the last moment
+* [Dimmer Gen3](/gen2/Devices/Gen3/ShellyDimmerG3), [Dimmer Gen4](/gen2/Devices/Gen4/ShellyDimmerG4), [Dimmer Gen4 US](/gen2/Devices/Gen4/ShellyDimmerG4US): Fix brightness jumping to 1% or 100% when dimming stops with `transition_duration` 0
+* dns-sd: Browse only one interface per network, so with Ethernet and Wi-Fi on the same LAN answers are not handled twice
+* dns-sd: Fix devices missing from discovery results for the rest of the scan when results arrived faster than the device could deliver them
+* dns-sd: Keep only short hashes of the devices a scan has found instead of their names, reducing memory use on large networks
+* dns-sd: Parse received messages in place instead of copying every record, validate them strictly
+* EM devices: Fix time drift and invalid system time caused by a faulty RTC read, and the energy lost when it turned the clock back. The RTC is now validated and no longer overrides SNTP
+* [EMData](/gen2/ComponentsAndServices/EMData), [EM1Data](/gen2/ComponentsAndServices/EM1Data): Allow one CSV export at a time per device to prevent out-of-memory reboots; a refused export gets `503` with `Retry-After`
+* [HTTP](/gen2/ComponentsAndServices/HTTP): Accept local network origins in the `/rpc` cross-origin check added in `2.2.2-beta1`, so the web UI of one device can set up remote webhooks on another again
+* Network: Limit the inbound frames each interface can queue, preventing out-of-memory crashes under heavy traffic such as mDNS floods
+* [Sys](/gen2/ComponentsAndServices/Sys#backup-operations-and-provisioning-state): Commit a pending firmware update before a backup overwrites the other firmware slot
+* [Sys](/gen2/ComponentsAndServices/Sys#sysstartdiscovery): Send `discovery_results` events only to the client that started the scan, local or cloud, instead of every connected client
+* [Sys](/gen2/ComponentsAndServices/Sys#sysstartdiscovery): Send each `discovery_results` event in a frame of its own and pause new results while earlier batches are still being sent, preventing out-of-memory crashes during scans
+* [Zigbee](/gen2/ComponentsAndServices/Zigbee): Fix `Shelly.call` hanging until reboot after a unicast `Zigbee.SendCommand`
+* [Zigbee](/gen2/ComponentsAndServices/Zigbee): Fix unicast `Zigbee.SendCommand` returning `TIMEOUT` when the target answers with a cluster-specific response
+
+### Local web ###
+
+#### Added ####
+
+* [BLU TRV](/gen2/Devices/Gen3/ShellyBluGwG3#blutrv): Add the `force_close` heating option for stiff radiator valves
+
 **Available as `2.2.2-beta1`**
 
 ### Added ###

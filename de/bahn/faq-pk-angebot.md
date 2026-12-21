@@ -4167,11 +4167,13 @@ Nein. Sie können das Deutschland-Ticket nur im Abonnement kaufen.
  Wann werden die monatlichen Beträge meines Deutschland-Tickets abgebucht?
 ----------
 
-Die Abbuchung der monatlichen Beiträge für Ihr Deutschland-Ticket, das Sie direkt **bei der Deutschen Bahn** gekauft haben, erfolgt ab dem **15. des Vormonats** von dem uns bekannten Bankkonto.
+Wenn Sie Ihr Deutschland-Ticket direkt bei der Deutschen Bahn gekauft haben, buchen wir den monatlichen Betrag ab dem **11. des Vormonats** von Ihrem hinterlegten Bankkonto ab. Haben Sie das Ticket mit sofortiger Gültigkeit bestellt, können wir die Beträge für den aktuellen und den folgenden Monat direkt nacheinander oder mit kurzem Abstand abbuchen.
 
-**Bei anderen Abos** kann der Einzugszeitpunkt variieren. Der genaue Termin hängt vom gewählten Tarif ab und wird Ihnen per E-Mail mitgeteilt.
+Bei anderen Abos hängt der Abbuchungstermin vom gewählten Tarif ab. Den genauen Termin teilen wir Ihnen per E-Mail mit.
 
-Bei einer Bestellung mit sofortiger Gültigkeit kann die Abbuchung direkt erfolgen.
+Bei einem Deutschland-Ticket (DTV) mit einer Abonummer, die mit "AB" beginnt, können Sie die Abbuchungen in den Vertragsdetails Ihres DB Kundenkontos einsehen. Die Zahlungstermine stehen auch in der E-Mail mit Ihren Abo-Details, die Sie direkt nach der Buchung erhalten.
+
+Die monatliche Buchungsbestätigung für den jeweiligen Gültigkeitszeitraum enthält die Lastschriftankündigung. Der Verwendungszweck der Abbuchung ändert sich monatlich. Sie finden ihn als "Auftragsnummer" in der Buchungsbestätigung.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-monatskarte-abbuchung)
 
