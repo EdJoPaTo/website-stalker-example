@@ -272,7 +272,7 @@ Abkommen über die Weiterreise im internationalen Eisenbahn-Personenverkehr (AJC
 
 ###  Was ist das AJC-Abkommen?  ###
 
-Das Abkommen über die Weiterreise (Agreement on Journey Continuation - kurz AJC) ist eine Vereinbarung zwischen 16 europäischen Bahnbetreibern, die es Passagieren in internationalen Zügen ermöglicht, ohne zusätzliche Kosten den nächsten verfügbaren Zug zu nehmen, falls sie ihren Anschlusszug verpasst haben.
+Das Abkommen über die Weiterreise (Agreement on Journey Continuation, kurz AJC) ist eine Vereinbarung zwischen teilnehmenden europäischen Eisenbahnverkehrsunternehmen. Es ermöglicht Fahrgästen, die auf einer internationalen Zugreise ihren Anschlusszug verpassen, **bei den am Abkommen beteiligten Eisenbahnverkehrsunternehmen** ohne zusätzliche Kosten den nächsten verfügbaren Zug zu nutzen.
 
 Die **beteiligten Eisenbahnverkehrsunternehmen** sind: BLS und/oder SBB/CFF (Schweiz), CD (Tschechische Republik), CFL (Luxemburg), DB (Deutschland), DSB (Dänemark), Eurostar International Limited (Vereinigtes Königreich, Frankreich, Belgien und die Niederlande), HŽPP (Kroatien), LTG Link (Litauen), MÁV Passenger Transport und/oder GYSEV (Ungarn), NS (Niederlande), ÖBB (Österreich), PKP IC (Polen), Renfe (Spanien), SJ und Snälltåget (Schweden), SNCB/NMBS (Belgien), SNCF (Frankreich), SZ (Slowenien), THI Factory (Frankreich, Belgien, Deutschland und die Niederlande), Trenitalia (Italien), Vy Group (Norwegen und Schweden) und ZSSK (Slowakei).
 

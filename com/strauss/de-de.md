@@ -1,17 +1,18 @@
-Neuheiten
+ab nach
+draussen
+----------
+
 ---
 
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
+ Jetzt kräftig sparen: Starke
+Outdoor-Styles zum starken Preis
 ---
 
-[](https://www.strauss.com/de/de/geschenkideen/)
+[für Herren](https://www.strauss.com/de/de/e-s-trail/)
 
- % Sale
----
+[für Damen](https://www.strauss.com/de/de/e-s-trail-damen/)
 
-[](https://www.strauss.com/de/de/sale/)
+[für Kinder](https://www.strauss.com/de/de/e-s-trail-kinder/)
 
  ab nach
 draussen
@@ -23,20 +24,11 @@ draussen
 Outdoor-Styles zum starken Preis
 ---
 
- Neuheiten
----
+[für Herren](https://www.strauss.com/de/de/e-s-trail/)
 
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+[für Damen](https://www.strauss.com/de/de/e-s-trail-damen/)
 
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
+[für Kinder](https://www.strauss.com/de/de/e-s-trail-kinder/)
 
  ab nach
 draussen
@@ -48,30 +40,11 @@ draussen
 Outdoor-Styles zum starken Preis
 ---
 
- Neuheiten
----
+[für Herren](https://www.strauss.com/de/de/e-s-trail/)
 
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
+[für Damen](https://www.strauss.com/de/de/e-s-trail-damen/)
 
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
- ab nach
-draussen
-----------
-
----
-
- Jetzt kräftig sparen: Starke
-Outdoor-Styles zum starken Preis
----
+[für Kinder](https://www.strauss.com/de/de/e-s-trail-kinder/)
 
  Jacke oder Hose, Herren
 
@@ -111,6 +84,40 @@ Outdoor-Styles zum starken Preis
 
 [](https://www.strauss.com/de/de/kinderhosen/funktionshose-e-s-trail-kinder-3162300-96122-1621.html)
 
+ Last Minute Geschenk
+---
+
+ sofort ausdrucken
+---
+
+ direkt verschenken
+---
+
+ Gutscheine
+verschenken
+----------
+
+---
+
+[Gutscheine kaufen](https://www.strauss.com/de/de/dl/digital_voucher)
+
+ Last Minute Geschenk
+---
+
+ sofort ausdrucken
+---
+
+ direkt verschenken
+---
+
+ Gutscheine
+verschenken
+----------
+
+---
+
+[Gutscheine kaufen](https://www.strauss.com/de/de/dl/digital_voucher)
+
  Neuheiten
 ---
 
@@ -125,40 +132,6 @@ Outdoor-Styles zum starken Preis
 ---
 
 [](https://www.strauss.com/de/de/sale/)
-
- Last Minute Geschenk
----
-
- sofort ausdrucken
----
-
- direkt verschenken
----
-
- Gutscheine
-verschenken
-----------
-
----
-
-[Gutscheine kaufen](https://www.strauss.com/de/de/dl/digital_voucher)
-
- Last Minute Geschenk
----
-
- sofort ausdrucken
----
-
- direkt verschenken
----
-
- Gutscheine
-verschenken
-----------
-
----
-
-[Gutscheine kaufen](https://www.strauss.com/de/de/dl/digital_voucher)
 
  Verlängertes Umtauschrecht
 ---

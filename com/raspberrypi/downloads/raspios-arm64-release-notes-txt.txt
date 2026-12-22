@@ -1,3 +1,5 @@
+2026-12-22:
+  * Routine package updates
 2026-12-18:
   * Routine package updates
 2026-12-16:
@@ -9,16 +11,15 @@
 2026-12-11:
   * Routine package updates
 2026-12-09:
+  * pipanel - Fix for incorrect setting of taskbar colour in some locales
+  * pplug-batt - Updated German translation
+  * pplug-netman - Updated German translation
+  * raindrop - Fix for incorrect decimal handling in some locales
   * agnostics - Fix zombie spawned processes
   * pplug-menu - Prevent zombie editor processes
   * pplug-netman - Prevent zombie rpcc process
   * rp-bookshelf - Better method for preventing zombie processes
   * wfplug-imenu - Prevent zombie editor processes
-2026-12-08:
-  * pipanel - Fix for incorrect setting of taskbar colour in some locales
-  * pplug-batt - Updated German translation
-  * pplug-netman - Updated German translation
-  * raindrop - Fix for incorrect decimal handling in some locales
 2026-12-07:
   * pcmanfm-pi - Improve directory resolution when run with sudo
   * pipanel - Fix for non-transparent taskbar when in dock mode and dark theme set
