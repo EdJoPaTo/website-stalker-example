@@ -57,6 +57,6 @@ The Open Home Foundation owns and governs over 250 open standards, drivers, and 
 
 [### microWakeWord ### An open source library for detecting custom wake words on low power devices Library](https://github.com/OHF-Voice/micro-wake-word)
 
-[### Piper ### Local neural text-to-speech system that sounds great and is optimized for the Raspberry Pi 4. LibraryVoice](https://github.com/rhasspy/piper)
+[### Piper ### Local neural text-to-speech system that sounds great and is optimized for the Raspberry Pi 4. LibraryVoice](https://github.com/OHF-Voice/piper1-gpl)
 
 [### Visit us on GitHub ###](https://github.com/openhomefoundation)

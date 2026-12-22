@@ -18,34 +18,14 @@ Not all Shelly devices receive the same firmware updates. See [Firmware Update P
 Unreleased
 ----------
 
-**Available as `2.2.2-beta2`**
+**Available as `2.3.0-beta1`**
 
-### Fixed ###
+### Added ###
 
-* [BLU Gateway Gen3](/gen2/Devices/Gen3/ShellyBluGwG3): Fix `BluTrv.SetConfig` rewriting the letters "meta" inside config values
-* [BTHome](/gen2/DynamicComponents/BTHome/): Fix requests to BLU devices failing with `504 Timeout (queue)` when the connection succeeds at the last moment
-* [Dimmer Gen3](/gen2/Devices/Gen3/ShellyDimmerG3), [Dimmer Gen4](/gen2/Devices/Gen4/ShellyDimmerG4), [Dimmer Gen4 US](/gen2/Devices/Gen4/ShellyDimmerG4US): Fix brightness jumping to 1% or 100% when dimming stops with `transition_duration` 0
-* dns-sd: Browse only one interface per network, so with Ethernet and Wi-Fi on the same LAN answers are not handled twice
-* dns-sd: Fix devices missing from discovery results for the rest of the scan when results arrived faster than the device could deliver them
-* dns-sd: Keep only short hashes of the devices a scan has found instead of their names, reducing memory use on large networks
-* dns-sd: Parse received messages in place instead of copying every record, validate them strictly
-* EM devices: Fix time drift and invalid system time caused by a faulty RTC read, and the energy lost when it turned the clock back. The RTC is now validated and no longer overrides SNTP
-* [EMData](/gen2/ComponentsAndServices/EMData), [EM1Data](/gen2/ComponentsAndServices/EM1Data): Allow one CSV export at a time per device to prevent out-of-memory reboots; a refused export gets `503` with `Retry-After`
-* [HTTP](/gen2/ComponentsAndServices/HTTP): Accept local network origins in the `/rpc` cross-origin check added in `2.2.2-beta1`, so the web UI of one device can set up remote webhooks on another again
-* Network: Limit the inbound frames each interface can queue, preventing out-of-memory crashes under heavy traffic such as mDNS floods
-* [Sys](/gen2/ComponentsAndServices/Sys#backup-operations-and-provisioning-state): Commit a pending firmware update before a backup overwrites the other firmware slot
-* [Sys](/gen2/ComponentsAndServices/Sys#sysstartdiscovery): Send `discovery_results` events only to the client that started the scan, local or cloud, instead of every connected client
-* [Sys](/gen2/ComponentsAndServices/Sys#sysstartdiscovery): Send each `discovery_results` event in a frame of its own and pause new results while earlier batches are still being sent, preventing out-of-memory crashes during scans
-* [Zigbee](/gen2/ComponentsAndServices/Zigbee): Fix `Shelly.call` hanging until reboot after a unicast `Zigbee.SendCommand`
-* [Zigbee](/gen2/ComponentsAndServices/Zigbee): Fix unicast `Zigbee.SendCommand` returning `TIMEOUT` when the target answers with a cluster-specific response
+* [BLE](/gen2/ComponentsAndServices/BLE#gatt-client): Add GATT client (`BLE.Client.*`) to connect to and pair with other Bluetooth devices, and read and write their data
 
-### Local web ###
-
-#### Added ####
-
-* [BLU TRV](/gen2/Devices/Gen3/ShellyBluGwG3#blutrv): Add the `force_close` heating option for stiff radiator valves
-
-**Available as `2.2.2-beta1`**
+[2.2.2] 2026-12-22
+----------
 
 ### Added ###
 
@@ -87,14 +67,23 @@ Unreleased
 
 * [Add-ons](/gen2/Addons/): Fix crash after changing the add-on type and lost [LoRa](/gen2/Addons/ShellyLoRaAddon) sends on detach
 * BL0973: Fix power factor sign, always report apparent power as a positive value
+* [BLU Gateway Gen3](/gen2/Devices/Gen3/ShellyBluGwG3): Fix `BluTrv.SetConfig` rewriting the letters "meta" inside config values
 * [BLU Gateway Gen3](/gen2/Devices/Gen3/ShellyBluGwG3): Fix memory allocation failures caused by BLE debug logging
 * [BTHome](/gen2/DynamicComponents/BTHome/): Fix devices staying disconnected until reboot after a failed connection
+* [BTHome](/gen2/DynamicComponents/BTHome/): Fix requests to BLU devices failing with `504 Timeout (queue)` when the connection succeeds at the last moment
 * [Cury](/gen2/Devices/PoweredByShelly/ShellyCury): Fix the error message for an invalid `ui.mode` in `Cury.SetConfig`
 * [Cury](/gen2/Devices/PoweredByShelly/ShellyCury): Keep the saved slot state when a vial is lost or detected in away mode
+* [Dimmer Gen3](/gen2/Devices/Gen3/ShellyDimmerG3), [Dimmer Gen4](/gen2/Devices/Gen4/ShellyDimmerG4), [Dimmer Gen4 US](/gen2/Devices/Gen4/ShellyDimmerG4US): Fix brightness jumping to 1% or 100% when dimming stops with `transition_duration` 0
+* dns-sd: Browse only one interface per network, so with Ethernet and Wi-Fi on the same LAN answers are not handled twice
+* dns-sd: Fix devices missing from discovery results for the rest of the scan when results arrived faster than the device could deliver them
 * dns-sd: Fix false name conflicts after an IPv6 prefix change
 * dns-sd: Fix large (fragmented) messages being dropped
+* dns-sd: Keep only short hashes of the devices a scan has found instead of their names, reducing memory use on large networks
+* dns-sd: Parse received messages in place instead of copying every record, validate them strictly
 * [Dynamic Components](/gen2/DynamicComponents/): Report an error when storage is full instead of losing the change
+* EM devices: Fix time drift and invalid system time caused by a faulty RTC read, and the energy lost when it turned the clock back. The RTC is now validated and no longer overrides SNTP
 * [EM1Data](/gen2/ComponentsAndServices/EM1Data): Fix reactive energy staying at 0 in the `monophase` profile on [Pro3EM](/gen2/Devices/Gen2/ShellyPro3EM), [3EM Gen3](/gen2/Devices/Gen3/Shelly3EMG3)
+* [EMData](/gen2/ComponentsAndServices/EMData), [EM1Data](/gen2/ComponentsAndServices/EM1Data): Allow one CSV export at a time per device to prevent out-of-memory reboots; a refused export gets `503` with `Retry-After`
 * [EMData](/gen2/ComponentsAndServices/EMData), [EM1Data](/gen2/ComponentsAndServices/EM1Data): Fix truncated CSV exports, recover from storage errors without a reboot
 * [EMData](/gen2/ComponentsAndServices/EMData), [EM1Data](/gen2/ComponentsAndServices/EM1Data): Reading a corrupted data file no longer deletes it, fix possible heap corruption when closing a file fails
 * [Flood](/gen2/Devices/Gen4/ShellyFlood), [Flood S](/gen2/Devices/Gen4/ShellyFloodS): Reduce false water alarms
@@ -108,6 +97,7 @@ Unreleased
 * [MQTT](/gen2/ComponentsAndServices/Mqtt): Detect a stuck connection setup or an unresponsive broker and reconnect, raise the connection timeout to 20s
 * [MQTT](/gen2/ComponentsAndServices/Mqtt): Don't disconnect on late acks after a broker stall
 * [MQTT](/gen2/ComponentsAndServices/Mqtt): Fix the in-flight publish limit
+* Network: Limit the inbound frames each interface can queue, preventing out-of-memory crashes under heavy traffic such as mDNS floods
 * Notifications: Fix freeze when a script listener writes to the component it listens to
 * Notifications: Report the `cfg_rev` of the change in component and config change events, not a later one
 * Notifications: Stop dropping notifications sent in bursts
@@ -120,14 +110,25 @@ Unreleased
 * [Scripting](/gen2/ComponentsAndServices/Script): Fix crashes in `Service.PutFile` with null data and in `JsTest.pass()`/`fail()`
 * [Scripting](/gen2/ComponentsAndServices/Script): Fix crashes with many queued `Shelly.call` requests, self-clearing timers and low memory
 * [Scripting](/gen2/ComponentsAndServices/Script): Limit `Service.GetFile` and `Script.GetCode` response chunk size to avoid out-of-memory crashes
+* [Sys](/gen2/ComponentsAndServices/Sys#backup-operations-and-provisioning-state): Commit a pending firmware update before a backup overwrites the other firmware slot
 * [Sys](/gen2/ComponentsAndServices/Sys): Keep the stored default config when a new one does not fit, report the maximum size in `Sys.GetStatus`
+* [Sys](/gen2/ComponentsAndServices/Sys#sysstartdiscovery): Send `discovery_results` events only to the client that started the scan, local or cloud, instead of every connected client
+* [Sys](/gen2/ComponentsAndServices/Sys#sysstartdiscovery): Send each `discovery_results` event in a frame of its own and pause new results while earlier batches are still being sent, preventing out-of-memory crashes during scans
 * [Virtual Components](/gen2/DynamicComponents/Virtual/): Fix crash for components without a component owner
 * [Zigbee](/gen2/ComponentsAndServices/Zigbee): Fix Gen4 routers ignoring commands after a few hours
+* [Zigbee](/gen2/ComponentsAndServices/Zigbee): Fix `Shelly.call` hanging until reboot after a unicast `Zigbee.SendCommand`
+* [Zigbee](/gen2/ComponentsAndServices/Zigbee): Fix unicast `Zigbee.SendCommand` returning `TIMEOUT` when the target answers with a cluster-specific response
 
 ### Removed ###
 
 * [Sys](/gen2/ComponentsAndServices/Sys): Remove backup and default config from sleeping battery devices
 * [Sys](/gen2/ComponentsAndServices/Sys): Remove custom default config from devices without a firmware-controlled reset button
+
+### Local web ###
+
+#### Added ####
+
+* [BLU TRV](/gen2/Devices/Gen3/ShellyBluGwG3#blutrv): Add the `force_close` heating option for stiff radiator valves
 
 Modbus: Disable the TCP server by default
 

@@ -14484,19 +14484,6 @@ Für kleinere und mittelständische Unternehmen bieten wir auch ein Großkunden-
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vrr-jobticket-grosskunden)
 
- Tarifreform VRR: Was passiert mit dem Guthaben von digitalen Mehrfahrtenkarten?
-----------
-
-Bitte beachten Sie: Ab dem **1. März 2025** ist ein Neukauf einer digitalen VRR-Mehrfahrtenkarte (4erTickets und 10erTickets) aufgrund der Tarifreform nicht mehr nöglich. Mehrfahrtenkarten-Guthaben, das vor dem Stichtag erworben wurde, kann noch bis zum **31. Dezeber 2025** im DB Navigator eingelöst werden.
-
-**Information zum Mehrfachguthaben:** Sofern beispielsweise Guthaben der ehemaligen Preisstufe A1 und A3 noch vorhanden sind, dann sind diese in der neuen Preisstufe A hinterlegt. Es wird immer nur "ein" gültiges Guthaben angezeigt und wenn dieses eingelöst ist, dann kann erst das Guthaben der zweiten Karte eingelöst werden. Die Guthaben der beiden ehemaligen Preisstufen werden nacheinander eingelöst.
-
-[Weitere Informationen zu Tickets im VRR](https://www.bahn.de/angebot/verbuende/vrr)
-
-[Strecke auswählen](https://www.bahn.de/buchung/intern/start#?sts=false&vm=03,04,05,06,07,08,09)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vrr-tickets-tarifreform)
-
  Welche Tickets des VRR sind online und in der App DB Navigator erhältlich?
 ----------
 

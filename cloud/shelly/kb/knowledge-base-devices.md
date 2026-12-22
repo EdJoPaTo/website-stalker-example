@@ -99,6 +99,8 @@ Learn everything you need about Shelly devices – features, applications and sp
 * [Shelly Nolu Mosaic Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-mosaic-gen4)
 * [Shelly Nolu Trigon Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-trigon-gen4)
 * [Shelly Nolu Bars Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-bars-gen4)
+* [Shelly Nolu Neonix Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-neonix-gen4)
+* [Shelly Nolu Ropix Gen4](https://kb.shelly.cloud/knowledge-base/shelly-nolu-ropix-gen4)
 * [Shelly IR Controller Gen4](https://kb.shelly.cloud/knowledge-base/shelly-ir-controller-gen4)
 * [Shelly Mini Gen4 devices](https://kb.shelly.cloud/knowledge-base/shelly-mini-gen4-devices)
 
