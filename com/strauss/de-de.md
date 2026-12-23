@@ -1,4 +1,72 @@
-ab nach
+Frohe Weihnachten
+----------
+
+---
+
+ Jetzt winterfest ausstatten und den kommenden kalten Tagen trotzen:
+---
+
+[Winterhosen](https://www.strauss.com/de/de/themen-winterhosen/)
+
+[Winterjacken](https://www.strauss.com/de/de/winter-arbeitsjacken/)
+
+[Winterschuhe](https://www.strauss.com/de/de/winterschuhe/)
+
+ Frohe Weihnachten
+----------
+
+---
+
+ Jetzt winterfest ausstatten und den kommenden kalten Tagen trotzen:
+---
+
+[Winterhosen](https://www.strauss.com/de/de/themen-winterhosen/)
+
+[Winterjacken](https://www.strauss.com/de/de/winter-arbeitsjacken/)
+
+[Winterschuhe](https://www.strauss.com/de/de/winterschuhe/)
+
+ Last Minute Geschenk
+---
+
+ Gutschein kaufen und noch am gleichen Tag verschenken!
+---
+
+1
+
+ Motiv wählen
+
+2
+
+ Gutschein ausdrucken
+
+3
+
+ Verschenken
+
+[Gutscheine kaufen](https://gutschein.strauss.de/F6161)
+
+ Last Minute Geschenk
+---
+
+ Gutschein kaufen und noch am gleichen Tag verschenken!
+---
+
+1
+
+ Motiv wählen
+
+2
+
+ Gutschein ausdrucken
+
+3
+
+ Verschenken
+
+[Gutscheine kaufen](https://gutschein.strauss.de/F6161)
+
+ ab nach
 draussen
 ----------
 
@@ -84,428 +152,6 @@ Outdoor-Styles zum starken Preis
 
 [](https://www.strauss.com/de/de/kinderhosen/funktionshose-e-s-trail-kinder-3162300-96122-1621.html)
 
- Last Minute Geschenk
----
-
- sofort ausdrucken
----
-
- direkt verschenken
----
-
- Gutscheine
-verschenken
-----------
-
----
-
-[Gutscheine kaufen](https://www.strauss.com/de/de/dl/digital_voucher)
-
- Last Minute Geschenk
----
-
- sofort ausdrucken
----
-
- direkt verschenken
----
-
- Gutscheine
-verschenken
-----------
-
----
-
-[Gutscheine kaufen](https://www.strauss.com/de/de/dl/digital_voucher)
-
- Neuheiten
----
-
-[](https://www.strauss.com/de/de/geschenkideen-neuheiten/?sort=newest)
-
- Geschenkideen
----
-
-[](https://www.strauss.com/de/de/geschenkideen/)
-
- % Sale
----
-
-[](https://www.strauss.com/de/de/sale/)
-
- Verlängertes Umtauschrecht
----
-
- innerhalb der EU bis zum 31.01.2027
-
-Alles für den Job:
-Profi-Arbeitskleidung vom Experten
-
-==========
-
----
-
-[Trustpilot](https://de.trustpilot.com/review/strauss.com/de)
-
- Highlight-Set
----
-
- 4 Artikel im Set
-
- Softshelljacke e.s.motion 2020
-
- 15 Farben
-
- Winter Softshelljacke e.s.motion 2020
-
- 15 Farben
-
- Winter Softshellweste e.s.motion 2020
-
- 7 Farben
-
- Softshell Weste e.s.motion 2020
-
- 12 Farben
-
- Funktions-Troyer thermo stretch e.s.motion 2020
-
- 13 Farben
-
- FIBERTWIN® clima-pro Jacke e.s.motion 2020
-
- 10 Farben
-
- \+ Gratis
-
- \+ Gratis
-
- \+ Gratis
-
- \+ Gratis
-
- \+ Gratis
-
- \+ Gratis
-
- SET: Softsh.-Ja/We+Midlayer e.s.motion 2020
-**\+ zwei Geschenke gratis**
-
-[jetzt konfigurieren](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0064?variantId=8c2eda35-4264-4e10-9870-3c5fc9005cdd&itemorigin=startseiteXMAS26)
-
-[](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0064?variantId=8c2eda35-4264-4e10-9870-3c5fc9005cdd&itemorigin=startseiteXMAS26)
-
- Weihnachtssets
-----------
-
----
-
- flexibel kombinierbar
----
-
- für Damen, Herren & Kinder
----
-
- Weihnachtssets
-----------
-
----
-
- für Damen, Herren & Kinder
----
-
- Geschenke
-zu jedem Set
----
-
-[alle Sets entdecken](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
-
-[alle Sets entdecken](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
-
-[](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
-
-[](https://www.strauss.com/de/de/damenblusen-hemden/e-s-fleecehemd-damen-3110920-87370-702.html)
-
-[](https://www.strauss.com/de/de/arbeitshemden/e-s-fleecehemd-3110910-87360-702.html)
-
- Geschenke für
-
-###  Familie
-& Freunde  ###
-
----
-
-[jetzt entdecken](https://www.strauss.com/de/de/geschenkideen-fuer-freunde-familie/)
-
-[jetzt entdecken](https://www.strauss.com/de/de/geschenkideen-fuer-freunde-familie/)
-
- Geschenke für
-
-###  Kids  ###
-
----
-
-[jetzt entdecken](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/)
-
-[jetzt entdecken](https://www.strauss.com/de/de/geschenkideen-fuer-die-kleinen/)
-
- Passende
-
-###  Accessoires  ###
-
----
-
-[jetzt entdecken](https://www.strauss.com/de/de/geschenkideen-accessoires/)
-
-[jetzt entdecken](https://www.strauss.com/de/de/geschenkideen-accessoires/)
-
-[](https://www.strauss.com/de/de/bekleidungszubehoer/straussdecke-7073160-1517209-1990.html)
-
- Geschenke
-
-###  unter 25 €<sup>*</sup>  ###
-
----
-
-[jetzt entdecken](https://www.strauss.com/de/de/kleine-geschenke/)
-
-[jetzt entdecken](https://www.strauss.com/de/de/kleine-geschenke/)
-
-[](https://www.strauss.com/de/de/kleine-geschenke/)
-
- Geschenke
-
-###  von 25 bis 50 €<sup>*</sup>  ###
-
----
-
-[jetzt entdecken](https://www.strauss.com/de/de/grosse-geschenke/)
-
-[jetzt entdecken](https://www.strauss.com/de/de/grosse-geschenke/)
-
-[](https://www.strauss.com/de/de/grosse-geschenke/)
-
- Geschenke
-
-###  über 50 €<sup>*</sup>  ###
-
----
-
-[jetzt entdecken](https://www.strauss.com/de/de/groessere-geschenke/)
-
-[jetzt entdecken](https://www.strauss.com/de/de/groessere-geschenke/)
-
-[](https://www.strauss.com/de/de/groessere-geschenke/)
-
- \*Die Preisangabe bezieht sich auf den Nettopreis
-
- Winter Bundhose
----
-
- wärmendes Fleece-Futter
----
-
- robust & bequem
----
-
- Winter Bundhose
----
-
- Kälteblocker!
-----------
-
----
-
-[alle Winterhosen entdecken](https://www.strauss.com/de/de/themen-winterhosen/)
-
- ab 51,05 €
----
-
- (m. MwSt.)
-
- ab 51,05 €
----
-
- (m. MwSt.)
-
- \+2
-
- Winter Bundhose e.s.line core
-
-[](https://www.strauss.com/de/de/bundhosen/winter-bundhose-e-s-line-core-3165130-64345-1957.html)
-
- \+2
-
- Winter Bundhose e.s.line core
-
-[](https://www.strauss.com/de/de/bundhosen/winter-bundhose-e-s-line-core-3165130-64345-1957.html)
-
-[Strauss x LFC](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
-
-[Strauss x MLB](https://www.strauss.com/de/de/mlb-x-strauss/)
-
-[Strauss x Mario Kart](https://www.strauss.com/de/de/mario-kart-x-strauss-kinder/)
-
-[Strauss x FCB](https://www.strauss.com/de/de/fcb/)
-
-[Strauss x LFC](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
-
-[Strauss x MLB](https://www.strauss.com/de/de/mlb-x-strauss/)
-
-[Strauss x Mario Kart](https://www.strauss.com/de/de/mario-kart-x-strauss-kinder/)
-
-[Strauss x FCB](https://www.strauss.com/de/de/fcb/)
-
-[Strauss x LFC](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
-
-[Strauss x MLB](https://www.strauss.com/de/de/mlb-x-strauss/)
-
-[Strauss x Mario Kart](https://www.strauss.com/de/de/mario-kart-x-strauss-kinder/)
-
-[Strauss x FCB](https://www.strauss.com/de/de/fcb/)
-
-[Strauss x LFC](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
-
-[Strauss x MLB](https://www.strauss.com/de/de/mlb-x-strauss/)
-
-[Strauss x Mario Kart](https://www.strauss.com/de/de/mario-kart-x-strauss-kinder/)
-
-[Strauss x FCB](https://www.strauss.com/de/de/fcb/)
-
-[Strauss x LFC](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
-
-[Strauss x MLB](https://www.strauss.com/de/de/mlb-x-strauss/)
-
-[Strauss x Mario Kart](https://www.strauss.com/de/de/mario-kart-x-strauss-kinder/)
-
-[Strauss x FCB](https://www.strauss.com/de/de/fcb/)
-
-[Strauss x LFC](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
-
-[Strauss x MLB](https://www.strauss.com/de/de/mlb-x-strauss/)
-
-[Strauss x Mario Kart](https://www.strauss.com/de/de/mario-kart-x-strauss-kinder/)
-
-[Strauss x FCB](https://www.strauss.com/de/de/fcb/)
-
-[Strauss x LFC](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
-
-[Strauss x MLB](https://www.strauss.com/de/de/mlb-x-strauss/)
-
-[Strauss x Mario Kart](https://www.strauss.com/de/de/mario-kart-x-strauss-kinder/)
-
-[Strauss x FCB](https://www.strauss.com/de/de/fcb/)
-
-[Strauss x LFC](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
-
-[Strauss x MLB](https://www.strauss.com/de/de/mlb-x-strauss/)
-
-[Strauss x Mario Kart](https://www.strauss.com/de/de/mario-kart-x-strauss-kinder/)
-
-[Strauss x FCB](https://www.strauss.com/de/de/fcb/)
-
- Kooperationen
-----------
-
----
-
- Geschenke für Groß & Klein
----
-
- Kooperationen
-----------
-
----
-
- Geschenke für Groß & Klein
----
-
- Strauss
-Fanwear
----
-
-[alles entdecken](https://www.strauss.com/de/de/kollaborationen/)
-
- Hallo München!
-
-###  Messe  ###
-
----
-
- 11.01. - 15.01.2027 | München
----
-
- Halle C6, Stand 221
-
-[mehr Informationen](https://bau-muenchen.com/de/messe/)
-
-[Arbeitskleidung](https://www.strauss.com/de/de/arbeitskleidung/)
-
- Von Workwear
-bis Werkzeug – Über
-40.000 Produkte
-----------
-
----
-
-[Arbeitsschuhe](https://www.strauss.com/de/de/arbeitsschuhe/)
-
-[Arbeitsschutz](https://www.strauss.com/de/de/arbeitsschutz/)
-
-[Werkzeuge](https://www.strauss.com/de/de/werkzeuge/)
-
-[Betriebsbedarf](https://www.strauss.com/de/de/betriebsbedarf/)
-
- Newsletter
-----------
-
----
-
- abonnieren & sparen
----
-
-[](https://www.strauss.com/de/de/Service/Newsletter)
-
- Sonder- & Rabattaktionen
----
-
- Produkte zum Tiefpreis
----
-
- exklusive Gutscheine
----
-
-[jetzt anmelden](https://www.strauss.com/de/de/Service/Newsletter)
-
-[](https://www.strauss.com/de/de/Service/Newsletter)
-
- Exklusive Newsletter-Vorteile sichern
----
-
-[](https://www.strauss.com/de/de/Service/Newsletter)
-
- Verlängertes Umtauschrecht
-
-[mehr Infos](https://www.strauss.com/de/de/Service/Umtausch)
-
- KOSTENLOSE RÜCKSENDUNGEN
-
-[mehr Infos](https://www.strauss.com/de/de/Service/Umtausch)
-
- KAUF AUF RECHNUNG
-
-[mehr Infos](https://www.strauss.com/de/de/Service/Bezahlen)
-
- GRATIS VERSAND
----
-
- innerhalb der EU bis zum 22.12.2026
-
- GRATIS VERSAND
----
-
- innerhalb der EU bis zum 22.12.2026
-
 [Strauss America, English](https://us.strauss.com/)
 
 [Strauss Allemagne, Français](https://www.strauss.com/de/fr)
@@ -565,6 +211,8 @@ bis Werkzeug – Über
 [Strauss Srbija, Srpski](https://rs.strauss.com/)
 
 []()
+
+zzgl. Versandkosten
 
 [Service 0 60 50 / 97 10 12](tel:+496050971012)
 
@@ -643,7 +291,9 @@ Sprachauswahl
 
 de en fr
 
- Alle Preise zzgl. gesetzlicher MwSt.
+Alle Preise zzgl. Versandkosten bei Bestellungen unter 178,50 € Warenwert.
+
+ Alle Preise zzgl. gesetzlicher MwSt. zzgl. Versandkosten bei Bestellungen unter 150,00 € Warenwert.
 
 * [Datenschutz](https://www.strauss.com/de/de/Rechtliches/Datenschutz)
 * [AGB](https://www.strauss.com/de/de/Rechtliches/AGB)
