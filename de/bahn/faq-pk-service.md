@@ -976,7 +976,7 @@ Ab Ende August bieten wir einen Begleitservice für allein reisende Kinder an. I
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/begleitservice-kinder)
 
- Wenn ich mein DB Abo übertragen möchte, erhalte ich die Meldung , dass kein Gerätewechsel möglich ist. Was ist der Grund?
+ Wenn ich mein DB Abo übertragen möchte, erhalte ich die Meldung, dass kein Gerätewechsel möglich ist. Was ist der Grund?
 ----------
 
 Die Anzahl der Gerätewechsel ist aus Sicherheitsgründen pro Ticket und Kalendermonat begrenzt. Haben Sie das Handy-Ticket in diesem Monat bereits mehrfach übertragen, ist vorübergehend kein weiterer Wechsel möglich. Versuchen Sie es nach Beginn des nächsten Kalendermonats erneut.
@@ -6218,6 +6218,15 @@ Sie können das Sparpreis Europa Gruppe-Ticket bis zu 6 Monate im Voraus buc
 
 [Günstigsten Preis finden](https://next.bahn.de/buchung/start)
 
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorverkauf-sparpreis-europa-gruppe-2-monate)
+
+ Wie lange im Voraus kann ich den Sparpreis Europa Gruppe kaufen?
+----------
+
+Sie können das Sparpreis Europa Gruppe-Ticket bis zu 6 Monate im Voraus buchen.
+
+[Günstigsten Preis finden](https://next.bahn.de/buchung/start)
+
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorverkauf-sparpreis-europa-gruppe-6-monate)
 
  Wie lange im Voraus kann ich den (Super) Sparpreis Europa Ukraine kaufen?
@@ -8556,7 +8565,7 @@ Sie sind eingeloggt.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-melde-ich-mich-mit-passkey-an)
 
- Wie nutze ich den DB Navigator zur Anzeige meines DB Abos?
+ Wie nutze ich den DB Navigator zur Anzeige meines Abos?
 ----------
 
 Falls Sie das Abo im DB Navigator für sich selbst gekauft haben, wird es direkt nach der Bestellung unter "Reisen" als neues Handy-Ticket hinzugefügt.
@@ -8564,11 +8573,11 @@ Falls Sie das Abo im DB Navigator für sich selbst gekauft haben, wird es direkt
 Andernfalls können Sie es folgendermaßen hinzufügen:​
 
 * Öffnen Sie im DB Navigator den Bereich "Reisen", tippen Sie auf das Plus-Symbol (+) und geben Sie die in der Aktivierungsmail angegebene Abonummer sowie den Nachnamen der reisenden Person ein.
-* Erscheint die Meldung "Es konnte keine Übereinstimmung gefunden werden.", prüfen Sie bitte, ob Ihre Angaben exakt mit denen in der E-Mail übereinstimmen.
+* Es konnte keine Übereinstimmung gefunden werden? Prüfen Sie bitte, ob Ihre Angaben exakt mit denen in der E-Mail übereinstimmen.
 
-Für Abos deren Nummer **nicht** mit "AB" beginnt, gilt:
+Für Abos, deren Nummer **nicht** mit "AB" beginnt, gilt:
 
-Sie finden die Abonummer oder die E-Mail nicht? Gehen Sie im DB Navigator auf "Profil" \> "Abo verwalten", wählen Sie das entsprechende Abo aus und nutzen Sie "Ticket im DB Navigator", um es aufzurufen.
+Sie finden die Abonummer oder die E-Mail nicht? Tippen Sie im DB Navigator in Ihrem "Profil" auf "Abo verwalten". Wählen Sie dann das entsprechende Abo aus und nutzen Sie "Ticket im DB Navigator", um es aufzurufen.
 
 * [Ich kann das Abo nicht als Handy-Ticket hinzufügen. Was kann ich tun?](https://www.bahn.de/faq/handyticket-zufuegen)
 * [Wo finde ich meine Abonummer?](https://www.bahn.de/faq/wo-finde-ich-meine-abonummer)
