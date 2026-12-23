@@ -10,6 +10,8 @@ Zug verspätet – Zug ausgefallen – Anschlusszug verpasst. Worauf Sie jetzt A
 Video: Wie erhalte ich Entschädigungen? Alle relevanten Inhalte des Videos sind im darunter stehenden Text enthalten.
 ----------
 
+Welche Fahrgastrechte gelten bei Verspätung oder Zugausfall? Erfahren Sie alles zu Entschädigung, Erstattung, Weiterreise und zusätzlichen Kosten.
+
  Um dieses Video anzusehen, aktivieren Sie bitte JavaScript und erwägen Sie ein Upgrade auf einen Webbrowser, der [HTML5-Video unterstützt.](https://videojs.com/html5-video-support/)
 
 Ihre Fahrgastrechte auf einen Blick

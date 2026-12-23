@@ -7,7 +7,7 @@ Framework Desktop
 
 [Pre-built Ready to use with OS pre-installed.](https://frame.work/de/en/products/desktop-amd-aimax400/configuration/new)
 
-[Pre-order AI Max PRO 400 Series Starting at €7,659.00 (All batches sold out)](https://frame.work/de/en/products/desktop-diy-amd-aimax400/configuration/new)
+[Pre-order AI Max PRO 400 Series Starting at €7,659.00](https://frame.work/de/en/products/desktop-diy-amd-aimax400/configuration/new)
 
 [AI Max 300 Series Starting at €1,429.00](https://frame.work/de/en/products/desktop-diy-amd-aimax300/configuration/new)
 

@@ -52,14 +52,14 @@ Unsere Standard BahnCards sind für alle Kundinnen und Kunden ohne besondere Ein
 Konditionentabelle Standard BahnCards
 ----------
 
-|     BahnCard     |                            Preis (2. Klasse)                            |                            Preis (1. Klasse)                            |             Rabattbedingungen             | Laufzeit |             Kündigungsfrist             |
-|------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------|----------|-----------------------------------------|
-|   BahnCard 25    |   [62,90 €](https://www.bahn.de/angebot/bahncard/bahncard25-2-klasse)   |    [125 €](https://www.bahn.de/angebot/bahncard/bahncard25-1-klasse)    | 25 % auf Flex-, Spar- und Super Sparpreis |12 Monate |           4 Wochen vor Ablauf           |
-|   BahnCard 50    |    [244 €](https://www.bahn.de/angebot/bahncard/bahncard50-2-klasse)    |    [492 €](https://www.bahn.de/angebot/bahncard/bahncard50-1-klasse)    |  50 % auf Flexpreis, 25 % auf Sparpreis   |12 Monate |           4 Wochen vor Ablauf           |
-|   BahnCard 100   |  [4.899 €](https://www.bahn.de/angebot/bahncard/bahncard100-2-klasse)   |  [7.999 €](https://www.bahn.de/angebot/bahncard/bahncard100-1-klasse)   |Unbegrenztes Fahren im Nah- und Fernverkehr|12 Monate |Keine Kündigung nötig (endet automatisch)|
-|Probe BahnCard 25 |[19,90 €](https://www.bahn.de/angebot/bahncard/probebahncard25-2-klasse) |[39,90 €](https://www.bahn.de/angebot/bahncard/probebahncard25-1-klasse) | 25 % auf Flex-, Spar- und Super Sparpreis |3 Monate\*|           4 Wochen vor Ablauf           |
-|Probe BahnCard 50 |[76,90 €](https://www.bahn.de/angebot/bahncard/probebahncard50-2-klasse) | [152 €](https://www.bahn.de/angebot/bahncard/probebahncard50-1-klasse)  |  50 % auf Flexpreis, 25 % auf Sparpreis   |3 Monate\*|           4 Wochen vor Ablauf           |
-|Probe BahnCard 100|[1.459 €](https://www.bahn.de/angebot/bahncard/probebahncard100-2-klasse)|[2.599 €](https://www.bahn.de/angebot/bahncard/probebahncard100-1-klasse)|Unbegrenztes Fahren im Nah- und Fernverkehr| 3 Monate |Keine Kündigung nötig (endet automatisch)|
+|     BahnCard     |                             Preis (2. Klasse)                              |                             Preis (1. Klasse)                              |             Rabattbedingungen             | Laufzeit |             Kündigungsfrist             |
+|------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------|-------------------------------------------|----------|-----------------------------------------|
+|   BahnCard 25    |   [62,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/bahncard25)    |    [125 €](https://www.bahn.de/angebot/bahncard/bahncard25/bahncard25)     | 25 % auf Flex-, Spar- und Super Sparpreis |12 Monate |           4 Wochen vor Ablauf           |
+|   BahnCard 50    |    [244 €](https://www.bahn.de/angebot/bahncard/bahncard50/bahncard50)     |    [492 €](https://www.bahn.de/angebot/bahncard/bahncard50/bahncard50)     |  50 % auf Flexpreis, 25 % auf Sparpreis   |12 Monate |           4 Wochen vor Ablauf           |
+|   BahnCard 100   |  [4.899 €](https://www.bahn.de/angebot/bahncard/bahncard100/bahncard100)   |  [7.999 €](https://www.bahn.de/angebot/bahncard/bahncard100/bahncard100)   |Unbegrenztes Fahren im Nah- und Fernverkehr|12 Monate |Keine Kündigung nötig (endet automatisch)|
+|Probe BahnCard 25 | [19,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/probebahncard25) | [39,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/probebahncard25) | 25 % auf Flex-, Spar- und Super Sparpreis |3 Monate\*|           4 Wochen vor Ablauf           |
+|Probe BahnCard 50 | [76,90 €](https://www.bahn.de/angebot/bahncard/bahncard50/probebahncard50) |  [152 €](https://www.bahn.de/angebot/bahncard/bahncard50/probebahncard50)  |  50 % auf Flexpreis, 25 % auf Sparpreis   |3 Monate\*|           4 Wochen vor Ablauf           |
+|Probe BahnCard 100|[1.459 €](https://www.bahn.de/angebot/bahncard/bahncard100/probebahncard100)|[2.599 €](https://www.bahn.de/angebot/bahncard/bahncard100/probebahncard100)|Unbegrenztes Fahren im Nah- und Fernverkehr| 3 Monate |Keine Kündigung nötig (endet automatisch)|
 
 Übersicht der BahnCard-Modelle
 ----------
@@ -71,12 +71,12 @@ Unsere BahnCards für junge Reisende sind besonders günstig. Die My BahnCard ri
 Konditionentabelle Jugend- und Studenten BahnCards
 ----------
 
-|     BahnCard     |                                     Preis (2. Klasse)                                      |                                     Preis (1. Klasse)                                      |             Rabattbedingungen             |Laufzeit |             Kündigungsfrist             |
-|------------------|--------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|-------------------------------------------|---------|-----------------------------------------|
-|  My BahnCard 25  |[39,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard-2-klasse) (unter 27 J.)|[81,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard-1-klasse) (unter 27 J.)| 25 % auf Flex-, Spar- und Super Sparpreis |12 Monate|           4 Wochen vor Ablauf           |
-|  My BahnCard 50  |[79,90 €](https://www.bahn.de/angebot/bahncard/bahncard50/mybahncard-2-klasse) (unter 27 J.)| [241 €](https://www.bahn.de/angebot/bahncard/bahncard50/mybahncard-1-klasse) (unter 27 J.) |  50 % auf Flexpreis, 25 % auf Sparpreis   |12 Monate|           4 Wochen vor Ablauf           |
-| My BahnCard 100  |    [3.199 €](https://www.bahn.de/angebot/bahncard/mybahncard100-2-klasse) (unter 27 J.)    |    [5.999 €](https://www.bahn.de/angebot/bahncard/mybahncard100-1-klasse) (unter 27 J.)    |Unbegrenztes Fahren im Nah- und Fernverkehr|12 Monate|Keine Kündigung nötig (endet automatisch)|
-|Jugend BahnCard 25|     [7,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/jugendbahncard) (6-18 J.)     |                                gilt auch für die 1. Klasse                                 | 25 % auf Flex-, Spar- und Super Sparpreis |12 Monate|Keine Kündigung nötig (endet automatisch)|
+|     BahnCard     |                                   Preis (2. Klasse)                                   |                                                                   Preis (1. Klasse)                                                                    |             Rabattbedingungen             |Laufzeit |             Kündigungsfrist             |
+|------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|---------|-----------------------------------------|
+|  My BahnCard 25  | [39,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard25) (unter 27 J.) |                                 [81,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard25) (unter 27 J.)                                  | 25 % auf Flex-, Spar- und Super Sparpreis |12 Monate|           4 Wochen vor Ablauf           |
+|  My BahnCard 50  | [79,90 €](https://www.bahn.de/angebot/bahncard/bahncard50/mybahncard50) (unter 27 J.) |  [241 €](https://www.bahn.de/angebot/bahncard/bahncard50/mybahncard50)[](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard50)(unter 27 J.)   |  50 % auf Flexpreis, 25 % auf Sparpreis   |12 Monate|           4 Wochen vor Ablauf           |
+| My BahnCard 100  |[3.199 €](https://www.bahn.de/angebot/bahncard/bahncard100/mybahncard100) (unter 27 J.)|[5.999 €](https://www.bahn.de/angebot/bahncard/bahncard100/mybahncard100)[](https://www.bahn.de/angebot/bahncard/bahncard25/mybahncard100)(unter 27 J.)|Unbegrenztes Fahren im Nah- und Fernverkehr|12 Monate|Keine Kündigung nötig (endet automatisch)|
+|Jugend BahnCard 25| [7,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/jugendbahncard25) (6-18 J.)  |                                                              gilt auch für die 1. Klasse                                                               | 25 % auf Flex-, Spar- und Super Sparpreis |12 Monate|Keine Kündigung nötig (endet automatisch)|
 
 Übersicht der BahnCard-Modelle
 ----------
@@ -88,10 +88,10 @@ Auch für die Best Ager ab 65 Jahren hat die Deutsche Bahn spezielle BahnCard An
 Konditionentabelle Senioren BahnCards (ab 65 Jahren)
 ----------
 
-|      BahnCard      |                         Preis (2. Klasse)                         |Preis (1. Klasse)|            Rabattbedingungen            |Laufzeit |  Kündigungsfrist  |
-|--------------------|-------------------------------------------------------------------|-----------------|-----------------------------------------|---------|-------------------|
-|Senioren BahnCard 25|[40,90 €](https://www.bahn.de/angebot/bahncard/bahncard25-2-klasse)|     81,90 €     |25 % auf Flex-, Spar- und Super Sparpreis|12 Monate|4 Wochen vor Ablauf|
-|Senioren BahnCard 50|                               122 €                               |      241 €      | 50 % auf Flexpreis, 25 % auf Sparpreis  |12 Monate|4 Wochen vor Ablauf|
+|      BahnCard      |                              Preis (2. Klasse)                              |                              Preis (1. Klasse)                              |            Rabattbedingungen            |Laufzeit |  Kündigungsfrist  |
+|--------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------|-----------------------------------------|---------|-------------------|
+|Senioren BahnCard 25|[40,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/seniorenbahncard25)|[81,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/seniorenbahncard25)|25 % auf Flex-, Spar- und Super Sparpreis|12 Monate|4 Wochen vor Ablauf|
+|Senioren BahnCard 50| [122 €](https://www.bahn.de/angebot/bahncard/bahncard50/seniorenbahncard50) | [241 €](https://www.bahn.de/angebot/bahncard/bahncard50/seniorenbahncard50) | 50 % auf Flexpreis, 25 % auf Sparpreis  |12 Monate|4 Wochen vor Ablauf|
 
 Übersicht der BahnCard-Modelle
 ----------
@@ -105,12 +105,12 @@ Unsere ermäßigten BahnCards richten sich an Personen mit voller Erwerbsminder
 Konditionentabelle ermäßigte BahnCards
 ----------
 
-|         BahnCard          |                                 Preis (2. Klasse)                                 |                                 Preis (1. Klasse)                                 |            Rabattbedingungen            | Laufzeit |  Kündigungsfrist  |
-|---------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------|----------|-------------------|
-|   Ermäßigte BahnCard 25   |  [40,90 €](https://www.bahn.de/angebot/bahncard/ermaessigtebahncard25-2-klasse)   |  [81,90 €](https://www.bahn.de/angebot/bahncard/ermaessigtebahncard25-1-klasse)   |25 % auf Flex-, Spar- und Super Sparpreis|12 Monate |4 Wochen vor Ablauf|
-|   Ermäßigte BahnCard 50   |   [122 €](https://www.bahn.de/angebot/bahncard/ermaessigtebahncard50-2-klasse)    |   [241 €](https://www.bahn.de/angebot/bahncard/ermaessigtebahncard50-1-klasse)    | 50 % auf Flexpreis, 25 % auf Sparpreis  |12 Monate |4 Wochen vor Ablauf|
-|Ermäßigte Probe BahnCard 25|[19,90 €](https://www.bahn.de/angebot/bahncard/ermaessigteprobebahncard25-2-klasse)|[39,90 €](https://www.bahn.de/angebot/bahncard/ermaessigteprobebahncard25-1-klasse)|25 % auf Flex-, Spar- und Super Sparpreis|3 Monate\*|4 Wochen vor Ablauf|
-|Ermäßigte Probe BahnCard 50|[76,90 €](https://www.bahn.de/angebot/bahncard/ermaessigteprobebahncard50-2-klasse)| [152 €](https://www.bahn.de/angebot/bahncard/ermaessigteprobebahncard50-1-klasse) | 50 % auf Flexpreis, 25 % auf Sparpreis  |3 Monate\*|4 Wochen vor Ablauf|
+|         BahnCard          |                                  Preis (2. Klasse)                                  |                                  Preis (1. Klasse)                                  |            Rabattbedingungen            | Laufzeit |  Kündigungsfrist  |
+|---------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|-----------------------------------------|----------|-------------------|
+|   Ermäßigte BahnCard 25   |  [40,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/ermaessigtebahncard25)   |  [81,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/ermaessigtebahncard25)   |25 % auf Flex-, Spar- und Super Sparpreis|12 Monate |4 Wochen vor Ablauf|
+|   Ermäßigte BahnCard 50   |   [122 €](https://www.bahn.de/angebot/bahncard/bahncard50/ermaessigtebahncard50)    |   [241 €](https://www.bahn.de/angebot/bahncard/bahncard50/ermaessigtebahncard50)    | 50 % auf Flexpreis, 25 % auf Sparpreis  |12 Monate |4 Wochen vor Ablauf|
+|Ermäßigte Probe BahnCard 25|[19,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/ermaessigteprobebahncard25)|[39,90 €](https://www.bahn.de/angebot/bahncard/bahncard25/ermaessigteprobebahncard25)|25 % auf Flex-, Spar- und Super Sparpreis|3 Monate\*|4 Wochen vor Ablauf|
+|Ermäßigte Probe BahnCard 50|[76,90 €](https://www.bahn.de/angebot/bahncard/bahncard50/ermaessigteprobebahncard50)| [152 €](https://www.bahn.de/angebot/bahncard/bahncard50/ermaessigteprobebahncard50) | 50 % auf Flexpreis, 25 % auf Sparpreis  |3 Monate\*|4 Wochen vor Ablauf|
 
 Rabattübersicht nach Tickettyp
 ----------

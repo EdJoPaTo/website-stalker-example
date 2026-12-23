@@ -2711,12 +2711,11 @@ Tarif- und Beförderungsbedingungen finden Sie auf der Webseite des ZVON.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/befoerderungsbedingungen-zvon)
 
- Ich erhalte die Meldung, dass kein Gerätewechsel möglich ist. Was kann ich tun?
+ Wenn ich mein DB Abo übertragen möchte, erhalte ich die Meldung , dass kein Gerätewechsel möglich ist. Was ist der Grund?
 ----------
 
-Die Anzahl der Übertragungen von einem Handy-Ticket, die von einem anderen Gerät durchgeführt werden können, ist aus Sicherheitsgründen innerhalb von 30 Tagen begrenzt.
-
-Wenn Sie das Handy-Ticket in dem Zeitraum schon mehrfach übertragen haben, ist kein weiterer Wechsel möglich. Bitte warten Sie einige Tage, bis weitere Wechsel automatisch freigeschalten werden.
+Die Anzahl der Gerätewechsel ist aus Sicherheitsgründen pro Ticket und Kalendermonat begrenzt. Haben Sie das Handy-Ticket in diesem Monat bereits mehrfach übertragen, ist vorübergehend kein weiterer Wechsel möglich. Versuchen Sie es nach Beginn des nächsten Kalendermonats erneut.
+Hinweis: Besteht Ihre Abonummer nur aus Ziffern, wird die Begrenzung pro 30 Tage (unabhängig vom Kalendermonat) berechnet.
 
 * [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
 
@@ -2878,17 +2877,18 @@ Bitte beachten Sie, dass einige Funktionen, wie die Kündigung, nur für die bes
  Ich habe nach meiner Bestellung keine Rückmeldung erhalten. Was kann ich tun?
 ----------
 
-* Wenn Ihre Online-Bestellung erfolgreich angenommen wurde, erhalten Sie innerhalb weniger Minuten eine Aktivierungsmail mit der Abonummer.
-* Das Handy-Ticket ist nach Erhalt der Aktivierungsmail sofort in der App abrufbar, indem Sie es mit der Abonummer oder per Link hinzufügen.
+Sie haben keine Aktivierungsmail erhalten?
 
-**Sie haben keine Aktivierungsmail erhalten?**
+* Prüfen Sie Ihren Spam-Ordner nach einer E-Mail von noreply@bahn.de.
+* Prüfen Sie das Postfach der E-Mail-Adresse, die Sie im DB Kundenkonto angegeben haben.
 
-* Prüfen Sie Ihren Spam-Ordner nach einer E-Mail von [noreply@bahn.de](mailto:noreply@bahn.de)
-* Prüfen Sie das Postfach der E-Mail-Adresse, die Sie im DB Kundenkonto angegeben haben
-* Bei einem Jobticket oder einem ermäßigten Ticket mit Nachweisprüfung erhalten Sie die Aktivierungsmail erst nach der Freigabe.
-* Kann Ihre Bestellung nicht akzeptiert werden, zum Beispiel aufgrund einer Sperre Ihres Kontos, erhalten Sie eine Ablehnungsmail.
+Melden Sie sich dem DB Kundenkonto an, mit dem Sie die Bestellung getätigt haben und prüfen Sie, ob Ihre Bestellung in der Aboverwaltung sichtbar ist.
 
-Tipp: Melden Sie sich im Aboportal auf abo.bahn.de mit dem gleichen DB Kundenkonto an, das Sie bei der Bestellung genutzt haben. Nun sehen Sie Ihr Abo, sobald es aktiviert wurde.
+Kann Ihre Bestellung nicht akzeptiert werden, zum Beispiel aufgrund einer Sperre Ihres Kontos, erhalten Sie eine Information direkt im Bestellprozess oder eine Ablehnungsmail.
+
+Bei einem Jobticket oder einem ermäßigten Ticket mit Nachweisprüfung erhalten Sie die Aktivierungsmail erst nach der Freigabe.
+
+* [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bestellung-keine-rueckmeldung)
 
@@ -3577,14 +3577,13 @@ Ja. Sie können eine Erstattung für Ihr Deutschland-Ticket erhalten, wenn Sie d
  Kann ich Deutschland-Tickets für mehrere Personen buchen?
 ----------
 
-Ja, aber das ist nur begrenzt möglich. Das Deutschland-Ticket ist ein Angebot für Privatreisende. Für ein sicheres Bestellen haben wir einige vorbeugende Maßnahmen eingebaut. Dadurch kann es vorkommen, dass nur eine bestimmte Anzahl Bestellungen innerhalb eines bestimmten Zeitraums möglich ist.
+Ja, allerdings nur begrenzt. Das Deutschland-Ticket ist ein Angebot für Privatreisende. Aus Sicherheitsgründen kann daher nur eine bestimmte Anzahl an Bestellungen innerhalb eines bestimmten Zeitraums möglich sein.
 
-Benötigen Sie mehrere Deutschland-Tickets für eine Reisegruppe? Wir empfehlen, dass jede reisende Person für sich selbst bucht. Dafür muss sie sich mit einem Kundenkonto registrieren und dann das Ticket individuell buchen.
-Bei minderjährigen Reisenden muss eine volljährige Person (zum Beispiel die Erziehungsberechtigten oder Lehrkräfte) buchen und dabei den oder die minderjährige Reisende als "abweichende reisende Person" im Bestellprozess angeben.
+Benötigen Sie mehrere Deutschland-Tickets für eine Reisegruppe, empfehlen wir, dass jede reisende Person selbst bucht. Dafür sind ein eigenes Kundenkonto und eine separate Bestellung erforderlich.
 
-Bitte beachten Sie außerdem, dass das Deutschland-Ticket ein Abo-Angebot ist, welches sich automatisch verlängert. Eine Kündigung zum jeweiligen Monatsende ist durch die bestellende Person bis zum 10. Tag des Monats im Aboportal möglich.
+Für Minderjährige übernimmt eine volljährige Person, zum Beispiel eine erziehungsberechtigte Person, die Buchung und gibt im Bestellprozess die minderjährige Person als "abweichende reisende Person" an.
 
-Weitere Informationen zu Angeboten für Gruppen oder Organisationen, prüfen Sie bitte unter folgenden Links:
+Bitte beachten Sie: Das Deutschland-Ticket ist ein Abo und verlängert sich automatisch. Die bestellende Person kann es bis zum 10. eines Monats zum Monatsende in der Aboverwaltung kündigen.
 
 * [Für Organisationen und Firmen: Deutschland-Ticket als Jobticket](https://www.bahn.de/angebot/pendler/deutschland-ticket-jobticket)
 * [Angebote für Gruppen](https://www.bahn.de/angebot/gruppen.)
@@ -6376,17 +6375,6 @@ Im Bereich folgender Verkehrsverbünde können die IC/EC-Aufpreise zu einem Deut
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/ic-ec-aufpreis-deutschland-ticket)
 
- Ich habe eine IC/EC-Verbindung ausgewählt. Warum bekomme ich nur eine ICE-Zeitkarte angeboten?
-----------
-
-Auf vielen Relationen ist die Zeitkarte für den ICE nicht teurer als die Zeitkarte für den IC/EC. In solchen Fällen wird Ihnen automatisch die ICE-Zeitkarte zum Kauf angeboten. Mit einer ICE-Zeitkarte dürfen Sie Züge aller Produktklassen (ICE, IC/EC, IRE/IR, RE/RB und S-Bahn) nutzen.
-
-Falls in der Online-Bestellung des ICE-Abos für Ihre Strecke jedoch keine ICE-Verbindung gefunden werden kann, können wir das Abo leider nicht anbieten. Die Bestellung des Persönlichen Monats-/Jahreskarte im Abo für IC/EC und Nahverkehr können Sie für Ihre IC/EC-Strecke hier durchführen.
-
-* [Online-Bestellung DB FV Abo IC/EC](https://abo.bahn.de/bestellen/?tarifid=184)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/ice-zeitkarte)
-
  Ich benötige die Dauerreservierung nicht mehr - wie kann ich mein Nutzerkonto löschen?
 ----------
 
@@ -8296,7 +8284,7 @@ Der Kauf einer BahnCard ist nur mit einem DB Kundenkonto auf bahn.de möglich. F
  Ich erhalte die E-Mail zur Übertragung meines Abo-Handy-Tickets nicht. Was kann ich tun?
 ----------
 
-Die E-Mail zur Übertragung wird an die E-Mail-Adresse der reisenden Person gesendet. Sie können Ihre E-Mail-Adresse im Aboportal unter "Meine Daten" überprüfen und selbständig ändern. Anschließend starten Sie den Prozess zur Übertragung auf Ihrem Gerät erneut und lassen sich die E-Mail erneut zusenden.
+Falls Sie aufgefordert werden, die Übertragung des Handy-Tickets per Link in einer E-Mail zu bestätigen, wird Ihnen angezeigt, an welche E-Mail-Adresse die Nachricht gesendet wird.
 
 * [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
 
@@ -14238,11 +14226,20 @@ Wenn die Verbindungsauskunft keine Verbindungen anzeigt, liegt das Datum außerh
  Wie lange im Voraus kann ich den Sparpreis Europa Gruppe kaufen?
 ----------
 
-Sie können das Sparpreis Europa Gruppe-Ticket bis zu 12 Monate im Voraus buchen.
+Sie können das Sparpreis Europa Gruppe-Ticket bis zu 6 Monate im Voraus buchen.
 
 [Günstigsten Preis finden](https://next.bahn.de/buchung/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorverkauf-sparpreis-europa-gruppe)
+
+ Wie lange im Voraus kann ich den Sparpreis Europa Gruppe kaufen?
+----------
+
+Sie können das Sparpreis Europa Gruppe-Ticket bis zu 6 Monate im Voraus buchen.
+
+[Günstigsten Preis finden](https://next.bahn.de/buchung/start)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorverkauf-sparpreis-europa-gruppe-6-monate)
 
  Wie lange im Voraus kann ich den (Super) Sparpreis Europa Ukraine kaufen?
 ----------
@@ -18148,24 +18145,25 @@ Wenn Ihre Abonummer mit "AB" beginnt, finden Sie Ihr Deutschland-Ticket direkt i
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-melde-ich-mich-im-aboportal-an)
 
- Wie füge ich mein DB Abo im DB Navigator hinzu?
+ Wie nutze ich den DB Navigator zur Anzeige meines DB Abos?
 ----------
 
-Falls Sie das Abo im DB Navigator für sich selbst gekauft haben, wird es direkt nach der Bestellung unter "Reisen" als neues Handy-Ticket hinzugefügt.​ Haben Sie das Abo nicht selbst gekauft oder wird es nicht automatisch angezeigt: Öffnen Sie den Bereich "Reisen", tippen Sie auf das Plus-Symbol (+) und geben Sie Ihre Abonummer sowie Ihren Nachnamen ein. Ein Login ist dafür nicht erforderlich.
+Falls Sie das Abo im DB Navigator für sich selbst gekauft haben, wird es direkt nach der Bestellung unter "Reisen" als neues Handy-Ticket hinzugefügt.
 
-Die Schritte zum Hinzufügen Ihres Abos im einzelnen:
+Andernfalls können Sie es folgendermaßen hinzufügen:​
 
-1. Installieren Sie die App DB Navigator auf Ihrem Smartphone.
-2. Wechseln Sie zum Bereich "Reisen", tippen Sie oben auf das Plus-Icon (+) und geben Sie Ihre Abonummer und Ihren Nachnamen ein. Ein Login ist nicht erforderlich.
-   Wenn Sie die Fehlermeldung "Es konnte keine Übereinstimmung gefunden werden." erhalten, prüfen Sie bitte, ob Sie Ihre Abonummer und Ihren Nachnamen exakt wie in Ihrer Aktivierungsmail eingegeben haben.​
+* Öffnen Sie im DB Navigator den Bereich "Reisen", tippen Sie auf das Plus-Symbol (+) und geben Sie die in der Aktivierungsmail angegebene Abonummer sowie den Nachnamen der reisenden Person ein.
+* Erscheint die Meldung "Es konnte keine Übereinstimmung gefunden werden.", prüfen Sie bitte, ob Ihre Angaben exakt mit denen in der E-Mail übereinstimmen.
 
-Sie finden Ihre Abonummer oder die Mail nicht, aber sind angemeldet? Gehen Sie im DB Navigator auf "Profil" und "Abo verwalten". Wählen Sie das Abo aus und nutzen Sie die Funktion "Ticket im DB Navigator", um es aufzurufen.
+Für Abos deren Nummer **nicht** mit "AB" beginnt, gilt:
 
-* [Weitere Tipps zum Abo als Handy-Ticket](https://www.bahn.de/faq/handyticket-zufuegen)
-* [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
-* [Über die App](https://www.bahn.de/service/mobile/db-navigator)
+Sie finden die Abonummer oder die E-Mail nicht? Gehen Sie im DB Navigator auf "Profil" \> "Abo verwalten", wählen Sie das entsprechende Abo aus und nutzen Sie "Ticket im DB Navigator", um es aufzurufen.
+
+* [Ich kann das Abo nicht als Handy-Ticket hinzufügen. Was kann ich tun?](https://www.bahn.de/faq/handyticket-zufuegen)
 * [Wo finde ich meine Abonummer?](https://www.bahn.de/faq/wo-finde-ich-meine-abonummer)
-* [Warum wird das Handy-Ticket für mein Abo (Deutschland-Ticket) nicht im Navigator angezeigt?](https://www.bahn.de/faq/handyticket-wird-nicht-angezeigt)
+* [Warum wird das Handy-Ticket für mein Abo (Deutschland-Ticket) nicht im DB Navigator angezeigt?](https://www.bahn.de/faq/handyticket-wird-nicht-angezeigt)
+* [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
+* [Weitere Informationen zum DB Navigator](https://www.bahn.de/service/mobile/db-navigator)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-nutze-ich-den-db-navigator-zur-anzeige-meines-db-abos)
 

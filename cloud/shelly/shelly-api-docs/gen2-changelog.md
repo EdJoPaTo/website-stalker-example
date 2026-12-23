@@ -18,6 +18,12 @@ Not all Shelly devices receive the same firmware updates. See [Firmware Update P
 Unreleased
 ----------
 
+**Available as `2.3.0-beta2`**
+
+### Added ###
+
+* [Thread](/gen2/ComponentsAndServices/Thread): Add the Thread firmware for [1 Gen4](/gen2/Devices/Gen4/Shelly1G4), [1L Gen4](/gen2/Devices/Gen4/Shelly1LG4), [1PM Gen4](/gen2/Devices/Gen4/Shelly1PMG4), [2L Gen4](/gen2/Devices/Gen4/Shelly2LG4), [1 Mini Gen4](/gen2/Devices/Gen4/ShellyMini1G4), [1PM Mini Gen4](/gen2/Devices/Gen4/ShellyMini1PMG4), [PlugUS Gen4](/gen2/Devices/Gen4/ShellyPlugUSG4) and [PowerStrip Gen4](/gen2/Devices/Gen4/ShellyPowerStripG4), with the Thread component (`Thread.*`) to join a Thread network and [Matter over Thread](/gen2/ComponentsAndServices/Matter#matter-over-thread). Devices are reached over [RPC over Thread](/gen2/General/RPCChannels#rpc-over-thread) through a Thread Border Router
+
 **Available as `2.3.0-beta1`**
 
 ### Added ###

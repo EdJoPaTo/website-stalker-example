@@ -976,12 +976,11 @@ Ab Ende August bieten wir einen Begleitservice für allein reisende Kinder an. I
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/begleitservice-kinder)
 
- Ich erhalte die Meldung, dass kein Gerätewechsel möglich ist. Was kann ich tun?
+ Wenn ich mein DB Abo übertragen möchte, erhalte ich die Meldung , dass kein Gerätewechsel möglich ist. Was ist der Grund?
 ----------
 
-Die Anzahl der Übertragungen von einem Handy-Ticket, die von einem anderen Gerät durchgeführt werden können, ist aus Sicherheitsgründen innerhalb von 30 Tagen begrenzt.
-
-Wenn Sie das Handy-Ticket in dem Zeitraum schon mehrfach übertragen haben, ist kein weiterer Wechsel möglich. Bitte warten Sie einige Tage, bis weitere Wechsel automatisch freigeschalten werden.
+Die Anzahl der Gerätewechsel ist aus Sicherheitsgründen pro Ticket und Kalendermonat begrenzt. Haben Sie das Handy-Ticket in diesem Monat bereits mehrfach übertragen, ist vorübergehend kein weiterer Wechsel möglich. Versuchen Sie es nach Beginn des nächsten Kalendermonats erneut.
+Hinweis: Besteht Ihre Abonummer nur aus Ziffern, wird die Begrenzung pro 30 Tage (unabhängig vom Kalendermonat) berechnet.
 
 * [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
 
@@ -4057,7 +4056,7 @@ Mit dieser Regelung möchten wir sicherstellen, dass Sie möglichst verlässlich
  Ich erhalte die E-Mail zur Übertragung meines Abo-Handy-Tickets nicht. Was kann ich tun?
 ----------
 
-Die E-Mail zur Übertragung wird an die E-Mail-Adresse der reisenden Person gesendet. Sie können Ihre E-Mail-Adresse im Aboportal unter "Meine Daten" überprüfen und selbständig ändern. Anschließend starten Sie den Prozess zur Übertragung auf Ihrem Gerät erneut und lassen sich die E-Mail erneut zusenden.
+Falls Sie aufgefordert werden, die Übertragung des Handy-Tickets per Link in einer E-Mail zu bestätigen, wird Ihnen angezeigt, an welche E-Mail-Adresse die Nachricht gesendet wird.
 
 * [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
 
@@ -6206,11 +6205,20 @@ Wenn die Verbindungsauskunft keine Verbindungen anzeigt, liegt das Datum außerh
  Wie lange im Voraus kann ich den Sparpreis Europa Gruppe kaufen?
 ----------
 
-Sie können das Sparpreis Europa Gruppe-Ticket bis zu 12 Monate im Voraus buchen.
+Sie können das Sparpreis Europa Gruppe-Ticket bis zu 6 Monate im Voraus buchen.
 
 [Günstigsten Preis finden](https://next.bahn.de/buchung/start)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorverkauf-sparpreis-europa-gruppe)
+
+ Wie lange im Voraus kann ich den Sparpreis Europa Gruppe kaufen?
+----------
+
+Sie können das Sparpreis Europa Gruppe-Ticket bis zu 6 Monate im Voraus buchen.
+
+[Günstigsten Preis finden](https://next.bahn.de/buchung/start)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vorverkauf-sparpreis-europa-gruppe-6-monate)
 
  Wie lange im Voraus kann ich den (Super) Sparpreis Europa Ukraine kaufen?
 ----------
@@ -8548,24 +8556,25 @@ Sie sind eingeloggt.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-melde-ich-mich-mit-passkey-an)
 
- Wie füge ich mein DB Abo im DB Navigator hinzu?
+ Wie nutze ich den DB Navigator zur Anzeige meines DB Abos?
 ----------
 
-Falls Sie das Abo im DB Navigator für sich selbst gekauft haben, wird es direkt nach der Bestellung unter "Reisen" als neues Handy-Ticket hinzugefügt.​ Haben Sie das Abo nicht selbst gekauft oder wird es nicht automatisch angezeigt: Öffnen Sie den Bereich "Reisen", tippen Sie auf das Plus-Symbol (+) und geben Sie Ihre Abonummer sowie Ihren Nachnamen ein. Ein Login ist dafür nicht erforderlich.
+Falls Sie das Abo im DB Navigator für sich selbst gekauft haben, wird es direkt nach der Bestellung unter "Reisen" als neues Handy-Ticket hinzugefügt.
 
-Die Schritte zum Hinzufügen Ihres Abos im einzelnen:
+Andernfalls können Sie es folgendermaßen hinzufügen:​
 
-1. Installieren Sie die App DB Navigator auf Ihrem Smartphone.
-2. Wechseln Sie zum Bereich "Reisen", tippen Sie oben auf das Plus-Icon (+) und geben Sie Ihre Abonummer und Ihren Nachnamen ein. Ein Login ist nicht erforderlich.
-   Wenn Sie die Fehlermeldung "Es konnte keine Übereinstimmung gefunden werden." erhalten, prüfen Sie bitte, ob Sie Ihre Abonummer und Ihren Nachnamen exakt wie in Ihrer Aktivierungsmail eingegeben haben.​
+* Öffnen Sie im DB Navigator den Bereich "Reisen", tippen Sie auf das Plus-Symbol (+) und geben Sie die in der Aktivierungsmail angegebene Abonummer sowie den Nachnamen der reisenden Person ein.
+* Erscheint die Meldung "Es konnte keine Übereinstimmung gefunden werden.", prüfen Sie bitte, ob Ihre Angaben exakt mit denen in der E-Mail übereinstimmen.
 
-Sie finden Ihre Abonummer oder die Mail nicht, aber sind angemeldet? Gehen Sie im DB Navigator auf "Profil" und "Abo verwalten". Wählen Sie das Abo aus und nutzen Sie die Funktion "Ticket im DB Navigator", um es aufzurufen.
+Für Abos deren Nummer **nicht** mit "AB" beginnt, gilt:
 
-* [Weitere Tipps zum Abo als Handy-Ticket](https://www.bahn.de/faq/handyticket-zufuegen)
-* [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
-* [Über die App](https://www.bahn.de/service/mobile/db-navigator)
+Sie finden die Abonummer oder die E-Mail nicht? Gehen Sie im DB Navigator auf "Profil" \> "Abo verwalten", wählen Sie das entsprechende Abo aus und nutzen Sie "Ticket im DB Navigator", um es aufzurufen.
+
+* [Ich kann das Abo nicht als Handy-Ticket hinzufügen. Was kann ich tun?](https://www.bahn.de/faq/handyticket-zufuegen)
 * [Wo finde ich meine Abonummer?](https://www.bahn.de/faq/wo-finde-ich-meine-abonummer)
-* [Warum wird das Handy-Ticket für mein Abo (Deutschland-Ticket) nicht im Navigator angezeigt?](https://www.bahn.de/faq/handyticket-wird-nicht-angezeigt)
+* [Warum wird das Handy-Ticket für mein Abo (Deutschland-Ticket) nicht im DB Navigator angezeigt?](https://www.bahn.de/faq/handyticket-wird-nicht-angezeigt)
+* [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
+* [Weitere Informationen zum DB Navigator](https://www.bahn.de/service/mobile/db-navigator)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-nutze-ich-den-db-navigator-zur-anzeige-meines-db-abos)
 

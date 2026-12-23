@@ -125,6 +125,7 @@ For a summary of all entries with associated metadata, see [File Format Cross-Re
 [broadcom\_trx](broadcom_trx/)
 [dfu](dfu/)
 [ines](ines/)
+[reolink\_pak](reolink_pak/)
 [uefi\_te](uefi_te/)
 [uf2](uf2/)
 [uimage](uimage/)

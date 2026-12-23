@@ -72,10 +72,6 @@ Wi-Fi connected on Ubuntu
 
 [Marques Brownlee - MKBHD](https://www.youtube.com/watch?v=_xjxwl1zLMc)
 
-**"The Framework Laptop 13 Pro delivers up to 20 hours of 4K Netflix streaming. That’s battery performance that rivals the 14-inch MacBook Pro. And unlike Apple’s sealed-in pack, our battery is fully user-replaceable, keeping your device running like new for years."**
-
-[Michael Larabel - Phoronix](https://www.phoronix.com/review/framework-laptop-13-pro)
-
 **“With a 74 watt-hour battery inside of it and a rather conservative processor, you’d expect that battery life would be a standout… and it is! The laptop lasted 22 hours and eight minutes.”**
 
 [Mark Hachman - PCWorld](https://www.pcworld.com/article/3199054/framework-laptop-13-pro-review.html)
@@ -173,7 +169,7 @@ With 1.5mm of key travel, the keyboard delivers deeper, more tactile feedback th
 
 **“The keyboard, as mentioned, is pleasantly crunchy and I'm a big fan of the haptic touchpad, which really does feel like it came from a MacBook.”**
 
-[Michael Larabel - Phoronix](https://www.phoronix.com/review/framework-laptop-13-pro)
+[Daniel Cooper - Engadget](https://www.engadget.com/2225931/framework-laptop-13-pro-review/)
 
 **“The new, fully backlit keyboard has a 1.5mm key travel, but more than that, the key presses have a pleasant bouncy feel.”**
 
