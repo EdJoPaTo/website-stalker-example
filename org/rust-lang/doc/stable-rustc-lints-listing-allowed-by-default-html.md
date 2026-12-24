@@ -2673,6 +2673,47 @@ fn main() {
 }
 ```
 
+unmarked-unchecked-type-aliases
+----------
+
+The `unmarked_unchecked_type_aliases` lint suggests annotating unchecked type aliases with
+attribute `#[rustc_unchecked_type_alias]`.
+
+### Example ###
+
+```
+#![feature(marked_unchecked_type_aliases)]
+#![warn(unmarked_unchecked_type_aliases)]
+
+type Alias = [(); panic!()];
+```
+
+This will produce:
+
+```
+warning: unchecked type alias lacks attribute `#[rustc_unchecked_type_alias]`
+ --> lint_example.rs:5:1
+  |
+5 | type Alias = [(); panic!()];
+  | ^^^^^^^^^^
+  |
+  = warning: this changes meaning in Rust future
+  = note: for more information, see <https://doc.rust-lang.org/edition-guide/future/checked-type-aliases.html>
+note: the lint level is defined here
+ --> lint_example.rs:2:9
+  |
+2 | #![warn(unmarked_unchecked_type_aliases)]
+  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: annotate the type alias with `#[rustc_unchecked_type_alias]`
+  |
+5 + #[rustc_unchecked_type_alias]
+6 | type Alias = [(); panic!()];
+  |
+
+```
+
+### Explanation ###
+
 unnameable-types
 ----------
 

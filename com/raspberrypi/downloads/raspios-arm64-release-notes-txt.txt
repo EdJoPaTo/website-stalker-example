@@ -11,8 +11,6 @@
 2026-12-12:
   * Routine package updates
 2026-12-11:
-  * Routine package updates
-2026-12-09:
   * pipanel - Fix for incorrect setting of taskbar colour in some locales
   * pplug-batt - Updated German translation
   * pplug-netman - Updated German translation
