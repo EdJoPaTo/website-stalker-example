@@ -24,11 +24,11 @@ After 9 years in stasis, we're back. Why? Because no one has created a smartwatc
 
 [Blog](https://repebble.com/blog)
 
+* [Mega Pebble software update!](https://repebble.com/blog/mega-pebble-software-update)
 * [Pebble Round 2 Starts Shipping!](https://repebble.com/blog/pebble-round-2-starts-shipping)
 * [New Pebble Weather App + Software Updates](https://repebble.com/blog/new-pebble-weather-app-software-updates)
 * [Index 01 Is In Mass Production!](https://repebble.com/blog/index-01-is-in-mass-production)
 * [Pebble Mega Update - July 2026](https://repebble.com/blog/pebble-mega-update-july-2026)
-* [How I Use My Index 01 + Production Update](https://repebble.com/blog/how-i-use-my-index-01-production-update)
 * [Pebble Watch Software Is Now 100% Open Source](https://ericmigi.com/blog/pebble-watch-software-is-now-100percent-open-source)
 * [The new Pebble app is live on iOS and Android](https://ericmigi.com/blog/the-new-pebble-app-is-live-on-ios-and-android)
 
@@ -54,6 +54,7 @@ Download
 * [Pebble app for iPhone](https://repebble.com/app)
 * [Pebble app for Android](https://repebble.com/app)
 * [Watchfaces & apps](https://apps.repebble.com/)
+* [Changelog](https://repebble.com/changelog)
 
 Help
 ----------
