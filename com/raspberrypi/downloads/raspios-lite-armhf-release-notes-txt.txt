@@ -1,3 +1,5 @@
+2026-12-25:
+  * Routine package updates
 2026-12-22:
   * Routine package updates
 2026-12-18:
@@ -9,8 +11,6 @@
 2026-12-10:
   * Routine package updates
 2026-12-05:
-  * Routine package updates
-2026-12-04:
   * rpi-connect-lite updated to version 2.16.0
   * rpi-eeprom updated to version 28.41
   * Linux kernel 6.18.65 - 5eafcb4f0fe5b158f2c91895d337cbe93bc55cdb
