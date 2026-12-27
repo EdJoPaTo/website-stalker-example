@@ -1,70 +1,61 @@
-Frohe Weihnachten
+e.s.line.core
 ----------
 
 ---
 
- Jetzt winterfest ausstatten und den kommenden kalten Tagen trotzen:
+ Allround-Workwear
 ---
 
-[Winterhosen](https://www.strauss.com/de/de/themen-winterhosen/)
+ preisstark & personalisierbar
+---
 
-[Winterjacken](https://www.strauss.com/de/de/winter-arbeitsjacken/)
-
-[Winterschuhe](https://www.strauss.com/de/de/winterschuhe/)
-
- Frohe Weihnachten
+ e.s.line.core
 ----------
 
 ---
 
- Jetzt winterfest ausstatten und den kommenden kalten Tagen trotzen:
+ Team-Allrounder
+für jedes Wetter
 ---
 
-[Winterhosen](https://www.strauss.com/de/de/themen-winterhosen/)
+[e.s.line.core entdecken](https://www.strauss.com/de/de/e-s-line-core/)
 
-[Winterjacken](https://www.strauss.com/de/de/winter-arbeitsjacken/)
-
-[Winterschuhe](https://www.strauss.com/de/de/winterschuhe/)
-
- Last Minute Geschenk
+ ab
+95,08 €
 ---
 
- Gutschein kaufen und noch am gleichen Tag verschenken!
+ (m. MwSt.)
+
+**79,90 €** (o. MwSt.)
+
+ ab
+95,08 €
 ---
 
-1
+ (m. MwSt.)
 
- Motiv wählen
+**79,90 €** (o. MwSt.)
 
-2
+ \+2
 
- Gutschein ausdrucken
+ 3 in 1 Funktionsjacke e.s.line.core
 
-3
+[](https://www.strauss.com/de/de/3-in-1-arbeitsjacken/3-in-1-funktionsjacke-e-s-line-core-3135550-64319-1.html)
 
- Verschenken
+ \+2
 
-[Gutscheine kaufen](https://gutschein.strauss.de/F6161)
+ 3 in 1 Funktionsjacke e.s.line.core
 
- Last Minute Geschenk
+[](https://www.strauss.com/de/de/3-in-1-arbeitsjacken/3-in-1-funktionsjacke-e-s-line-core-3135550-64319-1.html)
+
+Alles für den Job:
+Profi-Arbeitskleidung vom Experten
+
+==========
+
 ---
 
- Gutschein kaufen und noch am gleichen Tag verschenken!
----
-
-1
-
- Motiv wählen
-
-2
-
- Gutschein ausdrucken
-
-3
-
- Verschenken
-
-[Gutscheine kaufen](https://gutschein.strauss.de/F6161)
+[Trustpilot](https://de.trustpilot.com/review/strauss.com/de)
 
  ab nach
 draussen
@@ -76,11 +67,7 @@ draussen
 Outdoor-Styles zum starken Preis
 ---
 
-[für Herren](https://www.strauss.com/de/de/e-s-trail/)
-
-[für Damen](https://www.strauss.com/de/de/e-s-trail-damen/)
-
-[für Kinder](https://www.strauss.com/de/de/e-s-trail-kinder/)
+[reduzierte trail Styles entdecken](https://www.strauss.com/de/de/e-s-trail/)
 
  ab nach
 draussen
@@ -92,11 +79,7 @@ draussen
 Outdoor-Styles zum starken Preis
 ---
 
-[für Herren](https://www.strauss.com/de/de/e-s-trail/)
-
-[für Damen](https://www.strauss.com/de/de/e-s-trail-damen/)
-
-[für Kinder](https://www.strauss.com/de/de/e-s-trail-kinder/)
+[reduzierte trail Styles entdecken](https://www.strauss.com/de/de/e-s-trail/)
 
  ab nach
 draussen
@@ -108,17 +91,7 @@ draussen
 Outdoor-Styles zum starken Preis
 ---
 
-[für Herren](https://www.strauss.com/de/de/e-s-trail/)
-
-[für Damen](https://www.strauss.com/de/de/e-s-trail-damen/)
-
-[für Kinder](https://www.strauss.com/de/de/e-s-trail-kinder/)
-
- Jacke oder Hose, Herren
-
- je 39,26 € (m. MwSt.)
-
- je 32,99 € (o. MwSt.)
+[reduzierte trail Styles entdecken](https://www.strauss.com/de/de/e-s-trail/)
 
  Jacke, Kinder
 
@@ -126,31 +99,339 @@ Outdoor-Styles zum starken Preis
 
  je 26,99 € (o. MwSt.)
 
- Jacke oder Hose, Damen
+ Jacke, Herren & Damen
 
  je 39,26 € (m. MwSt.)
 
  je 32,99 € (o. MwSt.)
 
-[](https://www.strauss.com/de/de/hybridjacken/hybrid-strickjacke-e-s-trail-3134210-71504-1624.html)
+ Hose, Herren & Damen
 
-[](https://www.strauss.com/de/de/bundhosen/hybrid-funktionshose-e-s-trail-3164240-96087-1880.html)
+ je 39,26 € (m. MwSt.)
 
-[](https://www.strauss.com/de/de/berufshosen-damen/hybrid-funktionshose-e-s-trail-damen-3164220-96095-1730.html)
+ je 32,99 € (o. MwSt.)
 
-[](https://www.strauss.com/de/de/hybridjacken-kinder/hybrid-kapuzenstrickjacke-e-s-trail-kinder-3134240-71564-1624.html)
+ Kooperationen
+----------
 
-[](https://www.strauss.com/de/de/kinderhosen/funktionshose-e-s-trail-kinder-3162300-96122-1621.html)
+---
 
-[](https://www.strauss.com/de/de/hybridjacken/hybrid-strickjacke-e-s-trail-3134210-71504-1624.html)
+ Strauss X Mario Kart
+---
 
-[](https://www.strauss.com/de/de/bundhosen/hybrid-funktionshose-e-s-trail-3164240-96087-1880.html)
+ Kooperationen
+----------
 
-[](https://www.strauss.com/de/de/berufshosen-damen/hybrid-funktionshose-e-s-trail-damen-3164220-96095-1730.html)
+---
 
-[](https://www.strauss.com/de/de/hybridjacken-kinder/hybrid-kapuzenstrickjacke-e-s-trail-kinder-3134240-71564-1624.html)
+ Strauss X Mario Kart
+---
 
-[](https://www.strauss.com/de/de/kinderhosen/funktionshose-e-s-trail-kinder-3162300-96122-1621.html)
+ Wir zünden
+den Turbo!
+---
+
+[jetzt entdecken](https://www.strauss.com/de/de/mario-kart-x-strauss-kinder/)
+
+[](https://www.strauss.com/de/de/unterziehshirts-damen/e-s-funktions-troyer-thermo-stretch-x-warm-damen-3410730-87948-1.html)
+
+[](https://www.strauss.com/de/de/funktionsshirts-unterziehshirts/e-s-funktions-longsleeve-thermo-stretch-x-warm-3410740-87941-1.html)
+
+ Funktionsunterwäsche
+---
+
+ Wärme & Komfort
+hautnah
+----------
+
+---
+
+[für Damen](https://www.strauss.com/de/de/funktionsunterwaesche-damen/)
+
+[für Herren](https://www.strauss.com/de/de/funktionsunterwaesche/)
+
+[für Damen](https://www.strauss.com/de/de/funktionsunterwaesche-damen/)
+
+[für Herren](https://www.strauss.com/de/de/funktionsunterwaesche/)
+
+[](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93225-1.html)
+
+[](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93226-1479.html)
+
+[](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93227-1875.html)
+
+ S7S e.s. Woodside mid
+
+ ab 118,88 €
+
+ (m. MwSt.)
+
+[](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93225-1.html) [](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93225-1.html)
+
+[](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93225-1.html)
+
+[](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93226-1479.html)
+
+[](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93227-1875.html)
+
+ S7S e.s. Woodside mid
+
+ ab 118,88 €
+
+ (m. MwSt.)
+
+[](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93225-1.html) [](https://www.strauss.com/de/de/sicherheitsschuhe-s7/s7s-sicherheitsschuhe-e-s-woodside-mid-1400140-93225-1.html)
+
+ Sicherheitsschuhe
+----------
+
+---
+
+ dryplexx®-Membrane
+---
+
+ winterfest
+---
+
+ Sicherheitsschuhe
+----------
+
+---
+
+ dryplexx®-Membrane
+---
+
+ winterfest
+---
+
+ Stark in
+Schutz & Style
+---
+
+[alle Wetter Experten](https://www.strauss.com/de/de/sicherheitsschuhe-s7/)
+
+ S7S
+---
+
+ Sicherheitsschuhe mit Zehenschutz, Durchtrittsschutz & Wetterschutz
+
+ S7S
+---
+
+ Sicherheitsschuhe mit Zehenschutz, Durchtrittsschutz & Wetterschutz
+
+ BOA® Fit System für eine fein-einstellbare, präzise Passform
+
+ Highlight-Set
+---
+
+ 4 Artikel im Set
+
+ Bundhose e.s.motion 2020
+
+ 15 Farben
+
+ Latzhose e.s.motion 2020
+
+ 11 Farben
+
+ Bundhose e.s.motion 2020 Winter
+
+ 12 Farben
+
+ Bundhose e.s.motion 2020 Winter
+
+ 12 Farben
+
+ Bundhose e.s.motion 2020 Winter
+
+ 12 Farben
+
+ \+ Gratis
+
+ \+ Gratis
+
+ \+ Gratis
+
+ \+ Gratis
+
+ \+ Gratis
+
+ \+ Gratis
+
+ SET: 2x Bund- / Latzhosen e.s.motion 2020
+**\+ zwei Artikel gratis**
+
+[jetzt konfigurieren](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0058?variantId=cbd41650-d2d1-4370-b4d1-487c0729f079&itemorigin=startseiteXMAS26)
+
+[](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0058?variantId=cbd41650-d2d1-4370-b4d1-487c0729f079&itemorigin=startseiteXMAS26)
+
+ Wintersets
+----------
+
+---
+
+ flexibel kombinierbar
+---
+
+ für Damen, Herren & Kinder
+---
+
+ Wintersets
+----------
+
+---
+
+ für Damen, Herren & Kinder
+---
+
+ Gratis-Extra
+zu jedem Set
+---
+
+[alle Sets entdecken](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
+
+[alle Sets entdecken](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
+
+[](https://www.strauss.com/de/de/flexible-sets-weihnachts-sets/)
+
+ Druck & Stick - ab 1 Stück
+----------
+
+---
+
+ Jetzt selbst gestalten
+---
+
+jetzt gestalten
+
+[mehr erfahren](https://www.strauss.com/de/de/Service/Logoservice/selbst_gestalten)
+
+ Druck & Stick - ab 1 Stück
+---
+
+ Jetzt selbst gestalten
+---
+
+jetzt gestalten
+
+[mehr erfahren](https://www.strauss.com/de/de/Service/Logoservice/selbst_gestalten)
+
+ mehr bestellen, mehr sparen
+---
+
+ unkompliziert gestalten & bestellen
+---
+
+ über 500 verfügbare Motive & Motivupload
+---
+
+ mehr bestellen, mehr sparen
+---
+
+ unkompliziert gestalten & bestellen
+---
+
+ über 500 verfügbare Motive & Motivupload
+---
+
+Druck: Easytransfer
+
+ Druck eigener Motive möglich – farbbrillant, vielseitig & großflächig, bedruckte Textilien bis 40 °C waschbar.
+
+Stick: Direkteinstickung
+
+ Edel, robust & hochwertig – perfekt für stark beanspruchte Arbeitskleidung, da heiß waschbar, auch Industriewäsche.
+
+ Kooperationen
+----------
+
+---
+
+[alle entdecken](https://www.strauss.com/de/de/brand_partnerships)
+
+ Kooperationen
+----------
+
+---
+
+[alle entdecken](https://www.strauss.com/de/de/brand_partnerships)
+
+[](https://www.strauss.com/de/de/mlb-x-strauss/)
+
+[](https://www.strauss.com/de/de/liverpool-fc-x-strauss/)
+
+[](https://www.strauss.com/de/de/brand-news)
+
+ Hallo München!
+
+###  Messe  ###
+
+---
+
+ 11.01. - 15.01.2027 | München
+---
+
+ Halle C6, Stand 221
+
+[mehr Informationen](https://bau-muenchen.com/de/messe/)
+
+[Arbeitskleidung](https://www.strauss.com/de/de/arbeitskleidung/)
+
+ Von Workwear
+bis Werkzeug – Über
+40.000 Produkte
+----------
+
+---
+
+[Arbeitsschuhe](https://www.strauss.com/de/de/arbeitsschuhe/)
+
+[Arbeitsschutz](https://www.strauss.com/de/de/arbeitsschutz/)
+
+[Werkzeuge](https://www.strauss.com/de/de/werkzeuge/)
+
+[Betriebsbedarf](https://www.strauss.com/de/de/betriebsbedarf/)
+
+ Newsletter
+----------
+
+---
+
+ abonnieren & sparen
+---
+
+[](https://www.strauss.com/de/de/Service/Newsletter)
+
+ Sonder- & Rabattaktionen
+---
+
+ Produkte zum Tiefpreis
+---
+
+ exklusive Gutscheine
+---
+
+[jetzt anmelden](https://www.strauss.com/de/de/Service/Newsletter)
+
+[](https://www.strauss.com/de/de/Service/Newsletter)
+
+ Exklusive Newsletter-Vorteile sichern
+---
+
+[](https://www.strauss.com/de/de/Service/Newsletter)
+
+ Verlängertes Umtauschrecht
+
+[mehr Infos](https://www.strauss.com/de/de/Service/Umtausch)
+
+ KOSTENLOSE RÜCKSENDUNGEN
+
+[mehr Infos](https://www.strauss.com/de/de/Service/Umtausch)
+
+ KAUF AUF RECHNUNG
+
+[mehr Infos](https://www.strauss.com/de/de/Service/Bezahlen)
 
 [Strauss America, English](https://us.strauss.com/)
 
