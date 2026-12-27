@@ -15940,7 +15940,7 @@ Erlaubt ist die Abholung und Zustellung auch in die österreichischen Orte im Kl
 
 **Deutschland-Ticket im AVV Augsburg**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16099,7 +16099,7 @@ Den Bestellschein finden Sie weiter unten.
 
 **Deutschland-Ticket marego**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16165,7 +16165,7 @@ Den Bestellschein finden Sie weiter unten.
 
 **Deutschland-Ticket im MDV**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16282,7 +16282,7 @@ Das SchülerFreizeitTicket ist ein Ergänzungsticket. Sie dehnt den Aktionsradiu
 
 **Deutschland-Ticket im MVV**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16341,7 +16341,7 @@ Das SchülerFreizeitTicket ist ein Ergänzungsticket. Sie dehnt den Aktionsradiu
 
 **Deutschlandticket SH-Tarif**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16365,7 +16365,7 @@ Das SchülerFreizeitTicket ist ein Ergänzungsticket. Sie dehnt den Aktionsradiu
 
 **Deutschlandticket im VBB**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16384,27 +16384,27 @@ Das SchülerFreizeitTicket ist ein Ergänzungsticket. Sie dehnt den Aktionsradiu
 
 **Deutschland-Ticket im VGN**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
 * Online erhältlich (Handy-Ticket)
 
-**JahresAbo**
+**Abo**
 
 * Unbegrenzte Mobilität - persönliches Abo gilt im gewünschten Geltungsbereich für beliebig viele Fahrten in Nahverkehrszügen, Bussen und Straßenbahnen
 * Unschlagbar günstig - 12 Monate fahren aber nur ca. 10 Monate bezahlen (Vergleich Solo 31)
 * Bargeldlos - Abbuchung in 12 Monatsraten einfach per Bankeinzug
 * Fair - kündigen Sie innerhalb des ersten Jahres wird Ihnen nur die Differenz der genutzten Monate zur Solo 31 in Rechnung gestellt. Ab dem 2. Jahr verzichten wir darauf komplett
 
-**9-Uhr-JahresAbo**
+**9-Uhr-Abo**
 
 * Unbegrenzte Mobilität in den Städten Nürnberg/Fürth/Stein (Zonen 100/200) von Montag bis Freitag 9 Uhr und am Wochenende bzw. Feiertag den ganzen Tag
 * Unschlagbar günstig: Aufgrund der zeitlichen Einschränkung können wir Ihnen einen sehr günstigen Abo Preis bieten
 * Bargeldlos - Abbuchung in 12 Monatsraten einfach per Bankeinzug
 * Fair - kündigen Sie innerhalb des ersten Jahres wird Ihnen die Differenz der genutzten Monate zur 9-Uhr-MobiCard der Tarifstufe A in Rechnung gestellt. Ab dem 2. Jahr verzichten wir darauf komplett
 
-**JahresAboPlus**
+**Abo Plus**
 
 * Unbegrenzte Mobilität - persönliches Abo gilt im gewünschten Geltungsbereich für beliebig viele Fahrten in Nahverkehrszügen, Bussen und Straßenbahnen
 * Unschlagbar günstig - 12 Monate fahren aber nur 10 Monate bezahlen (Vergleich 31-Tage MobiCard)
@@ -16449,7 +16449,7 @@ Wenn Sie bereits ein Abo haben, werden Sie über die Beendigung Ihres Abo-Vert
 
 **Deutschland-Ticket im VMT**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16498,7 +16498,7 @@ Wenn Sie bereits ein Abo haben, werden Sie über die Beendigung Ihres Abo-Vert
 
 **Deutschland-Ticket VRN**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16520,7 +16520,7 @@ Wenn Sie bereits ein Abo haben, werden Sie über die Beendigung Ihres Abo-Vert
 
 **Deutschland-Ticket im VVO**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16544,7 +16544,6 @@ Wenn Sie bereits ein Abo haben, werden Sie über die Beendigung Ihres Abo-Vert
 **9-Uhr-Abo-Monatskarte**
 
 * **nicht gültig: Mo bis Fr in der Zeit von 4 bis 9 Uhr**
-
 * Übertragbar **(außer als eTicket)** - zum Weitergeben an Familie, Freunde und Bekannte.
 * In der Zeit von 18 bis 4 Uhr (an Wochenenden und Feiertagen ganztags) können 2 Erwachsene und max. 4 Schüler bis zum 15. Geburtstag die Zeitkarten zum Normalpreis nutzen. Anstelle je eines Erwachsenen kann auch ein weiterer Schüler fahren.
 * Jederzeit kostenfreie Mitnahme eines Fahrrades oder eines Hundes
@@ -16562,7 +16561,7 @@ Wenn Sie bereits ein Abo haben, werden Sie über die Beendigung Ihres Abo-Vert
 
 **Deutschland-Ticket im VVS**
 
-* Preis: 63 Euro im monatlichen Abo
+* Preis: 66,80 Euro im monatlichen Abo
 * Monatlich kündbar
 * Deutschlandweit 2. Klasse im Nahverkehr
 * Personenbezogen, nicht übertragbar
@@ -16572,7 +16571,7 @@ Wenn Sie bereits ein Abo haben, werden Sie über die Beendigung Ihres Abo-Vert
 
 * Vorhandenes Deutschland-Ticket kann in der 1. Klasse genutzt werden
 * Gilt im gesamten Bundesland Baden-Württemberg
-* Preis: 63 Euro (zusätzlich zum Deutschland-Ticket)
+* Preis: 66,80 Euro (zusätzlich zum Deutschland-Ticket)
 
 **Deutschland-Ticket im VVS TicketPlus**
 
