@@ -262,9 +262,9 @@ Schutz & Style
  SET: 2x Bund- / Latzhosen e.s.motion 2020
 **\+ zwei Artikel gratis**
 
-[jetzt konfigurieren](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0058?variantId=cbd41650-d2d1-4370-b4d1-487c0729f079&itemorigin=startseiteXMAS26)
+[jetzt konfigurieren](https://www.strauss.com/de/de/flexibleset/flexible-sets/FS0058?variantId=cbd41650-d2d1-4370-b4d1-487c0729f079&itemorigin=startseiteXMAS26)
 
-[](https://www.strauss.com/de/de/flexibleset/flexible-sets-weihnachts-sets/FS0058?variantId=cbd41650-d2d1-4370-b4d1-487c0729f079&itemorigin=startseiteXMAS26)
+[](https://www.strauss.com/de/de/flexibleset/flexible-sets/FS0058?variantId=cbd41650-d2d1-4370-b4d1-487c0729f079&itemorigin=startseiteXMAS26)
 
  Wintersets
 ----------

@@ -235,7 +235,7 @@ Im Fall von Verspätung oder Ausfall des Zuges gelten die regulären Fahrgastrec
  Wer kann das 365-Euro-Ticket VGN nutzen?
 ----------
 
-Das 365-Euro-Ticket VGN ist ein Angebot für Schüler:innen und Azubis
+Das 365-Euro-Ticket VGN ist ein Angebot für Schülerinnen, Schüler und Azubis
 
 * nur zusammen mit dem »Ver­bund­pass Schülerinnen, Schüler und Aus­zu­bil­den­de« (Achtung: bei manchen elek­tro­nischen Tickets ist der Ver­bund­pass integriert),
 * nur für die Per­son, auf die der Ver­bund­pass aus­ge­stellt ist,
@@ -1197,12 +1197,11 @@ Angebote können zeitlich begrenzt sein, ausverkauft sein oder vom Anbieter been
  Welche Abo-Angebote des MVV für Auszubildende und/oder Studierende gibt es?
 ----------
 
-Mit unserem 365-Euro-Ticket MVV können Schüler:innen und Auszubildende ein Jahr lang alle Busse und Bahnen im gesamten MVV-Verbundgebiet (Münchner Verkehrs- und Tarifverbund) unbegrenzt nutzen. Sie bezahlen monatlich 36,50 Euro für 10 Monate und erhalten den 11. und 12. Monat kostenfrei.
-Das Abo können Sie mit einem passenden Ermäßigungsnachweiß bequem auf bahn.de/abo-mvv online bestellen.
+Mit unserem 365-Euro-Ticket MVV können Schüler, Studierende und Auszubildende ein Jahr lang alle Busse und Bahnen im gesamten MVV-Verbundgebiet (Münchner Verkehrs- und Tarifverbund) unbegrenzt nutzen. Sie bezahlen monatlich 36,50 Euro für 10 Monate und erhalten den 11. und 12. Monat kostenfrei.
+Das Abo können Sie mit einem passenden Ermäßigungsnachweis bequem auf bahn.de/abo-mvv online bestellen.
 
 Das bayerische Ermäßigungsticket können Sie derzeit nicht bei der DB erwerben. Informationen zum Angebot finden Sie bei der Bayerische Eisenbahn­ge­sell­schaft (BEG).
 
-* [bahn.de/abo-mvv](https://www.bahn.de/angebot/verbuende/mvv-abos)
 * [Bayerisches Ermäßigungsticket kaufen](https://bahnland-bayern.de/de/ermaessigungsticket)
 
 [Abo auswählen](https://www.bahn.de/angebot/verbuende/mvv-365-euro-ticket)
@@ -13730,7 +13729,7 @@ Für Schüler:innen und Auszubildende (**nicht für Student:innen**) mit einem V
 
 Sie bekommen die meisten VGN-Angebote als Handy-Ticket. Dazu zählen u.a.:
 
-* Einzelfahrkarten
+* EinzelTicket
 * TagesTicket Plus
 * 365-Euro-Ticket
 * Solo 31
@@ -13738,7 +13737,7 @@ Sie bekommen die meisten VGN-Angebote als Handy-Ticket. Dazu zählen u.a.:
 * Monatswertmarke Ausbildung
 * Deutschlandticket
 
-**Wichtig:** Einzelfahrkarten gelten immer zum sofortigen Fahrtantritt.
+**Wichtig:** EinzelTickets gelten immer zum sofortigen Fahrtantritt.
 
 Alle Tickets des VGN sind nur als Handyticket im DB Navigator nutzbar.
 
@@ -15519,6 +15518,8 @@ Bitte beachten Sie:
 
 DB Benefits ist die Vorteilswelt für berechtigte Kund:innen der Deutschen Bahn. In DB Benefits finden Sie ausgewählte Angebote, Rabatte, Gutscheine und Aktionen von Drittanbietern sowie Angebote aus der DB-Welt.
 Die Angebote werden regelmäßig aktualisiert und können je nach Verfügbarkeit, Anbieter und Einlösebedingungen variieren.
+
+* [Alle Infos zu DB Benefits](https://www.dbbenefits.de/)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/was-ist-db-benefits)
 
@@ -19658,7 +19659,9 @@ Wenn Sie eine Chipkarte oder ein Papierticket erhalten haben, ist Ihre Abonummer
  Wo finde ich meine digitale BahnCard 25/50 im DB Navigator?
 ----------
 
-Sie finden Ihre digitale BahnCard 25 und 50 im eingeloggten Zustand in der App DB Navigator im Menübereich „Reisen" unter „BahnCards, Zeitkarten & Abos". Sollten Sie Ihre BahnCard 25 und 50 nicht direkt sehen, wischen Sie einfach im Bereich „BahnCards, Zeitkarten & Abos" von rechts nach links bis Sie zu Ihrer gewünschten BahnCard gelangen. Indem Sie diese antippen, können Sie den QR-Code der digitalen BahnCard im DB Navigator jederzeit aufrufen. Diesen benötigen Sie bei der Ticketkontrolle.
+Sie finden Ihre digitale BahnCard 25 und 50 im eingeloggten Zustand in der App DB Navigator im Menübereich "Reisen" unter "BahnCards, Zeitkarten & Abos". Sollten Sie Ihre BahnCard 25 und 50 nicht direkt sehen, wischen Sie einfach im Bereich "BahnCards, Zeitkarten & Abos" von rechts nach links bis Sie zu Ihrer gewünschten BahnCard gelangen. Indem Sie diese antippen, können Sie den QR-Code der digitalen BahnCard im DB Navigator jederzeit aufrufen. Diesen benötigen Sie bei der Ticketkontrolle.
+
+Wenn Sie Ihre BahnCard vor dem 7. Oktober 2026 gekauft haben, finden Sie die digitale BahnCard im Menübereich "Profil".
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wo-finde-ich-meine-digitale-bahncard-25-50-im-navigator)
 
@@ -20714,15 +20717,6 @@ Kein Verkauf im Zug!
 * **Kein Verkauf im Zug**
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wo-saar-lorraine-tarif-ticket-kaufen)
-
- Wo kann ich das Sachsen-Böhmen-Ticket kaufen?
-----------
-
-Das Sachsen-Böhmen-Ticket wird nur noch bis zum Fahrplanwechsel am 13. Dezember 2026 auf bahn.de verkauft. Beachten Sie bitte die Vorverkaufszeiten.
-
-[Ticket auswählen](https://www.next-bahn.de/buchung/katalog/REGIONALEANGEBOTE/REKLATD00015C215)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wo-sachsen-boehmen-ticket-kaufen)
 
  Wo finde ich in der App Fahrräder und Scooter, um diese ausleihen zu können?
 ----------
