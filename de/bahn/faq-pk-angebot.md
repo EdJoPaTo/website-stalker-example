@@ -3576,13 +3576,13 @@ Ja. Sie können eine Erstattung für Ihr Deutschland-Ticket erhalten, wenn Sie d
  Kann ich Deutschland-Tickets für mehrere Personen buchen?
 ----------
 
-Ja, allerdings nur begrenzt. Das Deutschland-Ticket ist ein Angebot für Privatreisende. Aus Sicherheitsgründen kann daher nur eine bestimmte Anzahl an Bestellungen innerhalb eines bestimmten Zeitraums möglich sein.
+Sie können Deutschland-Tickets für mehrere Personen buchen. Das ist aber nur begrenzt möglich. Das Deutschland-Ticket ist ein Angebot für Privatreisende. Deshalb ist aus Sicherheitsgründen nur eine bestimmte Anzahl an Bestellungen in einem bestimmten Zeitraum möglich.
 
-Benötigen Sie mehrere Deutschland-Tickets für eine Reisegruppe, empfehlen wir, dass jede reisende Person selbst bucht. Dafür sind ein eigenes DB Kundenkonto und eine separate Bestellung erforderlich.
+Für eine Reisegruppe sollte jede reisende Person das Deutschland-Ticket selbst als eigenes Abo buchen. Dafür sind ein eigenes DB Kundenkonto und eine separate Bestellung erforderlich.
 
-Für Minderjährige übernimmt eine volljährige Person, zum Beispiel eine erziehungsberechtigte Person, die Buchung und gibt im Bestellprozess die minderjährige Person als "abweichende reisende Person" an.
+Für Minderjährige muss die Buchung durch eine volljährige Person erfolgen.
 
-Bitte beachten Sie: Das Deutschland-Ticket ist ein Abo und verlängert sich automatisch. Die bestellende Person kann es bis zum 10. eines Monats zum Monatsende in der Aboverwaltung kündigen.
+Im Bestellprozess geben Sie die Daten der reisenden Person im Bestellschritt "Reisende Person" an.
 
 * [Für Organisationen und Firmen: Deutschland-Ticket als Jobticket](https://www.bahn.de/angebot/pendler/deutschland-ticket-jobticket)
 * [Angebote für Gruppen](https://www.bahn.de/angebot/gruppen.)
