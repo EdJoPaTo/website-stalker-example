@@ -65,6 +65,10 @@ Buy Pebble Time 2 or Pebble Round 2
 
 Add to cart
 
+Email me when it’s back in stock
+
+Notify me
+
 **40,000+** shipped**4.5** ★★★★ Google Play**4.4** App Store
 
 [> “The Pebble Time 2 is the most fun I’ve ever had with a smartwatch” **How-To Geek**](https://www.howtogeek.com/pebble-time-2-review/)
