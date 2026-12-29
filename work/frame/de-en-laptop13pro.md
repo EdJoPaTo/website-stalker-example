@@ -30,7 +30,7 @@ Framework Laptop 13 Pro delivers 20 hours of battery life [**ϟ**](#fw13pro-batt
 
 **Fully CNC aluminum chassis**
 
-The new graphite-anondized aluminum chassis is CNC machined from a raw block of 6000-series aluminum, bringing added durability without breaking compatibility. It works with every Framework Laptop 13 Mainboard, from earlier generations to what’s next.
+The new graphite-anodized aluminum chassis is CNC machined from a raw block of 6000-series aluminum, bringing added durability without breaking compatibility. It works with every Framework Laptop 13 Mainboard, from earlier generations to what’s next.
 
 **Linux first**
 
