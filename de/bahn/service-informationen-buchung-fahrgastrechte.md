@@ -38,10 +38,6 @@ Wenn Sie Ihr Ticket über Ihr DB Kundenkonto gekauft haben bzw. das Ticket/die Z
 Entschädigung übers Kundenkonto beantragen
 ----------
 
-[Login Privatreisen](https://www.bahn.de/info/login)
-
-[Login Geschäftsreisen](https://www.bahn.de/bahnbusiness/buchung/kundenkonto/ihrkonto)
-
 Entschädigung über die Auftragssuche auf bahn.de oder im DB Navigator beantragen
 ----------
 
@@ -51,10 +47,6 @@ Für digital gekaufte Tickets, die nicht im DB Kundenkonto hinterlegt sind, kön
 
 Entschädigung über die Auftragssuche beantragen
 ----------
-
-[Zur Auftragssuche Privatreisen](https://www.bahn.de/buchung/meine-reisen)
-
-[Zur Auftragssuche Geschäftsreisen](https://www.bahn.de/bahnbusiness/buchung/meine-reisen)
 
 Entschädigung mit dem Fahrgastrechte-Formular beantragen
 ----------
@@ -113,24 +105,6 @@ Beachten Sie die [Sonderfälle, in denen Ihr Antrag nur über das Servicecenter
 
 Allgemeine Informationen
 ----------
-
-### Fahrgastrechtliche Regelungen und Ansprüche ###
-
-Erfahren Sie, welche Regelungen gelten und welche Ansprüche Sie unter welchen Voraussetzungen haben.
-
-[Ihre Rechte als Fahrgast im Eisenbahnverkehr](https://www.bahn.de/service/informationen-buchung/fahrgastrechte/rechtliche-regelungen)
-
-### Übersicht teilnehmender Eisenbahnunternehmen im Servicecenter Fahrgastrechte ###
-
-Für Fahrten mit diesen Eisenbahnunternehmen können Sie Ansprüche über das Servicecenter Fahrgastrechte geltend machen.
-
-[Übersicht teilnehmende Eisenbahnunternehmen](https://www.bahn.de/service/informationen-buchung/fahrgastrechte/service-center)
-
-### Mobilitäts­­eingeschränkte Fahrgäste ###
-
-Informationen speziell zu Fahrgastrechten und Zugangsregeln für Reisende mit Behinderung oder eingeschränkter Mobilität.
-
-[Fahrgastrechte für Reisende mit Mobilitätseinschränkungen](https://www.bahn.de/service/individuelle-reise/barrierefrei/barrierefrei-fahrgastrechte)
 
 Das könnte Sie auch interessieren
 ----------

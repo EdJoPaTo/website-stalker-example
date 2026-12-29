@@ -377,13 +377,14 @@ Die Authentifizierungsverfahren können von Bank zu Bank unterschiedlich sein. D
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/3dsecure-registrierung)
 
- Wie kann ich meine Kontoverbindung für das Lastschriftverfahren ändern?
+ Wie kann ich meine Kontoverbindung für das Lastschriftverfahren für ein Abo ändern?
 ----------
 
-Ändern Sie Ihre Kontodaten im DB Kundenkonto im Bereich "Zahlungsmittel" unter "Lastschrift".
-Beginnt Ihre Abonummer nicht mit "AB", ändern Sie die Bankdaten bitte zusätzlich im Aboportal unter "Meine Daten".
+Ändern Sie Ihre Kontodaten im DB Kundenkonto im Bereich "Zahlungsdaten" unter "Lastschrift".
 
-* [Zum DB Kundenkonto](https://www.bahn.de/mein-konto)
+Beginnt Ihre Abonummer nicht mit "AB", aktualisieren Sie die Bankverbindung bitte zusätzlich im Aboportal unter "Meine Daten". Die Angaben aus dem DB Kundenkonto werden nicht automatisch für ein dort verwaltetes Abo übernommen.
+
+* [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
 * [Zum Aboportal](https://abo.bahn.de/)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/4-wie-kann-ich-meine-kontoverbindung-fuer-das-lastschriftverfahren-aendern)
@@ -976,7 +977,7 @@ Ab Ende August bieten wir einen Begleitservice für allein reisende Kinder an. I
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/begleitservice-kinder)
 
- Wenn ich mein DB Abo übertragen möchte, erhalte ich die Meldung, dass kein Gerätewechsel möglich ist. Was ist der Grund?
+ Wenn ich mein Abo übertragen möchte, erhalte ich die Meldung, dass kein Gerätewechsel möglich ist. Was ist der Grund?
 ----------
 
 Die Anzahl der Gerätewechsel ist aus Sicherheitsgründen pro Ticket und Kalendermonat begrenzt. Haben Sie das Handy-Ticket in diesem Monat bereits mehrfach übertragen, ist vorübergehend kein weiterer Wechsel möglich. Versuchen Sie es nach Beginn des nächsten Kalendermonats erneut.
@@ -4056,9 +4057,16 @@ Mit dieser Regelung möchten wir sicherstellen, dass Sie möglichst verlässlich
  Ich erhalte die E-Mail zur Übertragung meines Abo-Handy-Tickets nicht. Was kann ich tun?
 ----------
 
-Falls Sie aufgefordert werden, die Übertragung des Handy-Tickets per Link in einer E-Mail zu bestätigen, wird Ihnen angezeigt, an welche E-Mail-Adresse die Nachricht gesendet wird.
+Prüfen Sie zuerst, an welche E-Mail-Adresse die Nachricht gesendet wird. Das wird Ihnen angezeigt, wenn Sie zur Übertragung des Handy-Tickets die Option "Ohne Zugriff auf Ihr anderes Gerät” gewählt und auf "E-Mail anfordern" geklickt haben.
+
+Befolgen Sie dann die Schritte in der E-Mail und bestätigen den Link.
+
+Wichtig: Die Nachricht wird an die für die reisende Person hinterlegte E-Mail-Adresse gesendet.
+
+Wenn nötig, können Sie die E-Mail-Adresse im Aboportal ändern. Das geht, wenn Sie das Abo mit den Daten der reisenden Person verwalten.
 
 * [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
+* [Zum Aboportal](https://abo.bahn.de/)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/keine-mail-zur-uebertragung)
 

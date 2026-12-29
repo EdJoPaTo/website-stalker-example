@@ -724,21 +724,24 @@ Nutzen Sie eine BahnCard 100 als Berechtigungsgrundlage? Dann geben Sie statt de
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/abonummer-nicht-erkannt-db-benefits)
 
- Was muss ich beachten, wenn ich den Abovertrag für eine andere Person verwalten möchte?
+ Was muss ich beachten, wenn ich für eine andere Person ein Abo buchen oder verwalten möchte?
 ----------
 
-Ein Abovertrag kann auch für eine andere reisende Person abgeschlossen werden, beispielsweise für ein Familienmitglied. Die Person, die die Bestellung mit Ihrem DB Kundenkonto durchführt, wird automatisch als Vertragspartner (bestellende und zahlende Person) hinterlegt. Beim Bestellschritt "Reisende Person" kann eine andere Person für die Ticketnutzung angegeben werden.
+Ein Abovertrag kann auch für eine andere reisende Person abgeschlossen werden, beispielsweise für ein Familienmitglied. Die Person, die die Bestellung mit ihrem DB Kundenkonto durchführt, wird automatisch als Vertragspartner hinterlegt. Beim Bestellschritt "Reisende Person" kann eine andere Person für die Ticketnutzung angegeben werden.
+
+Beachten Sie folgendes:
 
 **Ticketnutzung**
-Die reisende Person kann das Handy-Ticket auch ohne Kundenkonto in der App auf Ihrem eigenen Smartphone nutzen.
+Die reisende Person kann das Handy-Ticket auch ohne DB Kundenkonto in der App auf Ihrem eigenen Smartphone nutzen.
 
-**Aboportal**
-Vertragsrelevante Funktionen (beispielsweise Kündigung) können nur durch den Vertragspartner genutzt werden. Sind Sie der Vertragspartner, aber haben das Abo im Aboportal mit den Daten der reisenden Person hinzugefügt? Bitte fügen Sie das Abo über "Abo hinzufügen" erneut mit Ihren Daten hinzu, um das Abo als Vertragspartner zu verwalten und alle Funktionen zu sehen.
+**Aboverwaltung**
+Vertragsrelevante Funktionen (beispielsweise Kündigung) können nur durch den Vertragspartner genutzt werden.
+Sollte die Abonummer mit Zahlen beginnen, beachten Sie bitte noch folgendes: Sind Sie der Vertragspartner oder die Vertragspartnerin, aber haben das Abo im Aboportal mit den Daten der reisenden Person hinzugefügt? Bitte fügen Sie das Abo über "Abo hinzufügen" erneut mit Ihren Daten hinzu, um das Abo als Vertragspartner zu verwalten und alle Funktionen zu sehen.
 
 **Kündigungsformular**
-Die Kündigung kann nur mit den Daten des Vertragspartners (Name, Geburtsdatum, Anschrift) bearbeitet werden. Mit den Angaben der reisenden Person können vertragsrelevante Änderungen nicht durchgeführt werden.
+Die Kündigung kann nur mit den Daten des Vertragspartners oder der Vetragspartnerin (Name, Geburtsdatum, Anschrift) bearbeitet werden. Mit den Angaben der reisenden Person können vertragsrelevante Änderungen nicht durchgeführt werden.
 
-* [Zum Aboportal](https://abo.bahn.de/portal/#/)
+* [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/abovertrag-fuer-andere-verwalten)
 
@@ -2710,7 +2713,7 @@ Tarif- und Beförderungsbedingungen finden Sie auf der Webseite des ZVON.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/befoerderungsbedingungen-zvon)
 
- Wenn ich mein DB Abo übertragen möchte, erhalte ich die Meldung, dass kein Gerätewechsel möglich ist. Was ist der Grund?
+ Wenn ich mein Abo übertragen möchte, erhalte ich die Meldung, dass kein Gerätewechsel möglich ist. Was ist der Grund?
 ----------
 
 Die Anzahl der Gerätewechsel ist aus Sicherheitsgründen pro Ticket und Kalendermonat begrenzt. Haben Sie das Handy-Ticket in diesem Monat bereits mehrfach übertragen, ist vorübergehend kein weiterer Wechsel möglich. Versuchen Sie es nach Beginn des nächsten Kalendermonats erneut.
@@ -8283,9 +8286,16 @@ Der Kauf einer BahnCard ist nur mit einem DB Kundenkonto auf bahn.de möglich. F
  Ich erhalte die E-Mail zur Übertragung meines Abo-Handy-Tickets nicht. Was kann ich tun?
 ----------
 
-Falls Sie aufgefordert werden, die Übertragung des Handy-Tickets per Link in einer E-Mail zu bestätigen, wird Ihnen angezeigt, an welche E-Mail-Adresse die Nachricht gesendet wird.
+Prüfen Sie zuerst, an welche E-Mail-Adresse die Nachricht gesendet wird. Das wird Ihnen angezeigt, wenn Sie zur Übertragung des Handy-Tickets die Option "Ohne Zugriff auf Ihr anderes Gerät” gewählt und auf "E-Mail anfordern" geklickt haben.
+
+Befolgen Sie dann die Schritte in der E-Mail und bestätigen den Link.
+
+Wichtig: Die Nachricht wird an die für die reisende Person hinterlegte E-Mail-Adresse gesendet.
+
+Wenn nötig, können Sie die E-Mail-Adresse im Aboportal ändern. Das geht, wenn Sie das Abo mit den Daten der reisenden Person verwalten.
 
 * [Digitales Abo - Fragen & Antworten](https://bahn.de/faq/pk/angebot/pendler/digitalesabo)
+* [Zum Aboportal](https://abo.bahn.de/)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/keine-mail-zur-uebertragung)
 
