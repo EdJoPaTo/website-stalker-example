@@ -380,7 +380,11 @@ Die Authentifizierungsverfahren können von Bank zu Bank unterschiedlich sein. D
  Wie kann ich meine Kontoverbindung für das Lastschriftverfahren für ein Abo ändern?
 ----------
 
-Ändern Sie Ihre Kontodaten im DB Kundenkonto im Bereich "Zahlungsdaten" unter "Lastschrift".
+So ändern Sie Ihre Kontodaten im DB Kundenkonto:
+
+1. Tippen Sie im DB Navigator rechts unten auf "Profil".
+   Auf bahn.de klicken Sie rechts oben auf Ihren Namen und dann auf "Kundenkonto verwalten".
+2. Gehen Sie im Bereich "Zahlungsmittel" auf "SEPA-Lastschrift" und ändern Sie die Angaben.
 
 Beginnt Ihre Abonummer nicht mit "AB", aktualisieren Sie die Bankverbindung bitte zusätzlich im Aboportal unter "Meine Daten". Die Angaben aus dem DB Kundenkonto werden nicht automatisch für ein dort verwaltetes Abo übernommen.
 
@@ -1435,6 +1439,17 @@ Ist das Ticket dort nicht vorhanden:
 Sollten Sie nach einer Woche keine automatische Rückerstattung erhalten haben, rufen Sie uns unter [030 2970](http://030 2970) an.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/buchungsabbruch)
+
+ Warum erhalte ich jede Monat eine neue Buchungsbestätigung für mein Deutschland-Ticket?
+----------
+
+Bei Deutschland-Tickets mit einer Abonummer, die mit "AB" beginnt, wird die monatliche Verlängerung als Buchung verarbeitet.
+
+Deshalb erhalten Sie jeden Monat eine neue "Buchungsbestätigung".
+
+Es handelt sich dabei nicht um einen Neuabschluss Ihres Abonnements.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/buchungsbestaetigung-jeden-monat)
 
  Ich reise auch mit Bus oder Schiff. Wenn ich durch Verspätung meinen Zug nicht bekomme, welche Fahrgastrechte habe ich?
 ----------

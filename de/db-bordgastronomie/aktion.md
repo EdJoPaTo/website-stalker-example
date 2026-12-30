@@ -1,11 +1,10 @@
 Süße Momente für kalte Tage
 ==========
 
- November & Dezember 2026
+ Januar 2027
 ----------
 
-**Exklusiv im November und Dezember** versüßt unser **Baumkuchen** Ihre Reise an Bord. Für den perfekten Wintergenuss ist er auch im **Menü mit einem wärmenden Heißgetränk nach Wahl** erhältlich. Zusammen mit dem aromatischen **Starbucks® Frappuccino® Pumpkin Spice** und dem handgemachten **Knalle Popkorn** mit Tahiti-Vanille und Butterkaramell hält der Winterzauber Einzug ins Bordbistro.
-
+ Mit dem aromatisch-süßen **Starbucks® Frappuccino® Pumpkin Spice** und dem handgemachten **Knalle Popkorn mit Tahiti-Vanille und Butterkaramell**, zieht der Winterzauber ins Bordbistro ein. Online auch im **Menü mit einem wärmenden Heißgetränk nach Wahl** erhältlich.
  Gleich stöbern und genießen: [https://iceportal.de/speisekarte](https://db-bordgastronomie.de/rl?t=w_iceportal)
 
 ### Popkorn vom Allerfeinsten ###

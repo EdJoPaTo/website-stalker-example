@@ -727,19 +727,18 @@ Nutzen Sie eine BahnCard 100 als Berechtigungsgrundlage? Dann geben Sie statt de
  Was muss ich beachten, wenn ich für eine andere Person ein Abo buchen oder verwalten möchte?
 ----------
 
-Ein Abovertrag kann auch für eine andere reisende Person abgeschlossen werden, beispielsweise für ein Familienmitglied. Die Person, die die Bestellung mit ihrem DB Kundenkonto durchführt, wird automatisch als Vertragspartner hinterlegt. Beim Bestellschritt "Reisende Person" kann eine andere Person für die Ticketnutzung angegeben werden.
+Sie können ein Abo auch für eine andere Person abschließen.
 
-Beachten Sie folgendes:
+Sie sind in diesem Fall Vertragspartner oder Vertragspartnerin und damit für die Verwaltung des Abos verantwortlich. Zum Abschluss eines Abos für eine andere Person müssen Sie mit Ihrem DB Kundenkonto auf bahn.de oder im DB Navigator angemeldet sein und dort bestellen.
 
-**Ticketnutzung**
-Die reisende Person kann das Handy-Ticket auch ohne DB Kundenkonto in der App auf Ihrem eigenen Smartphone nutzen.
+Im Bestellschritt "Reisende Person" können Sie eine andere Person für die Nutzung des Tickets angeben.
 
-**Aboverwaltung**
-Vertragsrelevante Funktionen (beispielsweise Kündigung) können nur durch den Vertragspartner genutzt werden.
-Sollte die Abonummer mit Zahlen beginnen, beachten Sie bitte noch folgendes: Sind Sie der Vertragspartner oder die Vertragspartnerin, aber haben das Abo im Aboportal mit den Daten der reisenden Person hinzugefügt? Bitte fügen Sie das Abo über "Abo hinzufügen" erneut mit Ihren Daten hinzu, um das Abo als Vertragspartner zu verwalten und alle Funktionen zu sehen.
+Beachten Sie Folgendes:
 
-**Kündigungsformular**
-Die Kündigung kann nur mit den Daten des Vertragspartners oder der Vetragspartnerin (Name, Geburtsdatum, Anschrift) bearbeitet werden. Mit den Angaben der reisenden Person können vertragsrelevante Änderungen nicht durchgeführt werden.
+* **Ticketnutzung**: Die reisende Person kann das Handy-Ticket auch ohne DB Kundenkonto in der App auf Ihrem Smartphone nutzen.
+* **Aboverwaltung**: Vertragsrelevante Funktionen wie die Kündigung kann nur der Vertragspartner oder die Vertragspartnerin nutzen.
+  Beginnt die Abonummer mit Zahlen und haben Sie das Abo im Aboportal versehentlich mit den Daten der reisenden Person hinzugefügt, fügen Sie es über "Abo hinzufügen" noch einmal mit Ihren Daten hinzu. Nur so können Sie das Abo als Vertragspartner oder Vertragspartnerin verwalten und alle Funktionen sehen.
+* **Kündigung**: Die Kündigung kann nur mit den Daten des Vertragspartners oder der Vertragspartnerin bearbeitet werden. Dazu gehören Name, Geburtsdatum und Anschrift. Mit den Daten der reisenden Person sind keine vertragsrelevanten Änderungen möglich.
 
 * [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
 
@@ -3215,6 +3214,17 @@ Das Angebot ist nur buchbar, wenn ausreichend Sitzplätze verfügbar sind.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/buchung-super-sparpreis-gruppe)
 
+ Warum erhalte ich jede Monat eine neue Buchungsbestätigung für mein Deutschland-Ticket?
+----------
+
+Bei Deutschland-Tickets mit einer Abonummer, die mit "AB" beginnt, wird die monatliche Verlängerung als Buchung verarbeitet.
+
+Deshalb erhalten Sie jeden Monat eine neue "Buchungsbestätigung".
+
+Es handelt sich dabei nicht um einen Neuabschluss Ihres Abonnements.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/buchungsbestaetigung-jeden-monat)
+
  Wann kann ich das Super Sparpreis Last Minute-Ticket buchen?
 ----------
 
@@ -4107,12 +4117,12 @@ Möglichkeiten zur Kündigung:
  Kann ich mein Deutschland-Ticket Abo noch vor dem Gültigkeitsbeginn kündigen?
 ----------
 
-Der Vertrag für ein Deutschland-Ticket kann nicht widerrufen werden. Sie können das Abo schon vor Vertragsbeginn im Rahmen der Kündigungsfrist (aktuell der 10. des Monats) in der Aboverwaltung kündigen.
+Der Vertrag für ein Deutschland-Ticket kann nicht widerrufen werden. Sie können das Abo schon vor Vertragsbeginn im Rahmen der Kündigungfrist (aktuell der 10. des Monats) in der Aboverwaltung kündigen.
 
-Sollte Ihre Abonummer mit "AB" beginnen, nutzen Sie bitte das Kontaktformular.
+Sollte Ihre Abonummer mit "AB" beginnen, wenden Sie sich für eine Kündigung vor Gültigkeitsbeginn grundsätzlich an den Kundensupport.
 
-* [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
 * [Zum Kontaktformular](https://abo.bahn.de/kontakt/support_handyticket)
+* [Sollte Ihre Abonummer mit "AB" beginnen, nutzen Sie bitte das Kontaktformular.](https://abo.bahn.de/kontakt/support_handyticket)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-kuendigen-vor-gueltigkeitsbeginn)
 
@@ -13954,18 +13964,19 @@ Sie bekommen die meisten VMT-Angebote als Online- oder Handy-Ticket. Sie können
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vmt-tickets-wo-kaufen)
 
- Was tun bei einer Mahnung vom DB Abo-Center wegen offener Beträge?
+ Was mache ich, wenn ich eine Mahnung vom Abo-Center wegen offener Beträge erhalten habe?
 ----------
 
-Hat sich Ihre Bankverbindung geändert?
+**Hat sich Ihre Bankverbindung geändert?**
 
-* Ändern Sie die Bankverbindung in Ihrem DB Kundenkonto auf bahn.de und im Aboportal. Eine Änderung nur im DB Kundenkonto kann zu Mahnungen führen.
+* Beginnt Ihre Abonummer mit "AB", hinterlegen Sie die neue IBAN für künftige Zahlungen im DB Kundenkonto.
+* Bei allen anderen Abonummern aktualisieren Sie Ihre Bankverbindung zusätzlich im Aboportal. Eine Anpassung nur im DB Kundenkonto kann in diesen Fällen zu Mahnungen führen.
 
-Hatte Ihr Konto nicht die erforderliche Deckung?
+**Hatte Ihr Konto nicht die erforderliche Deckung?**
 
-* Überweisen Sie die offene Forderung. Nutzen Sie dabei den Verwendungszweck wie im Mahnschreiben angegeben. Falls Sie das Mahnschreiben nicht mehr finden, nutzen Sie die Abonnementnummer. Diese finden Sie als Abonummer im Aboportal, auf Ihrem Handy-Ticket als "Auftragsnummer" und auf der Mahnung.
-* Teilen Sie die aktuelle Bankverbindung mit, falls notwendig.
+Überweisen Sie die offene Forderung innerhalb der im Mahnschreiben genannten Frist und verwenden Sie den dort angegebenen Verwendungszweck. Teilen Sie uns bei Bedarf Ihre aktuelle Bankverbindung mit.
 
+* [Zur Aboverwaltung im DB Kundenkonto](https://www.bahn.de/buchung/kundenkonto/abos)
 * [Zum Aboportal](https://abo.bahn.de/portal/#/)
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vom-db-abo-center-habe-ich-eine-mahnung-wegen-offener-betraege-erhalten-was-ist-zu-tun)
