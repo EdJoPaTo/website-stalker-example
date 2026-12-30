@@ -182,6 +182,4 @@ Ready to go out of the box with Fedora. Easy to upgrade whenever you need to.
 
 ### Keep track of what we’re working on with the Framework Newsletter. ###
 
-Monthly-ish
-
 [Configure now](/de/en/products/desktop-diy-amd-aimax400/configuration/new)
