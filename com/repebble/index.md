@@ -81,6 +81,7 @@ Info
 * [Blog](https://repebble.com/blog)
 * [Tick Talk podcast](https://www.youtube.com/@TickTalk-with-Eric)
 * [Privacy](https://repebble.com/privacy)
+* [Your Privacy Choices](https://repebble.com/pages/data-sharing-opt-out)
 * [Terms](https://repebble.com/terms)
 
 © 2026 Core Devices LLC. All rights reserved. Core Devices has no affiliation with Google.

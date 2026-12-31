@@ -81,7 +81,7 @@ Linux support continues to evolve across our entire product line. While we aim f
 
 ### Framework Laptop 13 Pro ###
 
-[Coming soon](#)
+[Install guide](https://guides.frame.work/c/Framework_Laptop_13_Pro#Section_Installation)
 
 [Compatibility chart](https://frame.work/laptop13pro?tab=linux)
 
