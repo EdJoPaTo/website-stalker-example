@@ -34,7 +34,7 @@ The new graphite-anodized aluminum chassis is CNC machined from a raw block of 6
 
 **Linux first**
 
-Available with Ubuntu pre-loaded and certified out of the box, or bring your own OS with community support for Fedora, Bazzite, NixOS, Linux Mint, CachyOS, and more.
+Available with Ubuntu pre-loaded and certified out of the box, or bring your own OS with official support for Fedora and community support for Bazzite, CachyOS, Linux Mint, NixOS, and more.
 
 Finally, great battery life in a Framework Laptop
 ----------
@@ -260,7 +260,7 @@ Upgrade, customize, and repair
 
 Pick up new parts and modules for your Framework Laptop 13 Pro.
 
-[Shop our Marketplace](/de/en/marketplace?compatibility%5B%5D=laptop13pro_ultra_series_3_intel_core&compatibility%5B%5D=laptop13pro_amd_ryzen_ai300_series)
+[Shop our Marketplace](/de/en/marketplace?compatibility%5B%5D=laptop13pro_intel_core_ultra_series_3&compatibility%5B%5D=laptop13pro_amd_ryzen_ai300_series)
 
 ### Keep track of what we’re working on with the Framework Newsletter. ###
 

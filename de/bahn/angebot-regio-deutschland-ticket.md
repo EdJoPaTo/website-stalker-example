@@ -1,11 +1,11 @@
 Deutschland-Ticket
 ==========
 
-Das Deutschland-Ticket kostet 63 Euro pro Monat und gilt deutschlandweit in Bus, U-, S- und Regionalbahn. Es ist monatlich kündbar und nur als Abo erhältlich. Zum 1. Januar 2027 ändern sich die Konditionen, der Preis erhöht sich auf 66,80 Euro. Stand: Dezember 2026.
+Das Deutschland-Ticket kostet 66,80 Euro pro Monat und gilt deutschlandweit in Bus, U-, S- und Regionalbahn. Es ist monatlich kündbar und nur als Abo erhältlich. Stand: Januar 2027.
 
 Deutschland-Ticket
 
-Das Deutschland-Ticket kostet 63 Euro pro Monat und gilt deutschlandweit in Bus, U-, S- und Regionalbahn. Es ist monatlich kündbar und nur als Abo erhältlich. Zum 1. Januar 2027 ändern sich die Konditionen, der Preis erhöht sich auf 66,80 Euro. Stand: Dezember 2026.
+Das Deutschland-Ticket kostet 66,80 Euro pro Monat und gilt deutschlandweit in Bus, U-, S- und Regionalbahn. Es ist monatlich kündbar und nur als Abo erhältlich. Stand: Januar 2027.
 
 Ihre Vorteile
 ----------
@@ -17,16 +17,22 @@ Ihre Vorteile
 * Teilnahme an **DB Benefits: Angebote, Rabatte und exklusive Aktionen** von über 50 Partnern
 * Monatlich **BahnBonus Prämien- und Statuspunkte** sammeln
 
- 63 Euro, ab 1. Jan. 66,80 Euro
+ 66,80 Euro
 
 [Jetzt buchen](https://www.bahn.de/buchung/katalog/DEUTSCHLANDTICKET/REKABOD00010C210)
 
-**DB Benefits** - Exklusive Vorteile bei mehr als 50 Partnern mit dem Deutschland-Ticket der DB sichern!
+Wenn Sie ein Deutschland-Ticket haben, sparen Sie auf ausgewählte ICE/IC-Strecken **60 Prozent** beim Kauf eines **Mehrfahrten-Tickets**.
 
-[Mehr über DB Benefits erfahren](https://www.dbbenefits.de/)
+[Mehr zur Aktion D-Ticket & Mehrfahrten Ticket Plus](https://www.bahn.de/angebot/regio/aktion-dt-mehrfahrtenticket-plus)
 
 Häufig gestellte Fragen
 ----------
+
+###  Kann ich bei diesem Ticket BahnBonus Punkte sammeln?  ###
+
+Ja, mit diesem regionalen Ticket können Sie BahnBonus Punkte sammeln.
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/bahnbonus-ja)
 
 ###  Muss ich mit meinem Deutschlandsemesterticket etwas beachten?  ###
 
@@ -78,12 +84,6 @@ Sollten Sie weiterhin Probleme mit der Anzeige haben, wenden Sie sich bitte übe
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-im-db-navigator-nicht-angezeigt)
 
-###  Wie viel kostet das Deutschland-Ticket ab 1. Januar 2027?  ###
-
-Das Deutschland-Ticket kostet bis zum 31. Dezember 2026 noch 63 Euro pro Monat. Ab **1. Januar 2027** kostet das Deutschland-Ticket **66,80 Euro pro Monat**.
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-neuer-preis)
-
 ###  In welchen Zügen gilt das Deutschland-Ticket?  ###
 
 * Das Deutschland-Ticket gilt in allen Nahverkehrszügen (RB, RE, S-Bahn) und öffentlichen Verkehrsmitteln (Bus, Straßenbahn, U-Bahn) der teilnehmenden Landestarife, Verkehrsverbünde und Verkehrsunternehmen.
@@ -134,6 +134,15 @@ Weitere Fragen und Antworten zum Deutschland-Ticket finden Sie in unseren FAQ.
 Die Deutsche Bahn informiert Sie transparent darüber, dass Bund und Länder den monatlichen Preis des Tickets auf **66,80 Euro** erhöht haben und dass wir ergänzende Tarifbedingungen einführen. Im Sinne des **Verbraucherschutzes** fragen wir Sie, ob Sie Ihr Deutschland-Ticket-Abonnement auch zu den neuen Konditionen mit uns als Partnerin fortsetzen möchten und holen Ihre aktive Zustimmung dazu ein. Zum Vorgehen anderer Unternehmen wenden Sie sich bitte an diese.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/deutschlandticket-zustimmung-warum)
+
+###  Was ist DB Benefits?  ###
+
+DB Benefits ist die Vorteilswelt für berechtigte Kund:innen der Deutschen Bahn. In DB Benefits finden Sie ausgewählte Angebote, Rabatte, Gutscheine und Aktionen von Drittanbietern sowie Angebote aus der DB-Welt.
+Die Angebote werden regelmäßig aktualisiert und können je nach Verfügbarkeit, Anbieter und Einlösebedingungen variieren.
+
+* [Alle Infos zu DB Benefits](https://www.dbbenefits.de/)
+
+[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/was-ist-db-benefits)
 
 ###  Wo finde ich meine Abonummer?  ###
 

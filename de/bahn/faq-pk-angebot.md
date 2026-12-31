@@ -1267,21 +1267,6 @@ Das Tarifangebot badisch24 ist eine ab Entwertung 24 Stunden gültige Anschlusst
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/anschlussticket-move)
 
- Mit welchem MVV Ticket kann ich außerhalb meines Geltungsbereiches fahren?
-----------
-
-**Anschlussticket im MVV**
-
-* Erweitert den Geltungsbereich Ihres Tickets unter Berücksichtigung der bereits gezahlten Tarifzonen. Gilt nur in Verbindung mit der vorhandenen Fahrkarte.
-* Für eine einfache Fahrt in Richtung Ihres Fahrtziels. Umsteigen und Fahrtunterbrechungen erlaubt - Rückfahrten nicht.
-* 3 Stunden gültig ab dem Kauf und ist somit schon entwertet. Kaufen Sie Ihr Anschlussticket vor Erreichen der Grenze des örtlichen Geltungsbereichs des vorhandenen Tickets.
-
-[Weitere Informationen zu Abo-Angeboten im MVV](https://www.bahn.de/angebot/verbuende/mvv-abos)
-
-[Abo auswählen](https://abo.bahn.de/bestellen/?tarifid=88,113,63,64,65,66,67,68,69,72)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/anschlussticket-mvv)
-
  Wie kann ich Dokumente zu meinem Abo, zum Beispiel Anwaltsschreiben, übermitteln?
 ----------
 
@@ -3993,7 +3978,7 @@ Sollten Sie weiterhin Probleme mit der Anzeige haben, wenden Sie sich bitte übe
  Gibt es das Deutschland-Ticket auch als Jobticket?
 ----------
 
-Ja, das Deutschland-Ticket können Sie auch als Jobticket zu bundesweit einheitlichen Bedingungen kaufen. Wenn der Arbeitgeber mindestens 25 Prozent des monatlichen Ticketpreises übernimmt, erhalten Sie einen zusätzlichen Rabatt von maximal 5 Prozent auf den regulären Preis von 63 Euro. Ab 1. Januar 2027: 66,80 Euro.
+Ja, das Deutschland-Ticket können Sie auch als Jobticket zu bundesweit einheitlichen Bedingungen kaufen. Wenn der Arbeitgeber mindestens 25 Prozent des monatlichen Ticketpreises übernimmt, erhalten Sie einen zusätzlichen Rabatt von maximal 5 Prozent auf den regulären Preis von 66,80 Euro.
 
 Bitte informieren Sie sich hierzu im Personalbereich Ihres Unternehmens.
 
@@ -4086,7 +4071,7 @@ Bund und Länder haben entschieden, das Deutschland-Ticket als **Abonnement** an
 
 Für das Deutschland-Ticket gelten bundesweit einheitliche Tarifbestimmungen. Das Abo ist personalisiert und damit nicht übertragbar.
 
-* Preis: monatlich 63 Euro (Ab 1. Januar 2027: monatlich 66,80 Euro)
+* Preis: monatlich 66,80 Euro
 * Laufzeit: monatlich kündbar. Wenn bis zum 10. Tag des Monats gekündigt wird, endet das Abo am Ende des laufenden Monats - danach zum Ende des nächsten Monats.
 * Gültigkeit: bundesweit (im Nahverkehr, also in allen Bussen, Straßenbahnen, Stadt- und U-Bahnen sowie S-Bahnen, Regionalbahnen und im Regionalexpress in der 2. Klasse (im Fernverkehr, also im ICE, IC oder EC gilt das Deutschland-Ticket nicht).
 
@@ -4720,7 +4705,7 @@ Ein automatischer Umtausch in ein ermäßigtes Jobticket ist leider nicht mögli
  Wie hoch ist der Arbeitgeberzuschuss für das Deutschland-Ticket Jobticket?
 ----------
 
-Der Arbeitgeberzuschuss beträgt mindestens 25 Prozent des Ticketpreises. Dadurch wird das Deutschland-Ticket als Jobticket (ab 1. Januar 2027: 66,80 Euro + 5 Prozent Rabatt) für Mitarbeitende besonders attraktiv.
+Der Arbeitgeberzuschuss beträgt mindestens 25 Prozent des Ticketpreises. Dadurch wird das Deutschland-Ticket als Jobticket (66,80 Euro + 5 Prozent Rabatt) für Mitarbeitende besonders attraktiv.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/dt-jobticket-arbeitgeberzuschuss)
 
@@ -9792,7 +9777,7 @@ An Samstagen können Sie kostenfrei eine weitere Person mitnehmen. Zusätzlich k
  Kann ich mit meinem VGN-Abonnement noch weitere Personen mitnehmen?
 ----------
 
-Mit dem JahresAboPlus können Sie bis zu 5 Personen (davon 1 Person ab 18) von Montag bis Freitag ab 19 Uhr oder rund um die Uhr am Wochenende und an Feiertagen mitnehmen. Anstelle von 2 Personen können auch 2 Fahrräder mitgenommen werden.
+Mit dem **Abo Plus** können Sie bis zu 5 Personen (davon 1 Person ab 18) von Montag bis Freitag ab 19 Uhr oder rund um die Uhr am Wochenende und an Feiertagen mitnehmen. Anstelle von 2 Personen können auch 2 Fahrräder mitgenommen werden.
 
 [Weitere Informationen zu Abo-Angeboten im VGN](https://www.bahn.de/angebot/verbuende/vgn-abos)
 
@@ -14461,14 +14446,12 @@ Sie können Ihr Job-Ticket im gesamten Netz des Verkehrsverbundes Rhein-Neckar (
  Welche Tickets des VRN sind online und in der App DB Navigator erhältlich?
 ----------
 
-Sie bekommen die meisten VRN-Angebote als Online- oder Handy-Ticket. Dazu gehören unter anderem:
+Sie bekommen viele VRN-Angebote als Online- oder Handy-Ticket. Dazu gehören unter anderem:
 
 * Einzel-Tickets
-* BC-Ticket
 * Tages-Tickets
 * Monatskarten
-* Rhein-Neckar-Tickets
-* MAXX-Tickets
+* MAXX-Ticket
 * Karte ab 60
 
 Das 5-Tage-Ticket ist nur in der App erhältlich.
@@ -16417,21 +16400,21 @@ Das SchülerFreizeitTicket ist ein Ergänzungsticket. Sie dehnt den Aktionsradiu
 * Unbegrenzte Mobilität - persönliches Abo gilt im gewünschten Geltungsbereich für beliebig viele Fahrten in Nahverkehrszügen, Bussen und Straßenbahnen
 * Unschlagbar günstig - 12 Monate fahren aber nur ca. 10 Monate bezahlen (Vergleich Solo 31)
 * Bargeldlos - Abbuchung in 12 Monatsraten einfach per Bankeinzug
-* Fair - kündigen Sie innerhalb des ersten Jahres wird Ihnen nur die Differenz der genutzten Monate zur Solo 31 in Rechnung gestellt. Ab dem 2. Jahr verzichten wir darauf komplett
+* Das Abo startet zum Monatsersten und ist monatlich kündbar. So genießen Sie maximale Mobilität und bleiben gleichzeitig flexibel.
 
 **9-Uhr-Abo**
 
 * Unbegrenzte Mobilität in den Städten Nürnberg/Fürth/Stein (Zonen 100/200) von Montag bis Freitag 9 Uhr und am Wochenende bzw. Feiertag den ganzen Tag
 * Unschlagbar günstig: Aufgrund der zeitlichen Einschränkung können wir Ihnen einen sehr günstigen Abo Preis bieten
 * Bargeldlos - Abbuchung in 12 Monatsraten einfach per Bankeinzug
-* Fair - kündigen Sie innerhalb des ersten Jahres wird Ihnen die Differenz der genutzten Monate zur 9-Uhr-MobiCard der Tarifstufe A in Rechnung gestellt. Ab dem 2. Jahr verzichten wir darauf komplett
+* Das Abo startet zum Monatsersten und ist monatlich kündbar. So genießen Sie maximale Mobilität und bleiben gleichzeitig flexibel.
 
 **Abo Plus**
 
 * Unbegrenzte Mobilität - persönliches Abo gilt im gewünschten Geltungsbereich für beliebig viele Fahrten in Nahverkehrszügen, Bussen und Straßenbahnen
 * Unschlagbar günstig - 12 Monate fahren aber nur 10 Monate bezahlen (Vergleich 31-Tage MobiCard)
 * Bargeldlos - Abbuchung in 12 Monatsraten einfach per Bankeinzug
-* Fair - kündigen Sie innerhalb des ersten Jahres wird Ihnen nur die Differenz der genutzten Monate zur 31-Tage MobiCard in Rechnung gestellt. Ab dem 2. Jahr verzichten wir darauf komplett
+* Das Abo startet zum Monatsersten und ist monatlich kündbar. So genießen Sie maximale Mobilität und bleiben gleichzeitig flexibel.
 * Gemeinsam unterwegs - von Montag bis Freitag ab 19 Uhr, am Wochenende und an Feiertagen ganztägig kostenfrei bis zu 6 Personen - davon sogar 2 Erwachsene - mitnehmen
 
 **365-Euro-Ticket VGN für Schüler:innen und Azubis gilt**
@@ -18257,10 +18240,10 @@ Diese Änderungen können Sie sofort in den Reisezentren Leipzig Hbf., Halle Hbf
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-und-wo-kann-ich-meine-bankverbindung-adresse-oder-name-aendern)
 
- Wie viel kosten das 24h Ticket Single und das 24h Ticket NRW 5 Personen?
+ Wie viel kosten das 24hTicket NRW Single und das 24h Ticket NRW 5 Personen?
 ----------
 
-Das **24h Ticket Single** kostet in der **39,80 Euro**, das **24h Ticket NRW 5 Personen** ist für **59,80** **Euro** erhältlich. Beide Tickets gibt es nur für die 2. Klasse
+Das **24hTicket NRW Single** kostet **41,80 Euro**, das **24h Ticket NRW 5 Personen** ist für **62,80 Euro** erhältlich. Beide Tickets gibt es nur für die 2. Klasse
 
 [Infos und Kauf 24h Ticket NRW 5 Personen](https://www.bahn.de/angebot/regio/laender-tickets/24h-ticket-nrw-5-pers)
 
@@ -18356,10 +18339,10 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 
 Kostenübersicht aller Ticket-Varianten (bis zu 5 Reisende)
 
-* **2. Klasse:** 36,50 Euro
-* **1. Klasse:** 61,50 Euro
-* **2. Klasse Nacht:** 27 Euro
-* **1. Klasse Nacht:** 52 Euro
+* **2. Klasse:** 37,90 Euro
+* **1. Klasse:** 63,80 Euro
+* **2. Klasse Nacht:** 28 Euro
+* **1. Klasse Nacht:** 53,90 Euro
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 
@@ -18633,7 +18616,7 @@ Im personenbedienten Verkauf 2 Euro mehr.
  Wie viel kostet das FerienTicket NRW?
 ----------
 
-**77,50 Euro** während der gesamten Sommerferien und nur **38,60 Euro** in allen anderen Ferien in Nordrhein-Westfalen.
+**81,50 Euro** während der gesamten Sommerferien und nur **40,60 Euro** in allen anderen Ferien in Nordrhein-Westfalen.
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/wie-viel-kostet-das-ferienticket-nrw)
 
@@ -19008,11 +18991,11 @@ Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gülti
 
 Schleswig-Holstein-Ticket 2. Klasse:
 
-* **1** **Reisender**: 34 Euro
-* **2 Reisende**: 40 Euro
-* **3 Reisende**: 46 Euro
-* **4 Reisende**: 52 Euro
-* **5 Reisende**: 58 Euro
+* **1** **Reisender**: 36 Euro
+* **2 Reisende**: 42 Euro
+* **3 Reisende**: 48 Euro
+* **4 Reisende**: 54 Euro
+* **5 Reisende**: 60 Euro
 
 Die angegebenen Preise sind für den Kauf am DB Automaten und im Internet gültig. An unseren DB Verkaufsstellen erhalten Sie alle Tickets mit persönlicher Beratung für einen Aufschlag von 2 Euro.
 

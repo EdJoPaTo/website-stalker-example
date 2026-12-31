@@ -2478,7 +2478,7 @@ Das 24hFahrradTicket NRW bekommen Sie an DB Automaten, in den DB Reisezentren, i
  Was kostet das 24hFahrradTicket NRW?
 ----------
 
-Das 24hFahrradTicket NRW kostet 6,30 Euro pro Rad für 24 Stunden.
+Das 24hFahrradTicket NRW kostet 6,60 Euro pro Rad für 24 Stunden.
 
 Das 24hFahrradTicket NRW gilt zur Mitnahme jeweils eines Fahrrads in Zusammenhang mit einem Ticket des NRW-Tarifs für die reisende Person. Reisen mehrere Personen gemeinsam mit einem Ticket (z. B. 24hTicket NRW 5 Personen oder im Rahmen der Mitnahmeregelung, so ist für jedes mitgeführte Fahrrad ein 24hFahrradTicket NRW erforderlich. Das 24hFahrradTicket NRW kann auch zusammen mit beliebigen Tickets der NRW-Verbundtarife sowie dem Deutschland-Ticket genutzt werden.
 

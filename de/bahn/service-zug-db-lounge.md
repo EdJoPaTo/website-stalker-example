@@ -92,12 +92,7 @@ Unsere Servicestationen stehen Ihnen mit einer Auswahl an kostenlosen, alkoholfr
 Nutzungsbestimmungen und Legitimationsprüfung
 ----------
 
-Bitte beachten Sie: Ab dem 1. Januar 2027 gelten neue Nutzungsbestimmungen für unsere DB Lounges. Diese stehen Ihnen ab diesem Datum hier auf unserer Website zur Verfügung.
-
-Nutzungsbestimmungen und Legitimationsprüfung
-----------
-
-* [DB Lounge Nutzungsbestimmungen (PDF, 341 KB)](https://cms.static-bahn.de/wmedia/redaktion/aushaenge/db-lounge-bistro/DB-Lounge-Nutzungsbestimmungen.pdf)
+* [DB Lounge Nutzungsbestimmungen (PDF, 2 MB)](https://cms.static-bahn.de/wmedia/redaktion/aushaenge/db-lounge-bistro/DB_Lounge_Nutzungsbestimmungen_2027.pdf)
 * [Legitimationsprüfung DB Lounges - Das elektronische Lesegerät (PDF, 204 KB)](https://cms.static-bahn.de/wmedia/redaktion/aushaenge/db-lounge-bistro/Legitimationspruefung-DB-Lounges-Das-elektronische-Leseger%C3%A4t-1.pdf)
 
 DB Lounges
