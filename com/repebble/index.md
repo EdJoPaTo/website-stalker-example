@@ -1,7 +1,7 @@
 Pebble smartwatches — Pebble Time 2, Pebble Round 2, and the Pebble Index 01 smart ring
 ==========
 
-[### Pebble 2 Duo ### A do-over of our black & white watch](https://repebble.com/products/pebble-2-duo)
+[### ???? ### Monday, 7 AM PT](https://repebble.com/countdown) [### Pebble 2 Duo ### A do-over of our black & white watch](https://repebble.com/products/pebble-2-duo)
 [### Pebble Time 2 ### With a larger color e-paper display!](https://repebble.com/watch)
 [### Pebble Time 2 ### With a larger color e-paper display!](https://repebble.com/watch#pt2)
 [### Pebble Round 2 ### The most stylish Pebble watch ever](https://repebble.com/watch)
