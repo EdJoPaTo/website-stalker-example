@@ -13574,20 +13574,6 @@ Die Rückzahlung des Reservierungsentgelts können Sie (formlos) im Servicecente
 
 [Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/verspaetung-bundeswehr-ticket)
 
- Wie stimme ich der Vertragsänderung beim Deutschland-Ticket für einen anderen Reisenden zu?
-----------
-
-Nur der Vertragspartner oder die Vertragspartnerin darf einer Vertragsänderung zustimmen.
-
-Sind die Antwortoptionen im Aboportal nicht sichtbar, wurde das Abo möglicherweise mit den Daten der reisenden Person verknüpft. Fügen Sie es erneut mit Geburtsdatum und Postleitzahl der bestellenden Person hinzu.
-
-Nach Ablauf der Reaktionsfrist und Kündigung des Abos, kann bis zum Kündigungsdatum noch eine Reaktivierung unter Zustimmung der neuen Tarifbedingungen erfolgen. Auch diese Funktion wird nur dem Vertragspartner angezeigt.
-
-* [Zum Aboportal](https://abo.bahn.de/)
-* [Was muss ich beachten, wenn ich den Abovertrag für eine andere Person verwalten möchte?](https://www.bahn.de/faq/abovertrag-fuer-andere-verwalten)
-
-[Diese Information in neuem Tab öffnen](https://www.bahn.de/faq/vertragsaenderung-anderer-reisender)
-
  Wie kann ich der Vertragsänderung zum Deutschland-Ticket zustimmen?
 ----------
 
