@@ -84,4 +84,4 @@ Info
 * [Your Privacy Choices](https://repebble.com/pages/data-sharing-opt-out)
 * [Terms](https://repebble.com/terms)
 
-© 2026 Core Devices LLC. All rights reserved. Core Devices has no affiliation with Google.
+© 2027 Core Devices LLC. All rights reserved. Core Devices has no affiliation with Google.
